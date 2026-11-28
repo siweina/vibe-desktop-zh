@@ -1,0 +1,2571 @@
+{
+ "Shared": {
+  "common": {
+   "preview": "预览",
+   "time": {
+    "justNow": "刚刚"
+   },
+   "helpHub": {
+    "title": "帮助中心",
+    "labels": {
+     "sectionDocumentation": "文档",
+     "linkDocumentation": "文档",
+     "linkModels": "模型",
+     "linkApiDocumentation": "API 文档",
+     "linkCookbooks": "实战手册",
+     "linkHelpCenter": "帮助中心",
+     "sectionContact": "联系我们",
+     "linkDiscord": "Discord 社区",
+     "linkIntercom": "联系我们",
+     "sectionTermsAndPrivacy": "条款与隐私",
+     "linkTermsOfService": "服务条款",
+     "linkPrivacyPolicy": "隐私政策",
+     "sectionSupportInformation": "支持信息",
+     "labelOrganizationId": "组织 ID",
+     "labelWorkspaceId": "工作区 ID",
+     "labelUserId": "用户 ID",
+     "copyId": "复制 {label}",
+     "idCopiedToClipboard": "{label} 已复制到剪贴板"
+    }
+   },
+   "memberStatus": {
+    "deactivated": "已停用",
+    "blocked": "已屏蔽"
+   }
+  },
+  "apiRegion": {
+   "regionFilter": "地区",
+   "regions": {
+    "all": "所有地区",
+    "global": "全球",
+    "us": "美国",
+    "eu": "欧洲"
+   }
+  },
+  "navigation": {
+   "appSwitcher": {
+    "aiStudio": "Studio",
+    "leChat": "Le Chat",
+    "internal": "内部",
+    "docsApi": "文档和 API",
+    "admin": "管理后台",
+    "search": "搜索",
+    "collapse_sidebar": "折叠侧边栏",
+    "expand_sidebar": "展开侧边栏",
+    "open_sidebar": "打开侧边栏"
+   }
+  },
+  "APIKeys": {
+   "subtitleOrganization": "管理你在当前组织中的 API 密钥",
+   "description": "最多可创建 10 个 API 密钥，不再需要时可随时删除。",
+   "enabled": "已启用",
+   "disabled": "已禁用",
+   "toast": {
+    "defer": "你可以稍后在 <link>API 密钥部分</link>管理你的 API 密钥。",
+    "created": "你的 API 密钥是：<apiKey>{apiKey}</apiKey>",
+    "createdDescription": "请妥善保管，不要与任何人分享。",
+    "copy": "复制一份",
+    "prompt": {
+     "title": "要为此工作区创建 API 密钥吗？",
+     "description": "你可以创建 API 密钥来向我们的 API 进行身份验证。请注意，你的 API 密钥是机密信息，不会在组织内共享。",
+     "create": "创建密钥",
+     "maybeLater": "稍后再说"
+    }
+   },
+   "noActiveKeysTitle": "还没有创建 API 密钥？",
+   "noActiveKeysDescription": "生成一个密钥，开始使用 API 并构建出色的作品",
+   "title": "API 密钥",
+   "subtitle": "作为此组织的管理员，你可以查看和管理此组织中的所有 API 密钥。",
+   "consoleContextDescriptionForAdmins": "在找组织的 API 密钥？",
+   "adminConsoleLink": "前往管理控制台",
+   "createKey": "新建密钥",
+   "searchPlaceholder": "按名称或最后 4 位字符查找 API 密钥",
+   "optional": "可选",
+   "cancel": "取消",
+   "noName": "未命名",
+   "never": "永不",
+   "tabs": {
+    "active": "有效密钥",
+    "expired": "已过期"
+   },
+   "expirationLimit": {
+    "title": "API 密钥过期策略",
+    "descriptionOrganization": "要求组织内创建的 API 密钥必须设置过期日期。",
+    "descriptionWorkspace": "要求在此工作区创建的 API 密钥必须设置过期日期。",
+    "days": "{days, plural, =1 {1 天} other {# 天}}",
+    "notRequired": "不要求",
+    "enforcementNote": "此限制仅适用于新建的 API 密钥。现有密钥保持其当前过期时间。",
+    "overridden": "已被覆盖",
+    "overriddenTooltip": "此工作区的限制已被组织更低的限制（{days, plural, =1 {1 天} other {# 天}}）覆盖。",
+    "organizationPolicy": "组织策略",
+    "organizationPolicyTooltip": "此工作区继承组织的 API 密钥过期上限：{days, plural, =1 {1 天} other {# 天}}。",
+    "orgPolicyUnavailable": "组织策略不可用",
+    "orgPolicyUnavailableTooltip": "无法加载组织策略，因此无法确定优先级，也无法安全地更改此限制。请重试以继续。",
+    "retry": "重试",
+    "edit": "编辑",
+    "editDialogTitle": "编辑过期上限",
+    "durationLabel": "过期上限",
+    "custom": "自定义",
+    "unlimited": "无限制",
+    "unlimitedOrgPolicyNote": "组织策略（{days, plural, =1 {1 天} other {# 天}}）仍将应用于此工作区中创建的密钥。",
+    "customDaysPlaceholder": "天数",
+    "customDaysHint": "请输入天数（1 或以上）。",
+    "customDaysHintMax": "请输入 1 到 {max} 之间的天数。",
+    "customDaysError": "请输入 1 到 {max} 之间的整数天数。",
+    "customExceedsOrgLimit": "超过组织上限 {max, plural, =1 {1 天} other {# 天}}。",
+    "save": "保存",
+    "cancel": "取消",
+    "saveSuccess": "过期策略已更新。",
+    "saveError": "无法更新过期策略。请重试。",
+    "exceedsOrgError": "此限制超过组织上限。请设置为组织上限或更低的值。",
+    "conflictDialog": {
+     "title": "应用组织过期上限？",
+     "description": "你要设置的过期上限（{days, plural, =1 {1 天} other {# 天}}）低于以下工作区当前配置的限制。你可以仍然应用，它将优先于这些工作区的限制；也可以关闭此窗口并先更新这些工作区：",
+     "moreWorkspaces": "以及 {count, plural, =1 {另外 1 个工作区} other {另外 # 个工作区}}",
+     "close": "关闭",
+     "applyAnyway": "仍然应用"
+    }
+   },
+   "table": {
+    "name": "名称",
+    "key": "密钥",
+    "expires": "过期时间",
+    "expiresTooltip": "密钥在所选日期当天结束前保持有效，并在次日的 UTC 午夜过期。时间以你的本地时区显示。",
+    "workspace": "工作区",
+    "created": "创建时间",
+    "accessScope": "访问范围",
+    "accessScopeSharedOnly": "仅共享",
+    "accessScopePersonalAndShared": "私有与共享",
+    "noName": "未命名",
+    "deleteConfirm": "确认",
+    "deleteConfirmTooltip": "确定要删除此 API 密钥吗？",
+    "product": "产品",
+    "type": "类型",
+    "lastUsed": "最后使用",
+    "lastUsedTooltip": "此日期表示 API 密钥最后使用的日期（UTC）。",
+    "principal": "主体",
+    "serviceAccount": "服务账户",
+    "user": "用户",
+    "unknownServiceAccount": "未知服务账户",
+    "unknownUser": "未知用户",
+    "policy": "策略",
+    "outOfPolicy": "不符合策略",
+    "outOfPolicyTooltip": "此密钥永不过期，或晚于当前过期策略允许的时间。"
+   },
+   "outOfPolicyAlert": {
+    "title": "部分 API 密钥不符合过期策略",
+    "description": "这些密钥永不过期，或晚于策略允许的时间。",
+    "showKeys": "显示密钥",
+    "showAllKeys": "显示全部密钥"
+   },
+   "noResultForYourSearch": "没有符合搜索条件的结果",
+   "noActiveKeys": "暂无有效的 API 密钥",
+   "noExpiredKeys": "暂无已过期的 API 密钥",
+   "monthlyLimitReachedWarning": "已达每月支出上限，在你于限额页面提高上限或限额重置之前，将无法访问 API。",
+   "paymentFailedWarning": "上一次付款失败，在你成功结清未付发票之前，将无法访问 API。",
+   "noActivePlanWarning": "此组织当前没有生效的套餐，API 密钥将不可用。",
+   "cantCreateKeyNoPlan": "此组织当前没有生效的套餐，无法创建 API 密钥。",
+   "cantCreateKeyFeatureDisabled": "API 密钥创建功能已被禁用。请联系管理员启用。",
+   "cantCreateKey": "你无法创建 API 密钥。",
+   "createKeyDialog": {
+    "title": "创建新密钥",
+    "description": "生成一个用于向我们的 API 进行身份验证的 API 密钥。请注意，你的 API 密钥是机密信息，不会在组织内共享。",
+    "keyName": "密钥名称",
+    "expiration": "过期时间",
+    "expirationDescription": "你可以选择为密钥设置自动过期。密钥在所选日期当天结束前保持有效，并在次日的 UTC 午夜过期；时间以你的本地时区显示。",
+    "success": "API 密钥已创建",
+    "successDescription": "你的新 API 密钥已成功创建。",
+    "error": "创建 API 密钥失败",
+    "errorDescription": "创建 API 密钥时出错。请重试。",
+    "creating": "创建中...",
+    "selectDate": "选择日期",
+    "keyNamePlaceholder": "我的 API 密钥",
+    "successWarning": "API 密钥创建成功。请立即复制，它不会再次显示。注意，可能需要几分钟才能生效。",
+    "copyKey": "复制密钥",
+    "keyCopied": "API 密钥已复制到剪贴板",
+    "copyKeyFailed": "无法将密钥复制到剪贴板",
+    "done": "完成",
+    "selectWorkspacePlaceholder": "选择工作区",
+    "workspace": "工作区",
+    "optional": "可选",
+    "workspaceRequired": "必须选择工作区",
+    "searchWorkspacePlaceholder": "搜索工作区",
+    "noWorkspacesFound": "未找到工作区",
+    "errorLoadingWorkspaces": "加载工作区出错",
+    "custom": "自定义",
+    "today": "今天",
+    "days": "{days, plural, =0 {0 天} =1 {1 天} other {# 天}}",
+    "noExpiration": "无过期日期",
+    "maxExpirationHint": "{origin, select, workspace {此工作区要求密钥在 {date} 前过期。} organization {你的组织要求密钥在 {date} 前过期。} other {密钥必须在 {date} 前过期。}}",
+    "maxExpirationOptionTooltip": "{origin, select, workspace {此选项超出此工作区的 API 密钥过期上限 {days, plural, =1 {1 天} other {# 天}}。} organization {此选项超出你组织的 API 密钥过期上限 {days, plural, =1 {1 天} other {# 天}}。} other {此选项超出 API 密钥过期上限 {days, plural, =1 {1 天} other {# 天}}。}}",
+    "maxExpirationDatePickerHint": "{origin, select, workspace {日期仅限于此工作区的 API 密钥过期上限 {days, plural, =1 {1 天} other {# 天}}。} organization {日期仅限于你组织的 API 密钥过期上限 {days, plural, =1 {1 天} other {# 天}}。} other {日期仅限于 API 密钥过期上限 {days, plural, =1 {1 天} other {# 天}}。}}",
+    "expirationLimitLoading": "正在加载过期选项…",
+    "expirationLimitError": "无法加载过期上限。",
+    "retry": "重试",
+    "primitiveAccessScope": {
+     "label": "连接器和连接的访问范围",
+     "description": "选择此 API 密钥可以访问哪些连接器和连接，包括你的私有连接器和连接。在<link>此处</link>了解有关连接器可见性的更多信息。",
+     "sharedOnlyLabel": "仅共享连接器和连接",
+     "sharedOnlyDescription": "仅访问与工作区共享的连接器和连接（不包括你的私有连接器和连接）",
+     "personalAndSharedLabel": "私有和共享连接器和连接",
+     "personalAndSharedDescription": "同时访问你的私有连接器和连接，以及与工作区共享的连接器和连接。"
+    }
+   },
+   "listError": "加载 API 密钥失败",
+   "listErrorDescription": "加载 API 密钥时出错。请重试。",
+   "feature_state_loading": "正在检查 API 密钥创建可用性…",
+   "feature_state_error": "无法检查此工作区的 API 密钥创建可用性。",
+   "workspaceLoading": "正在加载工作区…",
+   "workspaceLoadError": "无法加载此工作区。",
+   "deleteSuccess": "API 密钥已删除",
+   "deleteSuccessDescription": "你的 API 密钥已成功删除。",
+   "deleteError": "删除 API 密钥失败",
+   "deleteErrorDescription": "删除 API 密钥时出错。请重试。",
+   "topMessage": {
+    "noActivePlan": "此组织当前没有生效的套餐，API 密钥将不可用。",
+    "choosePlan": "选择套餐",
+    "limits": "限额",
+    "billing": "账单",
+    "monthlyLimitReached": "已达每月支出上限，在你于限额页面提高上限或限额重置之前，将无法访问 API。",
+    "paymentFailed": "上一次付款失败，在你成功结清未付发票之前，将无法访问 API。",
+    "apiEndpointInfo": "你的组织使用专用 API 端点：",
+    "pythonConfigInfo": "在 Python 中：按以下方式配置 SDK："
+   },
+   "confirm": {
+    "title": "删除 API 密钥",
+    "description": "确定要删除此 API 密钥吗？"
+   },
+   "submit": "删除",
+   "tooltip": "删除密钥",
+   "deleteUnavailable": {
+    "not_allowed": "你没有权限删除此 API 密钥。",
+    "default": "此 API 密钥无法删除。"
+   },
+   "rotateKeyDialog": {
+    "title": "轮换 API 密钥",
+    "description": "用新密钥替换此 API 密钥。",
+    "warning": "轮换此密钥将立即使现有密钥过期，并生成具有相同范围的新密钥。使用旧密钥的应用将停止工作。请注意，如果密钥原本不符合策略，此操作将对其应用过期策略。",
+    "keyName": "新密钥名称",
+    "rotate": "轮换密钥",
+    "rotating": "轮换中...",
+    "error": "轮换 API 密钥失败",
+    "tooltip": "轮换密钥",
+    "unavailable": {
+     "unsupported_scope": "此类型的 API 密钥无法轮换。",
+     "key_expired": "已过期的 API 密钥无法轮换。",
+     "not_allowed": "你没有权限轮换此 API 密钥。",
+     "default": "此 API 密钥无法轮换。"
+    }
+   }
+  },
+  "connectors": {
+   "featuredConnectors": "精选连接器",
+   "customConnectors": "自定义 MCP 连接器",
+   "refreshing": "正在刷新…",
+   "status": {
+    "needsAttention": "需要注意",
+    "connected": "已连接",
+    "notConnected": "未连接"
+   },
+   "tabs": {
+    "overview": "概览",
+    "functions": "函数"
+   },
+   "labels": {
+    "connectorReference": "参考",
+    "noFunctions": "无可用函数",
+    "noDescription": "无描述",
+    "alwaysAllow": "始终允许",
+    "tokenInput": "令牌",
+    "headerFieldLabel": "{name} 请求头",
+    "headerFieldValuePlaceholder": "{name} 请求头值",
+    "newChat": "新建聊天",
+    "refreshing": "正在刷新…",
+    "privacy_disclaimer": {
+     "title": "隐私",
+     "description": "你的数据仅对此工作区的成员保持私密。Mistral 不会将其用作训练数据。"
+    },
+    "authTitle": "身份验证",
+    "auth": "请在上方填写你的连接信息。"
+   },
+   "connection": {
+    "defaultConnectionHeader": "默认连接",
+    "defaultConnectionLabel": "默认",
+    "additionalConnectionsHeader": "其他连接",
+    "additionalConnectionsComingSoon": "更多连接即将推出！",
+    "auth_token_required": "此连接器需要令牌。请使用网页浏览器进行配置。",
+    "open_browser": "在网页浏览器中继续",
+    "privacy_disclaimer": {
+     "title": "隐私",
+     "description": "你的数据仅对此工作区的成员保持私密。Mistral 不会将其用作训练数据。"
+    },
+    "connect": "连接",
+    "defaultCredentialsDisclaimer": "此连接器有一个默认连接，在你断开连接时作为回退使用。",
+    "save": "保存",
+    "reconnect": "重新连接",
+    "connected": "已连接",
+    "disconnect": "断开连接",
+    "disconnected": "连接器已断开连接",
+    "connectionError": {
+     "title": "连接错误",
+     "description": "尝试连接到此工具时出错。请重试，如有需要请联系我们的支持团队。"
+    },
+    "leChat": {
+     "delete": "删除",
+     "deleteSuccess": "连接器已删除",
+     "deleteError": "删除连接器失败",
+     "clear": "清除",
+     "automaticSyncing": "自动同步",
+     "notEnabled": "未启用",
+     "error": {
+      "title": "连接错误",
+      "description": "无法建立连接。请重试。"
+     }
+    }
+   },
+   "tools": {
+    "toolsTab": "工具",
+    "description": "此连接器向 AI 提供的操作。",
+    "interactiveTools": "交互式工具",
+    "appOnlyTools": "仅应用内工具",
+    "readOnlyTools": "只读工具",
+    "fetchErrorTitle": "无法加载工具",
+    "fetchErrorDescription": "无法加载此连接器的工具。请重试；如果问题仍然存在，请联系支持团队。",
+    "refreshTools": "刷新工具",
+    "toolsRefreshed": "工具刷新成功",
+    "toolsRefreshError": "刷新工具失败",
+    "retry": "重试",
+    "requiresConfirmation": "需要确认",
+    "alwaysAllow": "始终允许",
+    "toolPermissionHeader": "此工具应于何时请求权限？",
+    "allFunctionsTitle": "对所有函数",
+    "allFunctionsDescription": "只读函数和操作均适用",
+    "actionsOnlyTitle": "仅对操作",
+    "actionsOnlyDescription": "所有操作均需确认",
+    "noRequiredPermissionTitle": "从不请求权限",
+    "noRequiredPermissionDescription": "此工具可以自动执行所有操作",
+    "customPermissionSettingsTitle": "自定义",
+    "customPermissionSettingsDescription": "按函数自行设置权限",
+    "viewToolInputSchema": "查看工具输入架构",
+    "hideToolInputSchema": "隐藏工具输入架构",
+    "disabled_by_admin": "已被你的管理员禁用",
+    "disabled_by_admin_tooltip": "此工具已被你的组织管理员禁用"
+   },
+   "credentials": {
+    "title": "连接",
+    "description": "可用于此连接器的连接列表",
+    "nameCopied": "连接名称已复制到剪贴板",
+    "idCopied": "连接 ID 已复制到剪贴板",
+    "idCopyError": "无法复制连接 ID。请重试。",
+    "tableHeaders": {
+     "name": "连接名称",
+     "scope": "范围",
+     "authType": "验证类型"
+    },
+    "default": "默认",
+    "scope": {
+     "user": "用户",
+     "workspace": "工作区",
+     "org": "组织",
+     "system": "Mistral"
+    },
+    "scopeOrigin": {
+     "user": "来自你",
+     "workspace": "来自工作区",
+     "org": "来自组织"
+    },
+    "foundInvalidCredentials": "发现 {count} 个无效连接。",
+    "testConnectorNudge": "如果你怀疑连接器有问题，可以使用我们的调试器进行测试。",
+    "unreachableMcpServer": "无法连接到连接器。请检查服务器状态并重新连接。",
+    "noRequiredCredentials": "此连接器不支持任何身份验证方式，因此无法创建自定义连接。",
+    "authType": {
+     "oauth2": "OAuth2",
+     "bearer": "Bearer",
+     "none": "无"
+    },
+    "status": {
+     "valid": "有效",
+     "invalid": "无效",
+     "lastCheckedAt": "最后验证于 "
+    },
+    "actions": {
+     "connect": "连接",
+     "connectSuccess": "已连接",
+     "addCredentialShortName": "连接其他账户",
+     "addCredential": "为你的连接器存储一个新连接。",
+     "cannotAddCredential": "你无法为此连接器创建连接",
+     "setDefault": "设为默认",
+     "reconnect": "重新连接",
+     "rename": "重命名",
+     "moreActions": "更多操作",
+     "copyId": "复制 ID",
+     "renameSuccess": "连接已重命名",
+     "renameError": "重命名连接失败",
+     "delete": "删除",
+     "deleting": "删除中...",
+     "deleteSuccess": "“{name}”删除成功",
+     "deleteError": "删除“{name}”失败",
+     "setDefaultSuccess": "“{name}”已设为默认",
+     "setDefaultError": "将“{name}”设为默认失败",
+     "cannotDeleteDefault": "无法删除默认连接。请先将其他连接设为默认。",
+     "cannotDeleteDefaultShared": "请先将另一个{scopeName}连接设为默认。",
+     "deleteLastCredentialTitle": "断开与此连接器的连接？",
+     "deleteLastCredentialDescription": "删除你唯一的连接将使你完全断开与此连接器的连接。如果其所有者未设置共享（工作区/组织）连接，你将无法再使用它。",
+     "deleteLastCredentialConfirm": "删除并断开连接",
+     "deleteSharedCredentialTitle": "移除{scopeName}连接？",
+     "deleteSharedCredentialDescription": "这会移除“{name}”，对该{scopeName}的所有用户生效。",
+     "deleteSharedCredentialConfirm": "为{scopeName}删除",
+     "deleteLastSharedCredentialTitle": "将此{scopeName}与此连接器断开连接？",
+     "deleteLastSharedCredentialDescription": "移除你唯一的{scopeName}连接，将使所有没有私有连接的用户断开与该{scopeName}中此连接器的连接。",
+     "deleteLastSharedCredentialConfirm": "删除并断开{scopeName}的连接"
+    },
+    "noCredentials": "未找到连接",
+    "noCredentialsTitle": "还没有连接",
+    "noCredentialsDescription": "连接后即可开始使用此连接器。",
+    "add": {
+     "title": "添加其他连接",
+     "description": "使用多个连接，让 AI 在你的账户、工作区或团队中获得合适的上下文。你可以选择 AI 优先尝试哪个连接。",
+     "descriptionFirst": "为此连接器保存一个连接，以便 AI 可以代表你访问它。",
+     "privateConnectionDisclaimer": "所有连接都将严格保密。",
+     "visibilityLabelInfo": "可见性",
+     "visibilityInfo": {
+      "private": "这些凭据仅你自己可见",
+      "shared_workspace": "这些凭据将在你的工作区内共享",
+      "shared_org": "这些凭据将在你的组织内共享"
+     },
+     "shareCheckbox": {
+      "shared_workspace": "与整个工作区共享这些凭据",
+      "shared_org": "与整个组织共享这些凭据"
+     },
+     "step1": {
+      "title": "添加连接",
+      "description": "为你的连接命名，并选择它是否作为默认连接。",
+      "nameLabel": "名称",
+      "nameDescription": "选择一个便于你日后识别此连接的名称。",
+      "namePlaceholder": "my-connection",
+      "isDefault": "设为默认",
+      "next": "下一步",
+      "name_too_long": "名称最多 {max} 个字符",
+      "name_invalid_chars": "只能使用小写字母、数字、连字符（-）和下划线（_）。不允许使用大写字母和空格",
+      "name_already_exists": "已存在同名连接",
+      "name_required": "必须填写名称"
+     },
+     "step2": {
+      "title": "身份验证",
+      "description": "输入你的身份验证信息以进行连接。",
+      "credentialsLabel": "连接",
+      "defaultBadge": "默认",
+      "bearer": {
+       "tokenLabel": "令牌",
+       "tokenPlaceholder": "输入你的令牌"
+      },
+      "oauth": {
+       "connectButton": "连接",
+       "clientIdLabel": "客户端 ID",
+       "clientIdPlaceholder": "输入你的 OAuth2 客户端 ID",
+       "clientSecretLabel": "客户端密钥",
+       "clientSecretPlaceholder": "输入你的 OAuth2 客户端密钥",
+       "clientCertificateLabel": "证书",
+       "clientCertificatePlaceholder": "-----BEGIN CERTIFICATE-----",
+       "clientPrivateKeyLabel": "私钥",
+       "clientPrivateKeyPlaceholder": "-----BEGIN PRIVATE KEY-----"
+      },
+      "save": "保存"
+     },
+     "cancel": "取消",
+     "back": "返回",
+     "createError": "创建新连接失败",
+     "reconnectError": "重新连接失败",
+     "credentialsRejectedError": "连接器服务器拒绝了这些凭据。请检查你输入的值并重试。",
+     "createSuccess": "连接已保存"
+    },
+    "rename": {
+     "title": "重命名连接",
+     "description": "更改此连接的显示名称。",
+     "nameLabel": "名称",
+     "nameDescription": "选择一个便于你日后识别此连接的名称",
+     "placeholder": "例如：工作账户",
+     "name_required": "必须填写名称",
+     "name_unchanged": "请输入不同的名称以保存",
+     "name_too_long": "名称最多 {max} 个字符",
+     "cancel": "取消",
+     "save": "保存"
+    }
+   },
+   "detail": {
+    "tabs": {
+     "overview": "概览",
+     "permissions": "权限",
+     "preferences": "偏好设置",
+     "publishing": "发布",
+     "credentials": "连接",
+     "indexing": "索引"
+    },
+    "overview": {
+     "includesTitle": "包含",
+     "noTools": "无可用工具",
+     "interactiveTools": "交互式",
+     "readOnlyTools": "只读",
+     "appOnlyTools": "仅应用内",
+     "errorLoading": "加载工具失败",
+     "authRequired": {
+      "title": "你尚未连接",
+      "description": "你需要连接后才能查看工具。",
+      "openLeChat": "打开 {appName}",
+      "openConsole": "打开 AI Studio"
+     }
+    },
+    "backToConnectors": "连接器",
+    "notFoundTitle": "未找到连接器",
+    "notFoundDescription": "此连接器可能已被删除，或不再可用。",
+    "oauthCallback": {
+     "successTitle": "连接成功",
+     "errorTitle": "连接失败",
+     "errorDescription": "连接失败。请在此页面重新尝试连接。"
+    },
+    "connector_name_copied": "连接器名称已复制",
+    "server_url_copied": "服务器 URL 已复制",
+    "indexed_badge": "已索引",
+    "configured_connections": "连接",
+    "tools": "工具",
+    "server_instructions": "服务器指令",
+    "server_instructions_description": "来自连接器的指引，会影响模型如何使用其工具。",
+    "server_instructions_view_more": "查看更多",
+    "server_instructions_view_less": "收起",
+    "try_in_chat": "立即试用",
+    "try_prompt": "试用此提示词",
+    "no_auth_needed": "无需身份验证",
+    "default_credentials": "默认连接",
+    "valid": "有效",
+    "needs_attention": "需要注意",
+    "active_for_me": "对我可用",
+    "http_proxy": {
+     "disable_confirm_title": "关闭 HTTP 代理？",
+     "disable_confirm_description": "发往此连接器的原始 HTTP 调用将被拒绝。工具仍可正常工作。",
+     "disable_confirm": "关闭",
+     "section_title": "选择是否允许发往此连接器的原始 HTTP 调用",
+     "allowed": "允许",
+     "blocked": "阻止",
+     "allowed_description": "{scope, select, organization {整个组织都允许原始 HTTP 调用。} other {此工作区允许原始 HTTP 调用。}}",
+     "blocked_description": "{scope, select, organization {整个组织的原始 HTTP 调用都将被拒绝。工具仍可正常工作。} other {此工作区的原始 HTTP 调用将被拒绝。工具仍可正常工作。}}",
+     "blocked_above_notice": "{level, select, org {HTTP 代理已被整个组织阻止，无法在此处更改。} workspace {HTTP 代理已被此工作区阻止，无法在此处更改。} other {HTTP 代理已被 Mistral 阻止，无法在此处更改。}}",
+     "save_error": "无法更新 HTTP 代理。请重试。"
+    },
+    "information": {
+     "title": "信息",
+     "serverUrl": "服务器 URL",
+     "origin": "来源",
+     "originFeatured": "精选",
+     "originCustom": "自定义",
+     "usage": "使用情况",
+     "connectionsUnit": "个连接",
+     "capabilities": "功能",
+     "connectorId": "连接器 ID",
+     "connectorName": "名称",
+     "protocol": "协议",
+     "author": "作者",
+     "createdBy": "创建者",
+     "createdByMistral": "Mistral",
+     "visibility": "访问权限",
+     "visibility_global": "组织",
+     "visibility_org": "组织",
+     "visibility_workspace": "工作区",
+     "visibility_private": "私有",
+     "visibility_global_tooltip": "对每个组织成员可见",
+     "visibility_org_tooltip": "对每个组织成员可见",
+     "visibility_workspace_tooltip": "对每个工作区成员可见",
+     "visibility_private_tooltip": "仅你自己可见",
+     "auth": "验证",
+     "authType": "身份验证",
+     "authType_oauth2": "OAuth2",
+     "authType_bearer": "API 密钥",
+     "authType_none": "无",
+     "authType_custom": "自定义",
+     "authType_github_app": "GitHub App",
+     "authType_slack_app": "Slack App"
+    },
+    "permissions": {
+     "title": "选择模型可以使用哪些工具",
+     "saving": "保存中",
+     "saved": "已保存",
+     "savedErrorReverted": "无法保存——更改已回滚",
+     "modeAllowedTitle": "允许",
+     "modeAllowedDescription": "你可以使用此工作区中的所有工具。",
+     "modeAllowedDescriptionOrg": "整个组织都可以使用所有工具。",
+     "modeAllowedDescriptionWorkspace": "此工作区可以使用所有工具。",
+     "modeRestrictedTitle": "受限",
+     "modeRestrictedDescription": "你在工作区中只能使用所选工具。",
+     "modeRestrictedDescriptionOrg": "整个组织仅允许使用所选工具。",
+     "modeRestrictedDescriptionWorkspace": "此工作区仅允许使用所选工具。",
+     "modeBlockedTitle": "已阻止",
+     "modeBlockedDescription": "此连接器已对你在此工作区中关闭。",
+     "modeBlockedDescriptionOrg": "此连接器已被整个组织阻止。",
+     "modeBlockedDescriptionWorkspace": "此连接器已被此工作区阻止。",
+     "blockedByOrgNotice": "此连接器已被整个组织阻止，无法在此处更改。",
+     "blockedByWorkspaceNotice": "此连接器已被此工作区阻止，无法在此处更改。",
+     "toolDecisionAllowed": "允许",
+     "toolDecisionBlocked": "已阻止",
+     "categoryDecisionMixed": "混合",
+     "categoryInteractive": "交互式工具",
+     "categoryReadOnly": "只读工具",
+     "categoryAppOnly": "仅应用内工具",
+     "categoryInteractiveShort": "交互式",
+     "categoryReadOnlyShort": "只读",
+     "categoryAppOnlyShort": "仅应用内",
+     "allowAll": "全部允许",
+     "blockAll": "全部阻止",
+     "restricted_disabled_tooltip": "请先连接到此连接器，然后才能自定义工具限制。",
+     "tools_connect_title": "连接以使用工具",
+     "tools_connect_description": "连接此连接器后，即可查看和管理你可使用的工具。",
+     "tools_reconnect_title": "重新连接以使用工具",
+     "tools_reconnect_description": "重新连接此连接器后，即可查看和管理你可使用的工具。",
+     "deactivated_hint": "此连接器已停用。请启用它以配置工具。",
+     "activate": "启用",
+     "leave_restricted_confirm_title": "离开受限模式？",
+     "leave_restricted_confirm_description": "你尚未连接到此连接器。如果你更改权限模式，需要先连接才能再次选择受限模式。",
+     "leave_restricted_confirm_button": "确认"
+    },
+    "delete": {
+     "deleteButton": "删除",
+     "deleteConfirmTitle": "删除连接器",
+     "deleteConfirmDescription": "确定要删除此连接器吗？此操作无法撤消。",
+     "deleteCancelButton": "取消",
+     "deleteContinueButton": "继续",
+     "deleteConfirmStepTitle": "确认删除",
+     "deleteTypePrompt": "输入 <strong>{name}</strong> 以确认删除。此操作无法撤消。",
+     "deleteTypeAriaLabel": "输入 {name} 以确认删除",
+     "deleteBackButton": "返回",
+     "deleteConfirmButton": "删除",
+     "deleteSuccess": "连接器已删除",
+     "deleteError": "删除连接器失败",
+     "warningGlobalPrefix": "此连接器已全局共享：",
+     "warningGlobalBold": "所有组织的所有用户都将失去访问权限。",
+     "warningOrgPrefix": "此连接器已与组织共享：",
+     "warningOrgBold": "组织的所有成员都将失去访问权限。",
+     "warningWorkspacePrefix": "此连接器已与工作区共享：",
+     "warningWorkspaceBold": "工作区的所有成员都将失去访问权限。",
+     "warningPrivate": "只有你在使用此连接器。",
+     "noPermissionGlobal": "全局连接器无法删除。",
+     "noPermissionOrg": "只有组织管理员才能删除组织连接器。",
+     "noPermissionWorkspace": "只有工作区管理员才能删除工作区连接器。",
+     "noPermissionPrivate": "只有所有者才能删除此连接器。"
+    },
+    "disconnect": {
+     "disconnectButton": "断开连接",
+     "disconnectConfirmTitle": "断开与连接器的连接",
+     "disconnectConfirmDescription": "确定要断开与此连接器的连接吗？这将移除你的所有私有连接。如果你有共享连接，你仍会显示为已连接。",
+     "disconnectConfirmButton": "断开连接",
+     "disconnectSuccess": "已断开与连接器的连接",
+     "disconnectError": "断开连接器失败",
+     "disconnectDisabledTooltip": "断开连接仅移除你的私有连接。此连接器没有你的私有连接可供移除。"
+    },
+    "share": {
+     "shareButton": "分享",
+     "accessHeading": "管理访问权限",
+     "accessLabel": "访问权限",
+     "accessPrivate": "私有",
+     "accessWorkspace": "“{workspaceName}”工作区中的所有人",
+     "shareConfirmButton": "分享",
+     "unshareConfirmButton": "取消分享",
+     "unshareWarning": "恢复为私有将移除“{workspaceName}”中所有人的访问权限。他们与此连接器的连接将被删除。",
+     "cancel": "取消",
+     "shareSuccess": "连接器已分享到工作区",
+     "shareError": "分享连接器到工作区失败",
+     "unshareSuccess": "连接器已恢复为私有",
+     "unshareError": "恢复连接器为私有失败",
+     "accessOrg": "“{organizationName}”组织中的所有人",
+     "ownerLabel": "所有者",
+     "unshareOrgWarning": "恢复为私有将移除“{organizationName}”中所有人的访问权限。他们与此连接器的连接将被删除。",
+     "unshareOrgWarningWithOwner": "恢复为私有会将此连接器交还给 {ownerName}，并移除“{organizationName}”中所有人的访问权限，同时删除他们的连接。",
+     "workspaceDemotionDisabledTooltip": "分享到组织的连接器只能恢复为其所有者的私有状态，无法移至工作区。",
+     "shareOrgSuccess": "连接器已分享到组织",
+     "shareOrgError": "分享连接器到组织失败",
+     "unshareOrgSuccess": "连接器已恢复为私有",
+     "unshareOrgError": "恢复连接器为私有失败"
+    },
+    "debugger": "调试器",
+    "edit_metadata": {
+     "title_label": "连接器名称",
+     "description_label": "描述",
+     "no_description": "无描述",
+     "saved": "连接器已更新",
+     "save_error": "更新连接器失败"
+    },
+    "tool_description": "描述",
+    "tool_route": "路由",
+    "tool_input_schema": "输入架构",
+    "tool_no_schema": "此工具没有输入参数。",
+    "tool_output_schema": "输出架构",
+    "openapi_import": {
+     "title": "添加 OpenAPI 文件，为模型提供工具访问",
+     "formats": "JSON 或 YAML · 最大 {max_size_mb} MB",
+     "choose_file": "选择文件",
+     "file_input_label": "OpenAPI 文件",
+     "or": "或",
+     "url_label": "OpenAPI 文件 URL",
+     "url_placeholder": "https://example.com/openapi.json",
+     "use_url": "使用 URL",
+     "spec_too_large": "此 OpenAPI 规范过大。上限为 {max_size_mb} MB。",
+     "invalid_url": "请输入有效的公共 http 或 https URL。",
+     "verify_failed": "无法检查此 OpenAPI 规范。请重试。",
+     "no_modify_permission": "你没有权限修改此连接器。"
+    },
+    "openapi_spec": {
+     "menu_trigger": "导入自 OpenAPI",
+     "imported_from": "（导入自 {source}）",
+     "menu_download_original": "下载原始文件",
+     "menu_update": "更新",
+     "menu_delete": "删除",
+     "delete_confirm": "删除 OpenAPI",
+     "delete_failed": "无法删除 OpenAPI 规范。请重试。",
+     "delete_confirm_title": "删除此 OpenAPI 规范？",
+     "delete_confirm_description": "这会移除存储的规范及从中导入的所有工具。你需要原始文件或 URL 才能重新导入。",
+     "update_dialog_title": "更新 OpenAPI 规范",
+     "update_dialog_description": "检查规范的新版本。在工具被替换之前，你将先审阅其变化。",
+     "update_input_title": "添加新的 OpenAPI 文件",
+     "update_failed": "无法更新工具。请重试。",
+     "update_conflict": "OpenAPI 规范在此期间发生了变化。请重新检查新版本。"
+    },
+    "openapi_review": {
+     "title": "从 OpenAPI 导入工具",
+     "title_update": "从 OpenAPI 更新工具",
+     "description": "导入前请审阅提取的工具。模型将使用它们的名称和描述来了解如何使用它们。",
+     "description_update": "在工具被替换之前审阅其变化。模型将使用它们的名称和描述来了解如何使用它们。",
+     "close": "关闭审阅",
+     "search": "搜索工具、端点…",
+     "no_results": "没有符合筛选条件或搜索条件的结果。",
+     "count": "{count, plural, one {# 个工具} other {# 个工具}}",
+     "cancel": "取消",
+     "validate": "验证并添加工具",
+     "validate_update": "验证并更新工具",
+     "add_failed": "无法添加工具。请重试。",
+     "groups": {
+      "added": "已添加",
+      "modified": "已修改",
+      "removed": "已移除",
+      "unchanged": "未更改",
+      "discarded": "已丢弃"
+     },
+     "changes": {
+      "route_changed": "路由已更改",
+      "description_changed": "描述已更改",
+      "input_schema_changed": "参数已更改",
+      "output_schema_changed": "响应已更改"
+     },
+     "before": "更改前：",
+     "tools_label": "工具",
+     "discarded_routes_label": "已丢弃的路由",
+     "openapi_version": "OpenAPI {version}",
+     "status": {
+      "heading": "分析",
+      "warnings_count": "{count, plural, one {# 个警告} other {# 个警告}}",
+      "source_label": "来源",
+      "badges": {
+       "error": "错误",
+       "warning": "警告",
+       "success": "成功"
+      },
+      "error_title": "无法处理 OpenAPI",
+      "tools_description": "{count, plural, one {# 条路由可转换为工具} other {# 条路由可转换为工具}}",
+      "discarded_routes_description": "{count, plural, one {# 条路由无法转换为工具} other {# 条路由无法转换为工具}}",
+      "warning_titles": {
+       "openapi_version_downgraded": "OpenAPI 版本",
+       "connector_host_mismatch": "服务器主机",
+       "current_spec_unreadable": "当前规范",
+       "unknown": "警告"
+      }
+     },
+     "errors": {
+      "invalid_json": "文件不是有效的 JSON（第 <strong>{line}</strong> 行，第 <strong>{column}</strong> 列）。",
+      "invalid_yaml": "文件不是有效的 YAML。",
+      "not_json_or_yaml": "文件既不是 JSON 也不是 YAML。",
+      "not_openapi": "此文件不是 OpenAPI 规范。",
+      "swagger_2_unsupported": "不支持 Swagger 2.0。请先将其转换为 OpenAPI 3。",
+      "unsupported_openapi_version": "不支持 OpenAPI <strong>{version}</strong>。请使用 OpenAPI 3.0、3.1 或 3.2。",
+      "external_ref": "{count, plural, one {此文件使用了一个外部引用（<strong>{first_ref}</strong>）。} other {此文件使用了 <strong>#</strong> 个外部引用，例如 <strong>{first_ref}</strong>。}}请先将 OpenAPI 打包为单个文件。",
+      "root_not_object": "此文件不是 OpenAPI 规范。",
+      "spec_too_deep": "此 OpenAPI 嵌套过深，无法处理。",
+      "invalid_openapi": "此 OpenAPI 在 <strong>{location}</strong> 处无效。",
+      "unprocessable": "无法将此 OpenAPI 文件转换为工具。",
+      "no_tools": "{discarded_route_count, plural, =0 {此 OpenAPI 文件没有任何操作。} one {唯一的路由无法转换为工具。原因见下方。} other {# 条路由均无法转换为工具。原因见下方。}}",
+      "spec_url_unreachable": "无法访问 <strong>{url}</strong>。",
+      "spec_url_timeout": "<strong>{url}</strong> 响应超时。",
+      "spec_url_http_error": "<strong>{url}</strong> 返回了 HTTP <strong>{status_code}</strong>。{status_code, select, 401 { 该 URL 必须是公开的，无需身份验证。} 403 { 该 URL 必须是公开的，无需身份验证。} other {}}",
+      "spec_url_redirects": "<strong>{url}</strong> 重定向到 <strong>{location}</strong>。请改用最终 URL。"
+     },
+     "warnings": {
+      "openapi_version_downgraded": "OpenAPI <strong>{version}</strong> 将按 3.1 处理：3.2 特有的功能将被忽略。",
+      "connector_host_mismatch": "OpenAPI 服务器（<strong>{spec_host}</strong>）与连接器主机（<strong>{connector_host}</strong>）不同。操作将在连接器主机上调用。",
+      "current_spec_unreadable": "无法读取当前规范，因此工具未与其进行比较：全部显示为已添加。"
+     },
+     "discard_reasons": {
+      "invalid_openapi": "<strong>{location}</strong> 处的操作无效。",
+      "invalid_component_reference": "使用了无效的组件：<strong>{location}</strong>。",
+      "unresolved_base_path_variables": "服务器 URL 路径使用了未赋值的变量（<strong>{variables}</strong>），因此无法构建此路由的 URL。",
+      "server_host_mismatch": "由其他主机（<strong>{host}</strong>）而非{reference, select, connector {连接器} other {主 API}}（<strong>{reference_host}</strong>）提供服务，因此连接器无法调用它。",
+      "duplicate_route": "与更早声明的 <strong>{conflicting_route}</strong> 解析为相同的 URL。",
+      "base_path_mismatch": "不以 <strong>{base_path}</strong>（连接器 URL 的路径）开头。",
+      "deprecated": "在规范中标记为已弃用。",
+      "missing_oauth2_scopes": "需要连接器缺少的 OAuth 权限范围：<strong>{scopes}</strong>。",
+      "unsafe_path": "其路径可能向连接器 URL 之外发送请求，例如使用 <strong>..</strong> 或 <strong>//</strong>。"
+     }
+    }
+   },
+   "notEnabled": "此连接器未启用。请联系工作区管理员。",
+   "automaticSyncing": "自动同步",
+   "privacy": {
+    "title": "隐私与安全",
+    "description": "你的数据已加密且安全。我们绝不会存储你的凭据。"
+   },
+   "error": {
+    "title": "连接错误",
+    "description": "无法建立连接。请重试。"
+   },
+   "addConnector": {
+    "dialogTitle": "创建连接",
+    "titleLabel": "标题",
+    "titlePlaceholder": "例如：内部文档",
+    "namePlaceholder": "连接器名称",
+    "protocolLabel": "协议",
+    "protocols": {
+     "mcp": "MCP",
+     "http": "HTTP"
+    },
+    "protocol_descriptions": {
+     "mcp": "连接到 MCP 服务器",
+     "http": "连接到 API"
+    },
+    "protocol_wip_label": "预览",
+    "serverLabel": "服务器",
+    "serverPlaceholder": "https://my-mcp-server.example.com/mcp",
+    "httpServerPlaceholder": "https://api.example.com",
+    "descriptionLabel": "描述",
+    "descriptionPlaceholder": "此连接器有什么用途？",
+    "headerNameLabel": "请求头名称",
+    "headerNamePlaceholder": "Authorization",
+    "headerValueLabel": "Authorization 请求头值",
+    "headerValuePlaceholder": "令牌（可选）",
+    "headerValuePlaceholderRequired": "令牌",
+    "authenticationMethodLabel": "身份验证方式",
+    "authenticationMethodAutoDetect": "自动检测",
+    "authenticationMethodSelect": "选择身份验证方式",
+    "authenticationMethodDetecting": "检测中...",
+    "detailsSectionLabel": "详细信息",
+    "connectorNameLabel": "连接器名称",
+    "authenticationSectionLabel": "身份验证",
+    "visibilitySectionLabel": "可见性",
+    "configurationSectionLabel": "配置",
+    "availabilitySectionLabel": "可用性",
+    "visibilityPersonalLabel": "个人",
+    "visibilityPersonalDescription": "只有你可以找到并使用此连接器",
+    "visibilityWorkspaceLabel": "工作区",
+    "visibilityWorkspaceDescription": "此工作区中的任何人都可以找到并使用此连接器。",
+    "visibilityOrgLabel": "组织",
+    "visibilityOrgDescription": "此组织中的任何人都可以找到并使用此连接器。",
+    "visibilityLabel": "此连接器将在你的组织内共享",
+    "visibilityLabelWorkspace": "此连接器将在你的工作区内共享",
+    "visibilityLabelInfo": "可见性",
+    "visibilityOptions": {
+     "private": "私有",
+     "shared_workspace": "工作区",
+     "shared_org": "组织",
+     "shared_global": "全局"
+    },
+    "visibilityInfo": {
+     "private": "此连接器仅你自己可见",
+     "shared_workspace": "此连接器将在你的工作区内共享",
+     "shared_org": "此连接器将在你的组织内共享",
+     "shared_global": "此连接器对所有人可见"
+    },
+    "cancelButtonText": "取消",
+    "connectButtonText": "连接",
+    "connectingButtonText": "连接中...",
+    "saveButtonText": "保存",
+    "createAndConnectButtonText": "创建并连接",
+    "addConnectorButtonText": "添加连接器",
+    "advancedLabel": "高级",
+    "connectErrorLabel": "无法连接到服务器。请检查你的连接配置。",
+    "connectErrorLimitLabel": "你的组织已达到连接器数量上限。请删除未使用的连接器，或联系支持团队提高上限。",
+    "customConnectorsDisabledLabel": "自定义连接器已被禁用。请联系你的管理员。",
+    "server_unreachable_diagnostics": {
+     "button": "运行诊断"
+    },
+    "oauthLaunchErrorLabel": "连接器已创建，但无法启动 OAuth 流程。请打开该连接器并再次尝试连接。",
+    "conflictErrorLabel": "连接器名称已存在于组织中。",
+    "authMethods": {
+     "NO_AUTH": "无身份验证",
+     "OAUTH2": "OAuth2.1",
+     "HTTP": "API 令牌验证",
+     "CUSTOM": "自定义"
+    },
+    "authMethodDescriptions": {
+     "NO_AUTH": "服务器可公开访问，无需凭据。",
+     "OAUTH2": "通过 OAuth 2.1 进行身份验证，可使用用户登录或客户端凭据。",
+     "CUSTOM": "使用请求头进行身份验证，例如 API 密钥或 Bearer 令牌。"
+    },
+    "authMethodsErrors": {
+     "INVALID": "MCP 连接需要更多信息或无效",
+     "OAUTH2_CLIENT_INFO_REQUIRED": "OAuth2 身份验证需要客户端 ID",
+     "error_code": {
+      "server_unreachable": "完全无法访问服务器。请检查 URL 并确保服务器正在运行。",
+      "mcp_initialization_failed": "服务器可以访问，但 MCP 初始化失败。URL 可能未指向有效的 MCP 服务器。",
+      "unexpected_http_status": "服务器返回了 200（成功的 MCP 握手）或 401/403（身份验证质询）以外的 HTTP 状态。URL 可能未指向有效的 MCP 服务器。",
+      "http_auth_failed": "服务器拒绝了提供的 HTTP 身份验证。请检查凭据并重试。",
+      "oauth_metadata_not_found": "服务器返回了 401/403，但未找到 OAuth 授权服务器。已尝试通过受保护资源元数据（RFC 9728）进行 OAuth 发现，但未找到 authorization_servers 条目。",
+      "oauth_metadata_fetch_failed": "受保护资源元数据指向了一个授权服务器，但获取其 /.well-known/oauth-authorization-server 文档失败。",
+      "oauth_no_auth_servers": "成功检索到 /.well-known/oauth-protected-resource 文档，但其 authorization_servers 数组为空或缺失。",
+      "oauth_client_registration_failed": "OAuth 元数据通告了 registration_endpoint，但注册新客户端的 POST 请求返回错误，或响应无法解析为有效的客户端凭据。请尝试手动提供你的客户端 ID 和客户端密钥。",
+      "oauth_missing_credentials": "需要手动提供 OAuth 凭据，但未提供。请提供客户端 ID 和客户端密钥。",
+      "oauth_server_not_protected": "服务器未在预期时返回 401/403 质询。它可能不需要身份验证，或 URL 不正确。",
+      "oauth_insecure_endpoint": "服务器的 OAuth 元数据通告了非 HTTPS 端点。RFC 8414 要求 issuer、authorization 和 token 端点使用 HTTPS。请联系服务器管理员修复其 OAuth 配置。",
+      "unknown": "身份验证检测因未分类的原因失败。请检查服务器 URL 并重试。"
+     }
+    },
+    "headerValueWarning": "如果定义了令牌值，它将应用于你的整个组织。如果留空，每个用户在连接时都需要提供自己的令牌。",
+    "headerValueDefaultCredentialsInfo": "你提供的请求头值将存储为此连接器的默认连接。",
+    "hidePassword": "隐藏密码",
+    "showPassword": "显示密码",
+    "oauthAdvancedLabel": "高级 OAuth 设置",
+    "oauthConfigIncompleteTitle": "OAuth 配置不完整",
+    "oauthClientInfoRequiredAlert": "此连接器不支持动态客户端注册，你必须提供客户端信息。",
+    "oauthDiscoveredConfigIncompleteAlert": "发现的此连接器 OAuth 配置不完整，你必须提供更多信息。",
+    "oauthConfigCompleteTitle": "OAuth 配置完整",
+    "oauthConfigCompleteAlert": "OAuth 配置看起来没有问题。你可以创建连接器了。",
+    "serverDocumentation": {
+     "body": "你可以在<link>此处</link>找到有关此服务器 OAuth 配置的更多信息。"
+    },
+    "oauthFlow": {
+     "title": "OAuth 流程",
+     "description": "选择此连接器如何向 OAuth 服务器进行身份验证。",
+     "label": "OAuth 流程",
+     "AUTH_CODE_DCR": "授权码 - 动态注册（DCR）",
+     "AUTH_CODE_CUSTOM": "授权码 - 自定义凭据",
+     "CLIENT_CREDENTIALS": "客户端凭据"
+    },
+    "tokenEndpointAuthMethod": {
+     "label": "令牌端点身份验证",
+     "client_secret_post": "POST",
+     "client_secret_post_description": "通过 POST 正文发送客户端密钥",
+     "client_secret_basic": "Basic",
+     "client_secret_basic_description": "通过 Basic 验证发送客户端密钥"
+    },
+    "clientCredentialsInfo": {
+     "title": "连接凭据",
+     "body": "客户端 ID 和密钥将在你连接时输入，而不是在此处。"
+    },
+    "clientCredentialsNotSupportedTitle": "不支持客户端凭据",
+    "clientCredentialsNotAdvertised": "此服务器未通告对客户端凭据授予方式的支持。创建连接器前请先确认其受支持。",
+    "authorizationServer": {
+     "title": "OAuth 授权服务器",
+     "description": "从服务器发现的授权服务器设置。如有需要可覆盖它们。",
+     "issuerLabel": "Issuer URL",
+     "issuerPlaceholder": "https://auth.example.com",
+     "authorizationEndpointLabel": "授权 URL",
+     "authorizationEndpointPlaceholder": "https://auth.example.com/authorize",
+     "tokenEndpointLabel": "令牌 URL",
+     "tokenEndpointPlaceholder": "https://auth.example.com/token",
+     "registrationEndpointLabel": "注册 URL",
+     "registrationEndpointPlaceholder": "https://auth.example.com/register",
+     "resourceUrlLabel": "资源 URL",
+     "resourceUrlPlaceholder": "https://api.example.com",
+     "pkceLabel": "支持 PKCE（S256）"
+    },
+    "scopes": {
+     "title": "OAuth 权限范围",
+     "description": "OAuth 流程中请求的权限范围。启用你需要的，或添加你自己的。",
+     "addPlaceholder": "添加权限范围",
+     "addAriaLabel": "添加权限范围"
+    },
+    "resetDefaults": "重置为默认值",
+    "importMetadata": {
+     "alertTitle": "服务器上未发现 OAuth 配置",
+     "alertDescription": "请在下方填写或导入。",
+     "importedAlertTitle": "OAuth 配置已导入",
+     "importedAlertDescription": "你可以导入另一个配置来替换它。",
+     "trigger": "导入",
+     "title": "导入 OAuth 配置",
+     "description": "通过粘贴 JSON，从 .well-known/oauth-authorization-server 或 .well-known/openid-configuration 文档导入授权服务器设置。",
+     "jsonLabel": "元数据 JSON",
+     "cancel": "取消",
+     "submit": "导入",
+     "errors": {
+      "invalid_json": "这不是有效的 JSON。",
+      "invalid_metadata": "这不是有效的 OAuth 授权服务器或 OpenID 配置文档。它必须至少包含有效的 issuer 和令牌端点。",
+      "invalid_metadata_fields": "这不是有效的 OAuth 授权服务器或 OpenID 配置文档。缺失或无效的字段：{fields}。"
+     }
+    },
+    "advancedHeadersLabel": "高级请求头设置",
+    "globalHeadersAlertTitle": "全局请求头",
+    "globalHeadersAlertBody": "无论使用哪个连接，每个 HTTP 请求都会发送的请求头。",
+    "globalHeaderNamePlaceholder": "请求头名称",
+    "globalHeaderValuePlaceholder": "请求头值",
+    "globalHeaderNameLabel": "全局请求头",
+    "globalHeaderValueLabel": "值",
+    "showHeaderValueAriaLabel": "显示请求头值",
+    "hideHeaderValueAriaLabel": "隐藏请求头值",
+    "authorizationScheme": {
+     "label": "授权方案",
+     "custom": "自定义"
+    },
+    "connectionHeaderLabel": "连接请求头名称",
+    "connectionHeaderNamePlaceholder": "请求头名称",
+    "connectionHeaderNameHint": "携带凭据的请求头。每个用户在连接时输入请求头的值。",
+    "connectionHeaderValuePlaceholder": "请求头值",
+    "redirectUriLabel": "重定向 URI",
+    "redirectUriCopied": "重定向 URI 已复制到剪贴板",
+    "copyRedirectUriAriaLabel": "复制重定向 URI",
+    "clientIdLabel": "客户端 ID",
+    "clientIdPlaceholder": "输入你的 OAuth2 客户端 ID",
+    "clientSecretLabel": "客户端密钥",
+    "clientSecretPlaceholder": "输入你的 OAuth2 客户端密钥",
+    "hideClientSecretAriaLabel": "隐藏客户端密钥",
+    "showClientSecretAriaLabel": "显示客户端密钥",
+    "iconAlt": "图标",
+    "optional": "可选",
+    "nameMaxLengthLabel": "名称的最大长度不能超过 {maxLength}。",
+    "nameFormatError": "名称只能使用 a-z、A-Z、0-9，或包含下划线和短划线。",
+    "descriptionMaxLength": "描述必须少于 {maxLength} 个字符",
+    "invalidUrl": "请输入有效的 URL",
+    "fieldRequired": "此字段为必填项",
+    "invalidServerUrl": "请输入有效的服务器 URL",
+    "serverUrlHasCredentials": "服务器 URL 在查询参数（{param}）中包含了凭据。请改用 Authorization 请求头字段。",
+    "connectorCreatedSuccess": "连接器创建成功！",
+    "validationErrors": {
+     "api_token_required": "必须填写 API 令牌。",
+     "title_required": "必须填写连接器标题。",
+     "title_max": "连接器标题必须少于 255 个字符。",
+     "title_alphanumeric": "连接器标题必须至少包含一个字母或数字。",
+     "server_required": "必须填写连接器服务器。",
+     "client_id_required": "必须填写客户端 ID。",
+     "client_secret_required_for_basic": "需要客户端密钥才能在 HTTP Basic 请求头中发送。",
+     "oauth_config_required": "此服务器需要一些 OAuth 配置。",
+     "dcr_registration_endpoint_required": "动态客户端注册需要注册端点。请提供一个，或选择其他流程。",
+     "endpoint_url_invalid": "请输入有效的 URL。",
+     "endpoint_required": "此端点为必填项。",
+     "header_name_required": "必须填写请求头名称。",
+     "header_name_invalid": "请求头<b>名称</b>无效。请注意，你将在下一步提供连接请求头的<b>值</b>。",
+     "global_header_name_invalid": "请求头名称无效。",
+     "header_value_required": "必须填写请求头值。",
+     "header_duplicate": "此请求头在全局和连接中都已定义。"
+    }
+   },
+   "browseTree": {
+    "root": "根目录",
+    "title": "选择要同步的文件夹",
+    "description": "浏览你的 SharePoint 结构，并选择要索引的网站、驱动器或文件夹。",
+    "startFullSync": "开始完整同步",
+    "startSyncWithCount": "开始同步（已选择 {count} 项）",
+    "toastSuccess": "同步已成功启动。",
+    "toastError": "同步启动失败。请重试。",
+    "loadError": "加载文件夹结构失败。",
+    "emptyFolder": "此文件夹为空。",
+    "selectionsLoadError": "无法加载现有选择。确认后将替换之前的任何范围缩小设置。",
+    "cancel": "取消"
+   },
+   "oauthConnectionDialog": {
+    "title": "完成身份验证",
+    "description": "请在弹出窗口中完成连接器身份验证以继续。",
+    "waitingForCompletion": "正在等待身份验证完成...",
+    "openAgain": "再次打开弹出窗口",
+    "cancel": "取消",
+    "errors": {
+     "popupBlocked": "身份验证弹出窗口被你的浏览器拦截了。请允许弹出窗口并重试。",
+     "oauthFailed": "身份验证未能完成。请重试。"
+    }
+   },
+   "sharepointServerCredentialsDialog": {
+    "title": "连接 SharePoint Server",
+    "description": "输入配置 SharePoint Server 连接所需的凭据。",
+    "submit": "保存凭据",
+    "cancel": "取消",
+    "fields": {
+     "site_url": {
+      "label": "网站 URL",
+      "placeholder": "https://sharepoint.contoso.com/sites/Marketing"
+     },
+     "sharepoint_username": {
+      "label": "SharePoint 用户名",
+      "placeholder": "jdoe"
+     },
+     "sharepoint_password": {
+      "label": "SharePoint 密码",
+      "placeholder": "输入 SharePoint 密码"
+     },
+     "sharepoint_domain": {
+      "label": "SharePoint 域",
+      "placeholder": "CONTOSO"
+     },
+     "ad_username": {
+      "label": "Active Directory 用户名",
+      "placeholder": "admin"
+     },
+     "ad_password": {
+      "label": "Active Directory 密码",
+      "placeholder": "输入 Active Directory 密码"
+     },
+     "ad_domain": {
+      "label": "Active Directory 域",
+      "placeholder": "CONTOSO"
+     },
+     "ad_server": {
+      "label": "Active Directory 服务器",
+      "placeholder": "dc.contoso.local"
+     },
+     "ad_search_base": {
+      "label": "Active Directory 搜索基准",
+      "placeholder": "DC=contoso,DC=local"
+     }
+    },
+    "showPassword": "显示密码",
+    "hidePassword": "隐藏密码",
+    "validation": {
+     "required": "此字段为必填项。",
+     "invalidUrl": "请输入有效的 URL。"
+    }
+   },
+   "discovery": {
+    "title": "身份验证发现",
+    "msTotal": "总计 {ms}ms",
+    "started": "开始于 {time}",
+    "statusRunning": "运行中...",
+    "statusAwaitingConsent": "等待用户同意",
+    "statusAuthorizing": "正在授权...",
+    "statusComplete": "完成",
+    "statusError": "错误",
+    "statusCancelled": "已取消",
+    "collapseAll": "全部折叠",
+    "expandAll": "全部展开",
+    "copied": "已复制",
+    "copyAsJson": "复制为 JSON",
+    "cancel": "取消",
+    "selectStepHint": "选择一个步骤以查看其详细信息",
+    "consent": {
+     "title": "需要用户同意",
+     "description": "授权页面已在你的浏览器中打开。授予权限后，请回到此标签页，流程将自动继续。如果页面未打开，请点击下方按钮。",
+     "openAuthPage": "打开授权页面",
+     "placeholder": "在此粘贴授权码",
+     "submitCode": "提交授权码"
+    },
+    "statusBadge": {
+     "pending": "...",
+     "ok": "OK",
+     "error": "ERR",
+     "skipped": "SKIP"
+    },
+    "detail": {
+     "request": "请求",
+     "copyAsCurl": "复制为 curl",
+     "headers": "请求头（{count}）",
+     "body": "正文",
+     "response": "响应 — {status}",
+     "likelyCause": "可能原因：",
+     "suggestedFix": "建议修复：",
+     "rawResponse": "原始响应",
+     "scopeMismatch": "权限范围不匹配",
+     "requested": "请求的：",
+     "granted": "授予的：",
+     "missing": "缺失：",
+     "opaqueToken": "不透明令牌（非 JWT）",
+     "jwtHeader": "JWT 头",
+     "jwtPayload": "JWT 载荷",
+     "expires": "过期时间",
+     "fromNow": "（{time} 后）",
+     "attempt": "第 {index} 次尝试",
+     "authMethod": "验证方式：",
+     "registrationEndpoint": "注册端点：",
+     "yes": "是",
+     "no": "否",
+     "pkceRequired": "需要 PKCE：",
+     "scopes": "权限范围：",
+     "urlParameters": "URL 参数",
+     "realm": "Realm：",
+     "resourceMetadata": "资源元数据：",
+     "raw": "原始内容：",
+     "metadata": "元数据",
+     "capabilities": "功能"
+    },
+    "stepLabels": {
+     "transport_detection": "传输检测",
+     "www_authenticate_parse": "WWW-Authenticate 解析",
+     "protected_resource_metadata": "受保护资源元数据",
+     "authorization_server_metadata": "授权服务器元数据",
+     "auth_method_detection": "验证方式检测",
+     "dynamic_client_registration": "动态客户端注册",
+     "authorization_url": "授权 URL 构建",
+     "user_consent": "用户同意",
+     "token_exchange": "令牌交换",
+     "token_validation": "令牌验证",
+     "mcp_initialize": "MCP 初始化"
+    },
+    "stepSummary": {
+     "transport_detection": {
+      "ok": "服务器响应 {status}",
+      "error": "无法访问服务器",
+      "pending": "正在连接服务器...",
+      "skipped": "已跳过 — {reason}"
+     },
+     "www_authenticate_parse": {
+      "ok": "Bearer 方案，realm={realm}",
+      "okNoRealm": "检测到 Bearer 方案",
+      "error": "没有 WWW-Authenticate 请求头",
+      "pending": "正在解析验证请求头...",
+      "skipped": "已跳过 — {reason}"
+     },
+     "protected_resource_metadata": {
+      "ok": "在 {url} 找到",
+      "warning": "未找到 — 服务器可能不符合 MCP 规范（RFC 9728）",
+      "error": "在所有已知 URL 中均未找到",
+      "pending": "正在获取元数据...",
+      "skipped": "已跳过 — {reason}"
+     },
+     "authorization_server_metadata": {
+      "ok": "在 {url} 找到",
+      "error": "未找到",
+      "pending": "正在获取元数据...",
+      "skipped": "已跳过 — {reason}"
+     },
+     "auth_method_detection": {
+      "ok": "{method}",
+      "okWithPkce": "{method}，PKCE {pkceMethod}",
+      "error": "验证方式检测失败",
+      "pending": "正在检测验证方式...",
+      "skipped": "已跳过 — {reason}"
+     },
+     "dynamic_client_registration": {
+      "ok": "客户端已注册：{clientId}",
+      "error": "注册失败",
+      "skipped": "已跳过 — {reason}",
+      "pending": "正在注册客户端..."
+     },
+     "authorization_url": {
+      "ok": "URL 已用 PKCE S256 构建",
+      "error": "构建授权 URL 失败",
+      "pending": "正在构建 URL...",
+      "skipped": "已跳过 — {reason}"
+     },
+     "user_consent": {
+      "ok": "已收到授权码",
+      "error": "同意超时",
+      "pending": "正在等待授权码...",
+      "skipped": "已跳过 — {reason}"
+     },
+     "token_exchange": {
+      "ok": "已收到访问令牌",
+      "error": "令牌交换失败",
+      "pending": "正在用授权码换取令牌...",
+      "skipped": "已跳过 — {reason}"
+     },
+     "token_validation": {
+      "ok": "JWT 解码成功",
+      "okOpaque": "不透明令牌（非 JWT）",
+      "error": "令牌验证失败",
+      "pending": "正在验证令牌...",
+      "skipped": "已跳过 — {reason}"
+     },
+     "mcp_initialize": {
+      "ok": "MCP 服务器已连接",
+      "error": "初始化请求失败",
+      "pending": "正在初始化 MCP 会话...",
+      "skipped": "已跳过 — {reason}"
+     },
+     "notStarted": "等待中...",
+     "skipped": "已跳过"
+    },
+    "server_info": {
+     "version": "版本：",
+     "protocol": "协议：",
+     "tools_heading": "工具（{count}）",
+     "no_tools": "无可用工具",
+     "prompts_heading": "提示（{count}）",
+     "no_prompts": "无可用提示",
+     "prompt_argument_name": "名称",
+     "prompt_argument_description": "描述",
+     "prompt_argument_required": "必填",
+     "no_arguments": "无参数",
+     "instructions_heading": "指令"
+    }
+   },
+   "overview": {
+    "sortLabel": "排序方式",
+    "sortOptions": {
+     "name": "按字母顺序",
+     "created_at": "创建日期",
+     "modified_at": "最后更新"
+    },
+    "tabPersonal": "我的连接器",
+    "tabShared": "分享给我的",
+    "tabAll": "全部",
+    "sectionNeedsAttention": "需要注意",
+    "sectionConnected": "已连接",
+    "sectionNotConnected": "未连接",
+    "sectionWorkspace": "工作区中的连接器",
+    "sectionOrganization": "组织中的连接器",
+    "emptyTitle": "尚未添加连接器",
+    "emptyDescription": "连接应用和数据源，让 AI 能够搜索、回答，并基于你日常使用的上下文采取行动。",
+    "noConnectorsFound": "未找到连接器",
+    "tryAdjustingSearchQuery": "请尝试调整搜索关键词",
+    "tryAdjustingFilters": "请尝试选择其他类别",
+    "sharedEmptyTitle": "暂无共享连接器",
+    "sharedEmptyDescription": "工作区中共享的连接器或管理员推荐的连接器将显示在这里。",
+    "errorLoadingConnectors": "加载连接器出错。",
+    "errorLoadingConnectorsDescription": "连接器加载失败。请稍后重试。",
+    "browseMarketplace": "浏览市场",
+    "searchFooterPrompt": "找不到想要的内容？"
+   },
+   "categoryFilter": {
+    "buttonLabel": "筛选条件",
+    "label": "类别",
+    "clear": "全部清除"
+   },
+   "categories": {
+    "popular": "热门",
+    "cloud": "云服务",
+    "commerce": "电商",
+    "communication": "通信",
+    "creative": "创意",
+    "data": "数据",
+    "development": "开发",
+    "education": "教育",
+    "finance": "金融",
+    "health": "健康",
+    "hr": "人力资源",
+    "knowledge": "知识",
+    "legal": "法律",
+    "marketing": "营销",
+    "media": "媒体",
+    "productivity": "效率",
+    "science": "科学",
+    "security": "安全",
+    "travel": "旅行",
+    "other": "其他",
+    "custom": "自定义"
+   }
+  },
+  "ExternalProviders": {
+   "tabTitle": "外部提供商",
+   "title": "外部提供商",
+   "subtitle": "Studio 可作为你支持的第三方提供商的 AI 网关。在下方添加你的 API 密钥，即可在我们的 /chat/completions API 中解锁外部模型。",
+   "manageKeys": "管理提供商密钥",
+   "keysDescription": "Studio 可作为你支持的第三方提供商的 AI 网关。在下方添加你的 API 密钥，即可在我们的 /chat/completions API 中解锁外部模型。",
+   "documentation": "文档",
+   "requestProvider": "申请添加提供商",
+   "requestProviderToast": "请使用侧边栏中的帮助按钮联系支持团队。",
+   "tableHeaders": {
+    "provider": "提供商",
+    "apiKey": "API 密钥",
+    "customEndpoint": "端点",
+    "createdAt": "创建时间",
+    "actions": "操作"
+   },
+   "noKeyConfigured": "-",
+   "addKey": "添加密钥",
+   "actions": {
+    "update": "更新 API 密钥",
+    "configureEndpoint": "配置端点",
+    "delete": "删除 API 密钥"
+   },
+   "validation": {
+    "apiKeyRequired": "必须填写 API 密钥",
+    "invalidUrl": "必须是有效的 URL",
+    "invalidApiKey": "你为 {provider} 提供的 API 密钥无效。请检查你的密钥后重试。"
+   },
+   "addDialog": {
+    "title": "添加 {provider} API 密钥",
+    "subtitle": "在下方粘贴你的 API 密钥以启用它。",
+    "apiKeyLabel": "API 密钥",
+    "customEndpointLabel": "端点（可选）",
+    "customEndpointPlaceholder": "https://your-proxy.example.com/provider",
+    "cancel": "取消",
+    "submit": "添加 API 密钥",
+    "success": "API 密钥添加成功",
+    "error": "添加 API 密钥失败：{error}"
+   },
+   "updateDialog": {
+    "title": "更新你的 {provider} API 密钥",
+    "subtitle": "在下方输入你的新 API 密钥。这将替换当前密钥。",
+    "newApiKeyLabel": "新 API 密钥",
+    "cancel": "取消",
+    "submit": "更新 API 密钥",
+    "success": "API 密钥更新成功",
+    "error": "更新 API 密钥失败：{error}"
+   },
+   "deleteDialog": {
+    "title": "删除 {provider} API 密钥？",
+    "subtitle": "此操作将立即移除对此提供商的访问。如果之后在 API 中调用关联的模型，将会导致错误。",
+    "cancel": "取消",
+    "submit": "删除 API 密钥",
+    "success": "API 密钥删除成功",
+    "error": "删除 API 密钥失败：{error}"
+   },
+   "configureEndpointDialog": {
+    "title": "配置 {provider} 端点",
+    "subtitle": "设置端点 URL，让请求通过私有代理或网关路由，而不是提供商的公共 API。",
+    "label": "端点 URL",
+    "placeholder": "https://your-proxy.example.com/provider",
+    "cancel": "取消",
+    "submit": "保存端点",
+    "success": "端点更新成功",
+    "error": "更新端点失败：{error}"
+   }
+  },
+  "ErrorMessage": {
+   "dashboard": {
+    "1001": "未找到组织。",
+    "1002": "你不是此组织的成员。",
+    "1012": "此功能仅对 Enterprise 套餐的组织可用。",
+    "1015": "无法启动 SCIM 同步。请检查 SAML SSO 已启用且预配方式为 SCIM，然后重试。",
+    "1016": "此 SCIM 同步任务已不存在。",
+    "1017": "无法轮换 SCIM 持有者令牌。请重试。",
+    "1018": "请先选择 SCIM 作为预配方式，再轮换其持有者令牌。",
+    "1019": "此组织没有 SCIM 连接。请联系 Mistral 支持。",
+    "1021": "此功能对你的组织不可用。",
+    "1120": "未找到组织成员",
+    "1121": "要退出组织，还需要至少另一位所有者",
+    "1122": "你没有执行此操作的权限",
+    "1125": "管理组织成员需要有效的订阅。",
+    "1127": "无法停用 SSO。如果预配方式为 SCIM，请先切换到其他预配方式，然后重试。",
+    "3001": "此组织有有效的本地部署许可证，无法删除。",
+    "4001": "向此手机号码发送验证码时出错。请重试或联系我们的支持团队。",
+    "4002": "我们尚不支持验证中国大陆的手机号码。请更换其他号码重试。",
+    "5001": "你的邀请链接无效。",
+    "5002": "你的邀请已过期，请让你的组织管理员向你重新发送。",
+    "5003": "此邀请已被使用。",
+    "5004": "你已经是此组织的成员。",
+    "5005": "你输入的电子邮箱无效。",
+    "5007": "加入组织的邀请已发送到其他电子邮箱。请切换账户，或为 {currentEmail} 申请新的邀请。",
+    "6001": "要删除你的组织，必须先取消你的订阅。",
+    "6002": "组织仍有未成功的付款。",
+    "6003": "你没有删除此组织的足够权限。",
+    "7001": "你未通过身份验证。",
+    "7002": "你没有访问此组织的足够权限。",
+    "7003": "你没有任何组织。",
+    "7008": "此成员由你的身份提供商管理，无法在此编辑。",
+    "7009": "此成员未被停用。",
+    "7010": "此成员已停用。请先重新启用该成员。",
+    "8001": "使用同一手机号的免费套餐已在另一个组织中启用。",
+    "8002": "订阅此套餐需要一种付款方式。",
+    "8003": "此套餐已有生效中的订阅。",
+    "8004": "你没有订阅此组织的权限。",
+    "8005": "需要先完成手机号验证。",
+    "8006": "未找到有效的订阅。",
+    "8007": "此手机号码因欺诈活动而被封禁。",
+    "8014": "此组织的账单由其合作伙伴管理。",
+    "9001": "状态无效。",
+    "9002": "你没有访问 API 密钥的权限。",
+    "9003": "创建 API 密钥失败。",
+    "9004": "你没有创建 API 密钥的权限。",
+    "9005": "未找到 API 密钥创建对应的客户。",
+    "9006": "此组织的个人有效 API 密钥数量已达上限。",
+    "9007": "未找到 API 密钥。",
+    "9008": "删除 API 密钥失败。",
+    "9009": "你没有删除 API 密钥的权限。",
+    "9010": "未找到 API 密钥删除对应的客户。",
+    "9011": "你没有访问 API 域的权限。",
+    "9012": "未找到 API 域访问对应的客户。",
+    "9013": "过期日期早于当前时间。",
+    "9014": "无法创建 API 密钥：未找到工作区。",
+    "9015": "有效 Vibe API 密钥数量已达上限。",
+    "9023": "Mistral Vibe Code 在此工作区不可用。请选择其他工作区继续。",
+    "9024": "此工作区未启用 API 密钥。",
+    "9025": "有效 Codestral API 密钥数量已达上限。",
+    "10001": "你有生效中的订阅。请先取消它们。",
+    "10002": "你有未支付的发票。已触发付款重试。",
+    "10003": "你有未支付的发票。请先支付它们。",
+    "10004": "未设置付款方式。",
+    "10005": "未找到付款方式。",
+    "10006": "你没有删除此付款方式的权限。",
+    "11001": "未找到工作区。",
+    "11002": "已存在同名的工作区。",
+    "11003": "未找到工作区成员。",
+    "11004": "工作区成员未获授权。",
+    "11005": "你无权创建工作区。",
+    "11006": "此用户已经是此工作区的成员。",
+    "11007": "在组织中未找到该用户。",
+    "11008": "你无法更新自己的角色。",
+    "11009": "无法归档默认工作区。",
+    "11010": "你无法从默认工作区中移除成员。",
+    "11011": "此组织已达到活跃工作区数量上限。",
+    "11012": "消费限额必须大于 0。",
+    "11013": "你无法设置高于组织消费限额的消费限额。",
+    "12001": "你没有访问 Mistral Vibe Code 的权限。",
+    "13001": "你是某个拥有活跃组织的企业账户的唯一成员。",
+    "14003": "此合作伙伴账户尚未设置账单。请联系 Mistral 进行设置。",
+    "14004": "合作伙伴账户的客户始终无法查看财务数据。",
+    "15002": "用户组名称无效",
+    "15003": "在组织中未找到用户组",
+    "15004": "此用户组已分配到此工作区",
+    "15005": "此用户组未分配到此工作区",
+    "15007": "用户组应将组织作为目标类型",
+    "15008": "此用户组向用户授予管理员角色，移除它将导致组织没有任何管理员",
+    "15009": "用户组工作区分配的目标类型无效",
+    "15010": "此用户的组织角色由用户组管理，无法直接分配",
+    "15011": "必须设置用户组目标类型才能执行此操作",
+    "15012": "无法将用户组分配到默认工作区",
+    "15013": "此用户的工作区角色由用户组管理，无法直接分配",
+    "15014": "无法从工作区中移除此用户，因为该用户是通过用户组分配的",
+    "15016": "此用户组类型已有工作区分配；请先移除所有分配，再更改目标类型",
+    "15018": "嵌套这些用户组会在用户组层级中形成循环。",
+    "15019": "嵌套的用户组必须与其父级属于同一组织且具有相同的目标类型。",
+    "15021": "无法重命名外部管理的用户组",
+    "15022": "无法删除外部管理的用户组",
+    "15024": "无法更改外部管理的用户组的成员"
+   },
+   "albe": {
+    "1100": "此服务账户已不存在。",
+    "1101": "你没有管理此服务账户角色的权限。",
+    "1102": "你无法授予包含你本人所没有权限的角色。",
+    "1103": "一个或多个所选角色无法分配给服务账户。"
+   }
+  },
+  "toolsSettings": {
+   "computer_access": {
+    "title": "电脑访问",
+    "description": "控制 Vibe Work 可以访问成员电脑上的哪些内容。更改会在约五分钟内应用到桌面版。",
+    "enabled": "允许电脑访问",
+    "organization_disabled": "你的组织已停用电脑访问。",
+    "default_read_scope": "默认读取权限",
+    "maximum_read_scope": "最大读取权限",
+    "inherit": "继承",
+    "effective_scope": "生效的默认读取权限",
+    "excluded_paths": "其他排除路径",
+    "excluded_paths_description": "每行一个绝对路径或 ~/ 路径。路径内容和子路径都会被排除。{count, plural, one {# 个路径} other {# 个路径}}为继承而来，无法在此移除。",
+    "invalid_paths": "请输入绝对路径或以 ~/ 开头的路径。",
+    "save_paths": "保存排除路径",
+    "auto_approve": "允许自动批准",
+    "auto_approve_description": "允许成员无需批准即可应用更改。读取限制和 Vibe 自身数据的保护仍然适用。",
+    "scopes": {
+     "authorized_folders": "仅我选择的文件夹",
+     "home_and_authorized_folders": "主文件夹和所选文件夹",
+     "whole_computer": "整台电脑"
+    }
+   },
+   "title": "工具",
+   "lastProductAccess": "“代码”和“工作”标签页必须至少保留一个开启。",
+   "productAccessConflict": {
+    "workTab": "无法关闭“工作”标签页：工作区“{workspace}”中的“代码”标签页已关闭，其成员将没有任何可用标签页。请先在该工作区中重新开启“代码”标签页。",
+    "codeTab": "无法关闭“代码”标签页：工作区“{workspace}”中的“工作”标签页已关闭，其成员将没有任何可用标签页。请先在该工作区中重新开启“工作”标签页。"
+   },
+   "disabledOn": {
+    "badgeLabel": "已停用",
+    "environment": {
+     "label": "在此部署中已停用",
+     "tooltip": "你当前的部署不支持此功能。"
+    },
+    "organization": {
+     "label": "已在组织级别停用",
+     "tooltip": "此功能已被管理员在组织级别停用。"
+    }
+   },
+   "chatWorkMerge": {
+    "label": "待迁移",
+    "entries": {
+     "chat_agentic_harness_enabled": "当聊天和工作标签页合并时，用户可以在快速模式和思考模式之间选择。",
+     "chat_tool_agents_enabled": "当聊天和工作标签页合并时，代理将迁移为技能。",
+     "chat_tool_memories_enabled": "当聊天和工作标签页合并时，记忆将迁移为知识库。",
+     "chat_tool_thinking_mode_enabled": "当聊天和工作标签页合并时，用户可以在快速模式和思考模式之间选择。"
+    }
+   },
+   "entries": {
+    "chat_agentic_harness_enabled": {
+     "title": "工作模式",
+     "description": "允许用户使用工作模式执行多步任务。"
+    },
+    "chat_tool_agents_enabled": {
+     "title": "代理",
+     "description": "允许创建和使用 AI 代理。"
+    },
+    "chat_tool_canvas_enabled": {
+     "title": "画布",
+     "description": "为写作、编码和规划启用协作文档。"
+    },
+    "chat_tool_code_interpreter_enabled": {
+     "title": "代码解释器",
+     "description": "运行代码以分析数据、生成文件和执行计算。"
+    },
+    "chat_tool_image_generation_enabled": {
+     "title": "图像生成",
+     "description": "允许模型根据提示词生成和编辑图像。"
+    },
+    "chat_tool_memories_enabled": {
+     "title": "记忆",
+     "description": "让 {appName} 在对话之间记住上下文。"
+    },
+    "chat_tool_thinking_mode_enabled": {
+     "title": "思考模式",
+     "description": "允许模型在生成回答之前逐步推理。"
+    },
+    "chat_tool_web_search_enabled": {
+     "title": "网页搜索",
+     "description": "让模型浏览网页以获取最新信息。"
+    },
+    "sandbox_enabled": {
+     "title": "沙盒环境",
+     "description": "允许工作模式使用沙盒执行代码、分析文件和生成文件。"
+    },
+    "code_tab_enabled": {
+     "title": "“代码”标签页",
+     "description": "允许用户访问“代码”标签页进行 vibe coding 会话。"
+    },
+    "work_access_enabled": {
+     "title": "“工作”标签页",
+     "description": "允许用户访问“工作”标签页。关闭后，用户仅保留“代码”标签页，但仍可查看分享给他们的聊天。"
+    },
+    "knowledge_base_enabled": {
+     "title": "知识库",
+     "description": "允许用户在工作模式下跨对话保存和使用个人知识库。"
+    },
+    "document_library_enabled": {
+     "title": "文档库",
+     "description": "允许用户在 {appName} 中浏览、创建和附加文档库。"
+    },
+    "temporary_chat_enabled": {
+     "title": "临时聊天",
+     "description": "允许用户在工作模式下发起临时聊天。"
+    }
+   }
+  },
+  "Workspace": {
+   "title": "工作区",
+   "overview": {
+    "done": "完成",
+    "backToWorkspaces": "返回工作区",
+    "seeMore": "查看更多",
+    "seeLess": "收起",
+    "tabs": {
+     "settings": "设置",
+     "apiKeys": "API 密钥",
+     "serviceAccounts": "服务账户",
+     "usage": "用量",
+     "members": "成员",
+     "groups": "用户组",
+     "externalProviders": "外部提供商",
+     "hardenedDeployments": "加固部署",
+     "securedDeployments": "安全部署",
+     "connectors": "连接器",
+     "capabilities": "功能",
+     "noPermissions": "无相应权限",
+     "rateLimits": "配额",
+     "limits": "限制"
+    },
+    "permissionsAndLimits": {
+     "title": "权限与限制",
+     "titleNoLimits": "权限"
+    },
+    "chatSettings": {
+     "title": "聊天设置",
+     "description": "配置你的聊天设置"
+    }
+   },
+   "settings": {
+    "featureDisabledForUser": "你无权访问此页面",
+    "title": "工作区设置",
+    "description": "管理你的工作区设置。",
+    "general": "常规",
+    "iconLabel": "图标",
+    "workspaceIdCopiedToClipboard": "工作区 ID 已复制到剪贴板",
+    "workspaceNameLabel": "名称",
+    "workspaceIdLabel": "工作区 ID",
+    "descriptionLabel": "描述",
+    "descriptionPlaceholder": "工作区描述（可选）",
+    "disableUserApiKeys": "禁用用户 API 密钥",
+    "save": "保存",
+    "updateSuccess": "工作区设置更新成功",
+    "updateError": "工作区设置更新失败",
+    "noEmoji": "无表情符号",
+    "selectEmoji": "选择表情符号",
+    "iconHint": "选择一个表情符号来代表你的工作区",
+    "workspaceNameHint": "将在用户界面和导出内容中显示的易读名称",
+    "nameRequired": "必须填写名称",
+    "nameTooLong": "名称过长",
+    "descriptionTooLong": "描述过长",
+    "iconTooLong": "图标格式无效"
+   },
+   "members": {
+    "featureDisabledForUser": "你无权访问此页面",
+    "title": "成员",
+    "description": "管理你的工作区成员及其角色。",
+    "noResults": "未找到成员。",
+    "search_placeholder": "按姓氏或电子邮箱搜索",
+    "addMember": "添加成员",
+    "addMembersTitle": "添加成员",
+    "defaultWSTooltip": "所有用户都是默认工作区的成员",
+    "noWorkspace": "未找到工作区",
+    "you": "你",
+    "errorAddingMember": "添加成员失败",
+    "cantRemoveMemberDefaultWorkspace": "你无法从默认工作区中移除成员。",
+    "cantRemoveMemberDefaultWorkspaceDescription": "请转到管理面板，在组织级别移除用户。",
+    "goToAdministrationPanel": "管理面板",
+    "alreadyInWorkspace": "已在工作区中",
+    "noRolesAvailable": "没有可用角色",
+    "tableHeaders": {
+     "name": "名称",
+     "email": "电子邮箱",
+     "role": "角色"
+    },
+    "roles": {
+     "admin": "管理员",
+     "A": "管理员",
+     "member": "成员",
+     "M": "成员",
+     "workspace_collaborator": "工作区贡献者",
+     "workspace_contributor": "工作区贡献者",
+     "workspace_admin": "管理员",
+     "mistral_code_user": "Mistral Vibe Code 用户",
+     "vibe_code_cli_user": "Mistral Vibe CLI 用户",
+     "cloud_user": "Mistral Cloud 用户",
+     "dev": "开发者",
+     "workflow_executor": "工作流执行器",
+     "secret_revealer": "机密查看者",
+     "offline_evaluations_manager": "离线评估管理员",
+     "billing": "计费",
+     "user": "用户",
+     "collaborator": "贡献者",
+     "contributor": "贡献者",
+     "dev_collaborator": "开发者贡献者",
+     "dev_contributor": "开发者贡献者",
+     "observability_viewer": "可观测性查看者",
+     "B": "计费"
+    },
+    "organizationRoles": {
+     "orgAdminShort": "组织管理员",
+     "orgBillingShort": "组织计费"
+    },
+    "removeMember": {
+     "title": "移除成员",
+     "description": "确定要将 {name} 从你的工作区中移除吗？",
+     "cancel": "取消",
+     "delete": "移除",
+     "toastSuccess": "成员已成功移除",
+     "toastError": "移除成员失败",
+     "confirm": "移除",
+     "confirmTooltip": "确定要移除此成员吗？",
+     "confirmTooltipSelf": "确定要退出吗？"
+    },
+    "updateRole": {
+     "toastSuccess": "角色更新成功",
+     "toastError": "更新角色失败"
+    },
+    "addMemberDialog": {
+     "selectMemberPlaceholder": "选择成员",
+     "role": "角色",
+     "noMembers": "没有可添加的组织成员",
+     "loadingMembersPlaceholder": "正在加载成员...",
+     "searchMembersPlaceholder": "搜索成员...",
+     "noMembersFound": "未找到成员。",
+     "unknownMember": "未知",
+     "subtitle": "选择要添加到以下工作区的组织成员：",
+     "searchMembers": "搜索成员...",
+     "membersSelected": "{count, plural, =1 {已选择 # 个成员} other {已选择 # 个成员}}",
+     "organizationMember": "组织成员",
+     "unknown": "未知",
+     "addMultipleMembers": "添加 {count} 个成员"
+    },
+    "addMembers": "添加 {count, plural, one {# 个成员} other {# 个成员}}",
+    "addMembersSuccess": "已成功添加 {count, plural, one {# 个成员} other {# 个成员}}"
+   },
+   "groups": {
+    "featureDisabledForUser": "你无权访问此页面",
+    "title": "用户组",
+    "description": "管理分配到此工作区的用户组及其角色。",
+    "noResults": "未找到用户组。",
+    "table": {
+     "groupName": "用户组",
+     "description": "描述",
+     "workspaceRole": "角色"
+    },
+    "removeAssignment": {
+     "tooltip": "移除用户组分配",
+     "confirmTooltip": "移除用户组分配"
+    }
+   },
+   "limits": {
+    "title": "工作区限制",
+    "description": "配置你的工作区 API 限制。",
+    "inlineTip": {
+     "description": "工作区限制不能超过组织限制。",
+     "adminCta": "查看组织限制"
+    }
+   },
+   "permissions": {
+    "enableAll": "全部启用",
+    "confirm": "确认",
+    "disableAll": "全部禁用",
+    "enableAllTooltip": "为此工作区启用所有权限",
+    "disableAllTooltip": "为此工作区禁用所有权限",
+    "enableForWorkspace": "启用",
+    "enableForWorkspaceTooltip": "为此工作区启用",
+    "disableForWorkspace": "禁用",
+    "disableForWorkspaceTooltip": "为此工作区禁用",
+    "confirmAreYouSure": "确定吗？再次点击以确认。",
+    "workspaceSettingWarningAdmin": "为此工作区的所有成员启用它。",
+    "workspaceSettingWarningMember": "请联系管理员为此工作区启用它。",
+    "featureDisabledForWorkspace": "此功能已禁用。",
+    "noPermissions": "没有可用权限",
+    "errorUpdatingPermission": "更新权限失败。",
+    "errorUpdatingSomePermissions": "部分权限更新失败。",
+    "allPermissionsEnabled": "所有权限已成功启用。",
+    "allPermissionsDisabled": "所有权限已成功禁用。",
+    "apiKeys": {
+     "featureDisabledForUser": "你无权访问 API 密钥。"
+    },
+    "title": "工作区权限",
+    "description": "管理此工作区的权限",
+    "enabled": "已启用",
+    "disabled": "已禁用",
+    "finetuning": {
+     "title": "微调",
+     "description": "允许在此工作区微调模型"
+    },
+    "batches": {
+     "title": "批处理",
+     "description": "允许在此工作区运行批处理任务"
+    },
+    "filesApi": {
+     "title": "Files API",
+     "description": "允许在此工作区使用 Files API"
+    },
+    "chatCompletions": {
+     "title": "Completions API",
+     "description": "允许在此工作区使用 Completions API"
+    },
+    "ocr": {
+     "title": "OCR API",
+     "description": "允许在此工作区使用 OCR API"
+    },
+    "apiKeyCreation": {
+     "title": "API 密钥创建",
+     "description": "允许在此工作区创建 API 密钥"
+    },
+    "libraries": {
+     "title": "文档库",
+     "description": "允许在此工作区使用文档库。关闭后，文档库将被隐藏，无法读取、更改或分享"
+    },
+    "noPermissionsDescription": "哎呀，这里空空如也。"
+   },
+   "serviceAccounts": {
+    "title": "服务账户",
+    "description": "创建作用域为工作区的身份，供工作负载进行身份验证。",
+    "create": "创建服务账户",
+    "created": "创建时间",
+    "noDescription": "无描述",
+    "fetchError": "无法加载服务账户。",
+    "searchPlaceholder": "搜索服务账户",
+    "openServiceAccount": "打开 {name}",
+    "pagination": "{from}-{to}，共 {total}",
+    "fields": {
+     "name": "名称",
+     "description": "描述"
+    },
+    "columns": {
+     "name": "名称",
+     "description": "描述",
+     "created": "创建时间",
+     "role": "角色"
+    },
+    "actions": {
+     "open": "打开 {name} 的操作",
+     "delete": "删除"
+    },
+    "empty": {
+     "title": "无服务账户",
+     "description": "为需要身份验证的工作负载创建工作区身份。"
+    },
+    "emptySearch": {
+     "title": "没有匹配的服务账户",
+     "description": "请尝试其他名称或描述。"
+    },
+    "createDialog": {
+     "title": "创建服务账户",
+     "description": "服务账户属于此工作区，可被授予工作负载凭据。",
+     "submit": "创建",
+     "cancel": "取消",
+     "success": "已创建服务账户。",
+     "error": "无法创建服务账户：{error}",
+     "validation": {
+      "nameRequired": "请输入服务账户名称。",
+      "nameTooLong": "名称不能超过 255 个字符。",
+      "descriptionTooLong": "描述不能超过 4096 个字符。"
+     }
+    },
+    "deleteDialog": {
+     "title": "删除 {name}？",
+     "description": "工作负载将无法再使用此服务账户进行身份验证。",
+     "submit": "删除",
+     "success": "已删除服务账户。",
+     "error": "无法删除服务账户：{error}"
+    },
+    "detail": {
+     "back": "返回服务账户",
+     "loadingTitle": "服务账户",
+     "fetchError": "无法加载服务账户详情。"
+    },
+    "credentials": {
+     "title": "工作负载身份",
+     "description": "让工作负载以此服务账户身份进行验证的工作负载身份凭据。",
+     "add": "添加新的身份验证",
+     "expires": "过期时间",
+     "neverExpires": "永不过期",
+     "unknownTrustedIssuer": "未知受信任颁发者",
+     "actions": {
+      "open": "打开 {name} 的操作",
+      "delete": "删除"
+     },
+     "deleteDialog": {
+      "title": "删除 {name}？",
+      "description": "工作负载将无法再使用此凭据进行身份验证。",
+      "submit": "删除",
+      "success": "已删除凭据。",
+      "error": "无法删除凭据：{error}"
+     },
+     "createDialog": {
+      "title": "添加凭据",
+      "description": "创建工作负载身份注册，然后使用颁发者签名的证明令牌完成注册。",
+      "createRegistration": "创建注册",
+      "submit": "创建凭据",
+      "back": "返回",
+      "cancel": "取消",
+      "registrationSuccess": "已创建凭据注册。",
+      "registrationError": "无法创建凭据注册：{error}",
+      "success": "已创建凭据。",
+      "error": "无法创建凭据：{error}",
+      "copyAudience": "复制受众",
+      "audienceCopied": "已复制受众。",
+      "copyKubernetesCommand": "复制 Kubernetes 令牌命令",
+      "kubernetesCommandCopied": "已复制 Kubernetes 令牌命令。",
+      "fields": {
+       "trustedIssuer": {
+        "label": "受信任颁发者",
+        "placeholder": "选择受信任颁发者",
+        "search": "搜索受信任颁发者",
+        "empty": "未找到受信任颁发者"
+       },
+       "audience": {
+        "label": "受众",
+        "hint": "生成证明令牌时，请将此值用作受众。"
+       },
+       "kubernetesCommand": {
+        "trigger": "在使用 Kubernetes？",
+        "hint": "复制此命令，替换其中的服务账户名称和命名空间占位符，然后运行它以生成证明令牌。"
+       },
+       "proofToken": {
+        "label": "证明令牌",
+        "placeholder": "粘贴颁发者签名的证明令牌",
+        "hint": "凭据主体根据已验证的令牌主体派生。"
+       },
+       "expiration": {
+        "label": "过期时间",
+        "placeholder": "不过期",
+        "hint": "可选。留空则凭据永不过期。",
+        "clear": "清除"
+       }
+      },
+      "validation": {
+       "trustedIssuerRequired": "请选择受信任颁发者。",
+       "proofTokenRequired": "请输入证明令牌。",
+       "proofTokenTooLong": "证明令牌不能超过 8192 个字符。"
+      },
+      "typeStep": {
+       "description": "选择工作负载如何以此服务账户身份进行验证。",
+       "workloadIdentity": {
+        "label": "工作负载身份联合",
+        "description": "让工作负载使用颁发者签名的证明令牌进行验证。无需存储长期有效的密钥。"
+       },
+       "apiKey": {
+        "label": "API 密钥",
+        "description": "生成由此服务账户拥有、作用域为其工作区的长期 API 密钥。"
+       }
+      },
+      "apiKey": {
+       "description": "创建由此服务账户拥有的 API 密钥。其作用域仅限于此服务账户的工作区和共享的连接器。",
+       "submit": "创建 API 密钥",
+       "success": "已创建 API 密钥。",
+       "error": "无法创建 API 密钥：{error}",
+       "workspaceLocked": "此密钥的作用域为服务账户的工作区。",
+       "fields": {
+        "name": {
+         "label": "名称",
+         "placeholder": "可选名称",
+         "hint": "可选。帮助你日后识别此密钥。"
+        },
+        "expiration": {
+         "label": "过期时间",
+         "placeholder": "不过期",
+         "hint": "可选。留空则密钥永不过期。",
+         "clear": "清除"
+        }
+       }
+      }
+     },
+     "empty": {
+      "title": "无凭据",
+      "description": "此服务账户的凭据将显示在这里。"
+     }
+    },
+    "roles": {
+     "title": "角色",
+     "description": "角色控制此服务账户在工作区中可以执行的操作。",
+     "fetchError": "无法加载角色。",
+     "grant": "授予角色",
+     "remove": "移除角色",
+     "granted": "已授予角色。",
+     "removed": "已移除角色。",
+     "grantError": "无法授予角色。",
+     "removeError": "无法移除角色。"
+    },
+    "apiKeys": {
+     "title": "API 密钥",
+     "description": "以此服务账户身份进行验证的 API 密钥。"
+    }
+   },
+   "toolsSettings": {
+    "permissionInfo": "这些设置由你的工作区管理员管理。",
+    "toastSuccess": "设置已成功更新。",
+    "toastError": "更新设置时出错。请重试，如有需要请联系我们的支持团队。",
+    "fetchError": "无法加载工具设置。请重试，如有需要请联系我们的支持团队。",
+    "sensitiveData": {
+     "title": "知识库中的敏感数据",
+     "description": "允许此工作区的用户选择知识库是否可以保存有关他们的敏感个人信息。某些高度敏感的信息永远不会被保存。",
+     "organizationDisabled": "知识库中的敏感数据已被你的组织管理员停用。"
+    },
+    "chatExpirationTime": {
+     "title": "聊天保留策略",
+     "description": "在设定时间后自动删除工作区聊天及其产物。只能选择比组织策略更严格的值。当前组织策略：\"{organizationPolicy}\"。",
+     "confirm": {
+      "enable_title": "启用聊天保留策略？",
+      "enable_description": "此工作区中的所有聊天及其产物将在创建 {value} 后被永久删除。这适用于所有现有和新建的聊天。已删除的聊天无法恢复。",
+      "disable_title": "停用聊天保留策略？",
+      "disable_description": "此工作区中的聊天及其产物将不再被自动删除。所有现有聊天都会保留。",
+      "tighten_title": "缩短保留期？",
+      "tighten_description": "保留期将设为 {value}。现有聊天及其产物将比原计划更早被删除。已删除的聊天无法恢复。",
+      "relax_title": "延长保留期？",
+      "relax_description": "保留期将设为 {value}。现有聊天及其产物将比原计划更晚被删除。"
+     },
+     "options": {
+      "never": "不过期",
+      "custom": "自定义…"
+     },
+     "days": "{count, plural, one {# 天} other {# 天}}",
+     "days_unit": "天",
+     "cancel_custom": "返回预设",
+     "apply_custom": "应用",
+     "exceeds_org_policy": "超出组织策略"
+    },
+    "chatSharing": {
+     "title": "对话分享",
+     "workspaceDescription": "允许此工作区的成员通过链接分享对话和画布。关闭后，分享按钮将被隐藏，且无法创建新链接。",
+     "organizationDescription": "允许你组织的成员通过链接分享对话和画布。关闭后，所有工作区都将停用分享，且无法在工作区级别重新启用。",
+     "confirm": {
+      "enable_title": "启用对话分享",
+      "enable_description": "成员将可以重新通过链接分享对话和画布。",
+      "disable_title": "停用对话分享",
+      "disable_description": "成员将无法再创建或更新分享链接。之前分享的链接不会被撤销。"
+     }
+    },
+    "otelInstrumentationEnabled": {
+     "title": "对话追踪",
+     "description": "为此工作区启用对话追踪。追踪、token 用量和错误指标将被收集，并可在 AI Studio 的 Observability 中查看。",
+     "options": {
+      "enabled": "已启用",
+      "disabled": "已停用"
+     },
+     "observabilityDisabledTooltip": "在组织级别停用 Observability 后，对话追踪不可用。",
+     "confirm": {
+      "enable_title": "启用对话追踪",
+      "enable_description": "将收集此工作区中对话的追踪、token 用量和错误指标。",
+      "disable_title": "停用对话追踪",
+      "disable_description": "对话将不再被追踪。现有数据仍可查看。"
+     }
+    },
+    "otelInstrumentationBlocked": {
+     "title": "阻止对话追踪",
+     "description": "启用后，将阻止你组织中的所有工作区收集对话追踪、token 用量和错误指标。默认情况下，不会阻止对话追踪——工作区管理员可以自行启用。",
+     "confirm": {
+      "block_title": "阻止对话追踪",
+      "block_description": "所有工作区都将停用对话追踪，且无法在工作区级别重新启用。",
+      "unblock_title": "取消阻止对话追踪",
+      "unblock_description": "工作区管理员将可以为其工作区自行启用对话追踪。"
+     }
+    }
+   }
+  },
+  "Account": {
+   "sidebar": {
+    "profileSettings": "个人资料",
+    "orgSettings": "组织设置",
+    "dialog": {
+     "profile": "个人资料",
+     "preferences": "偏好设置",
+     "security": "安全与访问",
+     "chat": "{appName}",
+     "apiKeys": "API 密钥",
+     "shortcuts": "快捷键",
+     "search": "搜索设置",
+     "searchResults": "搜索结果",
+     "searchNoResults": "没有与“{query}”匹配的设置",
+     "searchLoading": "正在加载设置…",
+     "searchKeywords": {
+      "account": "name, profile, user, identity, 名称, 个人资料, 用户, 身份",
+      "newsletter": "newsletter, marketing, emails, unsubscribe, 新闻通讯, 营销, 邮件, 退订",
+      "workspace": "organization, workspace, team, quit, 组织, 工作区, 团队, 退出",
+      "delete_account": "delete, remove, close account, 删除, 移除, 注销账户",
+      "language": "language, locale, translation, 语言, 区域设置, 翻译",
+      "theme": "theme, dark mode, light mode, appearance, colors, 主题, 深色模式, 浅色模式, 外观, 颜色",
+      "export": "export, download, data, GDPR, 导出, 下载, 数据",
+      "password": "password, sign in, credentials, 密码, 登录, 凭据",
+      "mfa": "two-factor, 2FA, MFA, authenticator, OTP, recovery codes, 双因素, 身份验证器, 恢复代码",
+      "connected_accounts": "Google, Microsoft, Apple, SSO, social login, 社交登录",
+      "training": "training, data, model improvement, privacy, 训练, 数据, 模型改进, 隐私",
+      "location": "location, country, geolocation, 位置, 国家, 地理位置",
+      "history": "history, conversations, clear, 历史, 对话, 清除"
+     }
+    }
+   },
+   "title": "账户设置",
+   "description": "管理你的个人信息",
+   "privacySection": {
+    "title": "隐私",
+    "cookies": {
+     "title": "Cookie",
+     "revokeConsentLabel": "撤回 Cookie 同意",
+     "revokeConsentSuccess": "已撤回 Cookie 同意。你可以在浏览器中清除 Cookie 以完成此过程。"
+    }
+   },
+   "apiKeys": {
+    "title": "我的 API 密钥",
+    "manageKeys": "管理密钥",
+    "description": "密钥与你的账户和工作区绑定：<workspaceName>{workspaceName}</workspaceName>",
+    "addNewKey": "添加新密钥",
+    "createNewKey": "创建新密钥",
+    "createKeyDialog": {
+     "title": "创建 API 密钥",
+     "description": "为你的工作区创建新的 API 密钥。",
+     "done": "完成",
+     "copy": "复制",
+     "keyCopied": "API 密钥已复制到剪贴板",
+     "success": "API 密钥创建成功",
+     "successDescription": "请妥善保存此密钥，它将不再显示。"
+    }
+   },
+   "profile": {
+    "title": "你的账户",
+    "description": "管理你的个人资料。",
+    "userID": {
+     "title": "用户 ID",
+     "description": "你的个人标识符。",
+     "copiedToClipboard": "用户 ID 已复制到剪贴板"
+    },
+    "email": {
+     "title": "电子邮箱",
+     "description": "这是你用于通过密码登录的电子邮箱。",
+     "verify": "请验证你的电子邮箱",
+     "verifyDescription": "你正在更改电子邮箱地址。请在此再次输入你的新电子邮箱地址进行验证。",
+     "label": "确认新电子邮箱",
+     "confirm": "确认",
+     "cancel": "取消",
+     "mismatch": "此电子邮箱与你输入的不一致。"
+    },
+    "firstName": "名",
+    "lastName": "姓",
+    "firstNameRequired": "必须填写名",
+    "lastNameRequired": "必须填写姓",
+    "saveButton": "更新个人资料",
+    "invalidEmail": "你是在启用了邮箱域身份验证的组织中担任管理员。邮箱域必须为 { emailDomain }。如果你仍要更改，请为此组织停用域身份验证、将管理员权限转让给其他用户，或退出组织。",
+    "toastSuccess": "个人资料更新成功",
+    "toastError": "更新个人资料时出错。请重试，如有需要请联系我们的支持团队。",
+    "ssoEnabled": "你的账户由外部身份提供商管理。要更新个人资料，请联系你的管理员。",
+    "editInBrowser": "在浏览器中编辑",
+    "dangerZone": {
+     "title": "危险区域",
+     "leaveOrg": {
+      "title": "退出组织",
+      "buttonLabel": "退出",
+      "messages": {
+       "cannotLeaveOrg": "你是最后一名管理员，无法退出组织。"
+      }
+     },
+     "deleteAccount": {
+      "title": "危险区域",
+      "subtitle": "账户删除",
+      "deleteInBrowser": "在浏览器中删除",
+      "dialog": {
+       "title": "删除账户",
+       "promptLine1": "确定要删除你的账户吗？账户将被完全删除，但账单数据除外。",
+       "promptLine2": "没有任何其他成员的组织也将被删除。",
+       "emailInput": "请输入你的电子邮箱地址以确认。",
+       "errorEmail": "你需要确认电子邮箱才能删除账户。",
+       "toastError": "删除账户时出错。请重试，如有需要请联系我们的支持团队。"
+      },
+      "reauth": {
+       "title": "重新登录以继续",
+       "description": "为保障你的安全，请在删除账户前重新登录。你将被重定向到登录页面。",
+       "confirm": "继续登录"
+      }
+     }
+    }
+   },
+   "emailPreferences": {
+    "title": "通信设置",
+    "subtitle": "电子邮件偏好",
+    "description": "管理你从我们这里收到的电子邮件。",
+    "goToPortalButton": "前往电子邮件偏好门户"
+   },
+   "preferences": {
+    "title": "偏好设置",
+    "description": "自定义你在我们所有应用中的体验",
+    "general": {
+     "title": "常规",
+     "language": {
+      "title": "语言",
+      "description": "选择用户界面语言"
+     },
+     "theme": {
+      "title": "主题",
+      "description": "选择用户界面主题",
+      "switch_theme_light": "浅色",
+      "switch_theme_dark": "深色",
+      "switch_theme_system": "跟随系统"
+     }
+    }
+   },
+   "security": {
+    "title": "安全与访问",
+    "description": "管理你的身份验证设置",
+    "2FA": {
+     "title": "多因素身份验证",
+     "description": "使用身份验证器应用管理你的多因素身份验证。",
+     "2FATitle": "2FA",
+     "enable": {
+      "title": "启用",
+      "dialogTitle": "设置多因素身份验证",
+      "scanQRPrompt": "请使用你的身份验证器应用扫描下面的二维码：",
+      "addCodePrompt": "或者，你也可以手动添加以下代码：",
+      "enterAuthCodePrompt": "请输入你的身份验证器应用上当前显示的代码：",
+      "copiedCode": "代码已复制到剪贴板",
+      "next": "下一步",
+      "back": "返回",
+      "2FACode": "2FA 代码",
+      "reauth": {
+       "description": "为保障你的安全，请在设置多因素身份验证前重新登录。之后你会回到此处扫描二维码。",
+       "confirm": "继续登录"
+      }
+     },
+     "disable": {
+      "title": "停用",
+      "confirmPrompt": "确定要停用你的多因素身份验证吗？",
+      "reauth": {
+       "description": "为保障你的安全，请在停用多因素身份验证前重新登录。你仍需要身份验证器应用中的代码才能登录。之后你会回到此处确认。",
+       "confirm": "继续登录"
+      }
+     },
+     "recoveryCodes": {
+      "title": "备份恢复代码",
+      "enable": "生成代码",
+      "disable": "停用",
+      "codesInfoTitle": "你的恢复代码如下。请记在安全的地方。",
+      "codesConfirm": "确认这些备份代码",
+      "copiedCodes": "备份恢复代码已复制到剪贴板"
+     }
+    },
+    "general": {
+     "title": "常规",
+     "password": {
+      "title": "密码",
+      "description": "为你的账户设置新密码。",
+      "dialog": {
+       "title": "设置新密码",
+       "input": "新密码",
+       "confirm": "更新密码",
+       "errorTooShort": "密码长度至少为 8 个字符。",
+       "showPassword": "显示密码",
+       "reauth": {
+        "title": "重新登录以继续",
+        "description": "为保障你的安全，请在更改密码前重新登录。你将被重定向到登录页面。",
+        "confirm": "继续"
+       }
+      }
+     }
+    },
+    "connectedAccounts": {
+     "title": "社交登录",
+     "description": "管理你通过 Google 或 Microsoft 进行的登录。",
+     "accountActive": "已关联",
+     "accountInactive": "关联账户"
+    },
+    "ssoEnabled": "你的账户由外部身份提供商管理。要更新你的安全和访问详情，请联系你的管理员。",
+    "browserHandoff": "在浏览器中管理你的密码、双因素身份验证和关联账户。",
+    "openInBrowser": "在浏览器中打开"
+   },
+   "export": {
+    "title": "导出你的个人数据",
+    "description": "轻松导出你在各 Mistral AI 产品中的个人数据。",
+    "label": "前往导出中心",
+    "chat": {
+     "title": "{appName}",
+     "description": "导出你的 {appName} 个人数据。",
+     "export": "导出",
+     "exporting": "正在导出…",
+     "exported": "{appName} 数据导出成功。",
+     "exportFailed": "导出 {appName} 数据失败。",
+     "download": "下载"
+    },
+    "support": {
+     "title": "支持",
+     "description": "导出你通过我们的在线支持共享的数据。",
+     "export": "导出",
+     "exporting": "正在导出…",
+     "exported": "支持数据导出成功。",
+     "exportFailed": "导出支持数据失败。",
+     "download": "下载",
+     "empty": "你在我们的支持系统中没有任何数据。"
+    }
+   },
+   "chat": {
+    "privacy": {
+     "title": "个性化",
+     "description": "管理你的个性化设置",
+     "flashAnswers": {
+      "title": "极速回答",
+      "description": "{appName} 是否在可用时使用更快速的服务器。",
+      "subtitle": "启用加速回答",
+      "toastSuccess": "加速回答设置更新成功。",
+      "toastError": "更新加速回答设置时出错。请重试，如有需要请联系我们的支持团队。",
+      "disabledInfo": "你的组织管理员{enabled, select, true {已启用} other {已停用}}此组织的加速回答。"
+     },
+     "localisationConsent": {
+      "title": "位置信息",
+      "description": "允许 {appName} 使用你的位置信息以提供更相关的回答",
+      "changeSuccess": "位置信息授权更新成功。",
+      "changeError": "更改位置信息授权时出错。请重试，如有需要请联系我们的支持团队。"
+     },
+     "memories": {
+      "title": "记忆",
+      "description": "允许 {appName} 记住你对话中的信息，以提供更个性化的回答。",
+      "toastSuccess": "记忆设置更新成功。",
+      "toastError": "更新记忆设置时出错。请重试，如有需要请联系我们的支持团队。"
+     },
+     "knowledge": {
+      "title": "知识库",
+      "description": "允许 {appName} 自动保存和整理你聊天中的关键见解。",
+      "toastSuccess": "知识库设置更新成功。",
+      "toastError": "更新知识库设置时出错。请重试，如有需要请联系我们的支持团队。"
+     },
+     "sensitiveData": {
+      "title": "知识库中的敏感数据",
+      "description": "允许知识库保存有关你的敏感个人信息。某些高度敏感的信息永远不会被保存。这仅适用于之后的保存内容。",
+      "disabled_by": {
+       "organization": "你的组织管理员已关闭知识库中的敏感数据。",
+       "workspace": "你的工作区管理员已关闭知识库中的敏感数据。"
+      },
+      "details": {
+       "open": "了解知识库可以保存哪些敏感数据",
+       "title": "知识库可以保存的内容",
+       "description": "当此设置开启时，知识库可以保存以下有关你的敏感信息。",
+       "saved": {
+        "title": "启用时保存",
+        "items": {
+         "racial_or_ethnic_origin": "种族或民族血统",
+         "political_opinions": "政治观点",
+         "religious_beliefs": "宗教信仰",
+         "philosophical_beliefs": "哲学信仰",
+         "trade_union_membership": "工会会员身份",
+         "genetic_data": "基因数据",
+         "biometric_data": "生物识别数据",
+         "health_data": "健康数据",
+         "medical_health_details": "医疗或健康详情",
+         "sex_life_or_sexual_orientation": "性生活或性取向"
+        }
+       },
+       "not_saved": {
+        "title": "永不保存",
+        "items": {
+         "government_identifiers": "政府标识符，如社会保障号、护照、国民身份或纳税识别号",
+         "criminal_records": "犯罪记录",
+         "financial_account_numbers": "金融账户号码",
+         "banking_information": "银行信息",
+         "bank_payment_details": "银行或付款详情",
+         "passwords": "密码",
+         "secrets": "机密",
+         "credentials": "凭据",
+         "tokens": "令牌",
+         "about_other_people": "有关其他人的敏感信息"
+        }
+       }
+      },
+      "toastSuccess": "敏感数据设置更新成功。",
+      "toastError": "更新敏感数据设置时出错。请重试。"
+     }
+    },
+    "dangerZone": {
+     "title": "危险区域",
+     "deleteChats": {
+      "title": "删除所有聊天",
+      "description": "永久删除你在此组织中的所有聊天，包括项目中的聊天。",
+      "dialogContentLine": "确定要删除你的所有聊天（包括项目中的聊天）吗？此操作不可逆。",
+      "toastSuccess": "已成功删除所有聊天",
+      "toastError": "删除所有聊天时出现问题。请重试，如有需要请联系我们的支持团队。"
+     },
+     "delete_knowledge": {
+      "title": "删除所有知识库",
+      "description": "永久删除你的所有知识库。",
+      "button_label": "删除全部知识库",
+      "dialog_title": "删除知识库",
+      "dialog_description": "这将永久删除你的所有知识页面。此操作无法撤销，但你之后可以创建新的知识库。",
+      "cancel": "取消",
+      "confirm": "删除",
+      "toast_success": "已成功删除所有知识库",
+      "toast_partial": "知识库删除未完成：已删除 {deleted_count} 个，失败 {failed_count} 个。请重试。",
+      "toast_error": "删除所有知识库时出现问题。请重试，如有需要请联系我们的支持团队。"
+     }
+    }
+   }
+  },
+  "Organization": {
+   "members": {
+    "title": "成员",
+    "description": "管理你的组织成员、其角色和订阅。",
+    "tableHeaders": {
+     "name": "名称",
+     "chat": "{appName}",
+     "code": "Mistral Code",
+     "role": "角色"
+    },
+    "inviteMember": {
+     "button": "邀请成员",
+     "title": "邀请新成员",
+     "description": "在此填写你希望加入团队的成员的电子邮箱和角色。",
+     "email": "电子邮箱",
+     "role": "角色",
+     "cancel": "取消",
+     "toastSuccess": "邀请已成功发送。",
+     "toastError": "发送邀请时出现问题。请重试，如有需要请联系我们的支持团队。",
+     "emailInvalidError": "以下电子邮箱无效：<emails></emails>。",
+     "userAlreadyInOrgError": "这些用户已经是此组织的成员：<emails></emails>。",
+     "adminOnly": "只有组织管理员可以邀请成员",
+     "ssoNoInvite": "你的组织正在使用 SSO，无法邀请成员。",
+     "upgradeRequired": "升级你的套餐以邀请成员",
+     "grantSeatSectionTitle": "席位分配",
+     "grantSeatSectionDescription": "接受邀请后，如有可用席位，将自动为用户分配以下产品的席位。",
+     "grantSeatLeChatTeam": "Team",
+     "grantSeatLeChatTeamDescription": "这将授予成员 Team 访问权限。",
+     "grantSeatCode": "Mistral Code",
+     "grantSeatCodeDescription": "这将授予成员 Mistral Code Enterprise 席位。"
+    },
+    "allRolesLabel": "所有角色",
+    "inviteSent": "邀请已发送。",
+    "expired": "邀请已过期。",
+    "resendInvitation": {
+     "title": "重新发送邀请",
+     "toastSuccess": "邀请已成功重新发送。",
+     "toastError": "重新发送邀请时出现问题。请重试，如有需要请联系我们的支持团队。"
+    },
+    "cancelInvitation": {
+     "title": "撤销此邀请",
+     "description": "确定要撤销此邀请吗？发送到此电子邮箱的链接将失效。",
+     "cancel": "取消",
+     "delete": "撤销邀请",
+     "toastSuccess": "邀请已成功取消。",
+     "toastError": "取消邀请时出现问题。请重试，如有需要请联系我们的支持团队。"
+    },
+    "removeMember": {
+     "title": "从组织中移除成员",
+     "description": "确定要将 {name} 从你的组织中移除吗？",
+     "cancel": "取消",
+     "delete": "移除成员",
+     "toastSuccess": "已成功将成员从组织中移除。",
+     "toastError": "从组织中移除成员时出现问题。请重试，如有需要请联系我们的支持团队。"
+    },
+    "leave": {
+     "title": "退出此组织",
+     "description": "确定要退出此组织吗？",
+     "cancel": "取消",
+     "denied": "没有其他管理员，你无法退出组织。",
+     "delete": "退出组织",
+     "toastSuccess": "你已不再是此组织的成员。",
+     "toastError": "退出组织时出现问题。请重试，如有需要请联系我们的支持团队。"
+    },
+    "roles": {
+     "A": "管理员",
+     "M": "成员",
+     "B": "计费"
+    },
+    "sso": {
+     "notSsoTooltip": "此用户不由 SSO 管理"
+    },
+    "seat": {
+     "active": "活跃",
+     "inactive": "非活跃"
+    },
+    "updateWorkspace": {
+     "toastSuccess": "已成功将成员添加到工作区。",
+     "toastError": "将成员添加到工作区时出现问题。请重试，如有需要请联系我们的支持团队。",
+     "title": "将成员添加到工作区",
+     "searchPlaceholder": "搜索工作区...",
+     "noWorkspacesFound": "未找到工作区"
+    },
+    "updateRole": {
+     "toastSuccess": "角色更新成功。",
+     "toastError": "更新此用户角色时出现问题。请重试，如有需要请联系我们的支持团队。"
+    },
+    "updateLeChatSeat": {
+     "toastSuccess": "Pro 席位更新成功。",
+     "toastError": "更新此用户席位时出现问题。请重试，如有需要请联系我们的支持团队。"
+    },
+    "updateCodeSeat": {
+     "toastSuccess": "Mistral Code 席位更新成功。",
+     "toastError": "更新此用户席位时出现问题。请重试，如有需要请联系我们的支持团队。"
+    },
+    "leChatProNudge": {
+     "title": "有团队成员没有 Pro",
+     "description": "改为 Team 订阅，以向组织成员提供 Pro 访问权限",
+     "button": "继续"
+    }
+   }
+  },
+  "members_export": {
+   "export": "导出 CSV",
+   "export_active": "导出活跃成员（CSV）",
+   "error": "成员导出失败。请重试。"
+  },
+  "share_discovery": {
+   "title": "{type, select, agent {分享代理} library {分享文档库} plugin {分享插件} prompt {分享提示词} skill {分享技能} custom_voice {分享语音} other {分享}}",
+   "share_button": "分享",
+   "share_button_label": "分享",
+   "search_placeholder": "{groups, select, true {{service_accounts, select, true {用户、用户组或服务账户} other {用户或用户组}}} other {{service_accounts, select, true {用户或服务账户} other {用户}}}}",
+   "who_has_access": "谁有权访问",
+   "general_access": "常规访问",
+   "you_tag": "你",
+   "deactivated_user": "已停用用户",
+   "only_invited": "仅受邀人员",
+   "learn_about_sharing": "了解分享",
+   "select_principal": "选择要分享的对象",
+   "selected_label": "已选择",
+   "suggested": "建议",
+   "search_prompt": "{groups, select, true {{service_accounts, select, true {输入以搜索用户、用户组或服务账户} other {输入以搜索用户或用户组}}} other {{service_accounts, select, true {输入以搜索用户或服务账户} other {输入以搜索用户}}}}",
+   "no_results_title": "未找到结果",
+   "no_results_hint": "{groups, select, true {{service_accounts, select, true {只有被分配到此工作区的用户、用户组和服务账户会出现在结果中。} other {只有被分配到此工作区的用户和用户组会出现在结果中。}}} other {{service_accounts, select, true {只有被分配到此工作区的用户和服务账户会出现在结果中。} other {只有被分配到此工作区的用户会出现在结果中。}}}}",
+   "relation_reader": "查看者",
+   "relation_editor": "编辑者",
+   "relation_invoker": "调用者",
+   "relation_owner": "所有者",
+   "relation_reader_description": "可以查看此对象及其详情。",
+   "relation_editor_description": "可以查看、运行和编辑此对象。",
+   "relation_invoker_description": "可以运行此对象，但不能编辑。",
+   "relation_owner_description": "可以查看、运行和编辑此对象，并管理访问权限。",
+   "remove": "移除",
+   "back": "返回",
+   "service_account": "服务账户",
+   "group_member_count": "{count, plural, one {# 个成员} other {# 个成员}}",
+   "share_success_updated": "访问权限更新成功",
+   "share_success_added": "访问权限添加成功",
+   "share_success_removed": "访问权限移除成功",
+   "share_partial": "访问权限更新：{succeededCount} 个成功，{failedCount} 个失败",
+   "share_error": "更新访问权限失败",
+   "status_shared": "已分享",
+   "status_private": "私有",
+   "workspace_roles_label": "工作区访问权限",
+   "workspace_members": "所有工作区成员",
+   "workspace_members_named": "所有 {name} 成员",
+   "workspace_no_access": "无访问权限"
+  }
+ }
+}

@@ -1,0 +1,12 @@
+app-extracted/
+app-patched.asar
+app.asar.orig
+app.asar.prev
+Vibe.exe.orig
+Vibe.exe.prev
+Vibe.exe.patched
+spa-batches/
+en*.json
+build-log.txt
+tmp*.mjs
+__pycache__/

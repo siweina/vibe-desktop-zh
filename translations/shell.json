@@ -1,0 +1,1020 @@
+{
+  "menu": {
+    "app": {
+      "about": "关于 {appName}",
+      "checkForUpdate": "检查更新...",
+      "openSettings": "设置...",
+      "showReleaseNotes": "显示发行说明",
+      "services": "服务",
+      "hide": "隐藏 {appName}",
+      "hideOthers": "隐藏其他",
+      "unhide": "显示全部",
+      "quit": "退出 {appName}"
+    },
+    "file": {
+      "label": "文件",
+      "newChat": "新建聊天",
+      "openCommandPalette": "打开命令面板...",
+      "exit": "退出"
+    },
+    "edit": {
+      "label": "编辑",
+      "undo": "撤销",
+      "redo": "重做",
+      "cut": "剪切",
+      "copy": "复制",
+      "paste": "粘贴",
+      "pasteAndMatchStyle": "粘贴并匹配样式",
+      "selectAll": "全选",
+      "find": "查找...",
+      "inspectElement": "检查元素"
+    },
+    "view": {
+      "label": "视图",
+      "jumpTo": {
+        "work": "工作",
+        "code": "代码"
+      },
+      "zoomIn": "放大",
+      "zoomOut": "缩小",
+      "actualSize": "实际大小",
+      "toggleFullscreen": "切换全屏",
+      "toggleSidebar": "切换侧边栏",
+      "togglePanels": "切换面板"
+    },
+    "debug": {
+      "label": "调试",
+      "zip_logs_to_desktop": "将日志打包到桌面",
+      "logs_failed": "无法创建日志压缩包。请检查磁盘空间和桌面文件夹权限。",
+      "reload": "重新加载",
+      "forceReload": "强制重新加载",
+      "toggleDevTools": "切换开发者工具",
+      "openTerminal": "打开终端",
+      "updateSimulator": {
+        "label": "更新模拟器",
+        "downloading": "下载中",
+        "fullDownload": "模拟完整下载",
+        "stopDownload": "停止模拟下载",
+        "progress": "下载进度（50%）",
+        "ready": "就绪（重启以更新）",
+        "failed": "错误（更新失败）",
+        "offline": "错误（离线）",
+        "downloadFailed": "错误（下载失败）",
+        "upToDate": "无更新（已是最新版本）",
+        "showWhatsNew": "显示新功能",
+        "simulateMinimum": "模拟最低版本：下一个次版本",
+        "clearMinimum": "清除模拟的最低版本"
+      },
+      "alert": {
+        "label": "警告模拟器",
+        "raise": "弹出示例警告",
+        "close": "关闭示例警告",
+        "sampleTitle": "示例警告",
+        "sampleBody": "此警告由仅开发版可用的调试菜单弹出，用于检查界面在全屏应用上方的显示效果。",
+        "samplePrimary": "主要",
+        "sampleDestructive": "破坏性"
+      },
+      "transcriptSimulator": {
+        "label": "转写模拟器",
+        "stressTest": "压力测试"
+      },
+      "performance": {
+        "label": "性能",
+        "monitor": "性能监视器"
+      }
+    },
+    "window": {
+      "label": "窗口",
+      "minimize": "最小化",
+      "zoom": "缩放",
+      "close": "关闭",
+      "front": "前置全部窗口"
+    },
+    "help": {
+      "label": "帮助",
+      "keyboardShortcuts": "键盘快捷键",
+      "helpCenter": "帮助中心",
+      "termsAndConditions": "条款和条件",
+      "troubleshoot": "故障排除"
+    }
+  },
+  "findBar": {
+    "placeholder": "在页面中查找",
+    "previousMatch": "上一个匹配",
+    "nextMatch": "下一个匹配",
+    "matchCase": "区分大小写",
+    "close": "关闭"
+  },
+  "tray": {
+    "tooltip": "Vibe",
+    "menu": {
+      "open": "打开 Vibe",
+      "newChat": "新建聊天",
+      "openSettings": "打开设置",
+      "recordMeeting": "录制会议",
+      "pauseRecording": "暂停录制",
+      "resumeRecording": "继续录制",
+      "stopRecording": "停止录制",
+      "unreadSessions": "未读会话（{count}）",
+      "untitledChat": "未命名聊天",
+      "untitledCodeSession": "未命名会话",
+      "markAllRead": "全部标为已读",
+      "autoDetect": "自动检测会议",
+      "preMeetingPrompt": "日历会议开始前提示",
+      "checkForUpdate": "检查更新",
+      "restartAndInstall": "重启并安装",
+      "quit": "退出"
+    }
+  },
+  "notifications": {
+    "fallbackTitle": "Vibe",
+    "newResponseReady": "新回复已就绪",
+    "newResponsesSummary": "{count} 条新回复已就绪",
+    "runFinished": "运行完成",
+    "runFailed": "运行失败",
+    "waitingForYourResponse": "等待你的回复",
+    "waitingForYourApproval": "等待你的批准",
+    "waitingForAction": "等待你的输入：{action}"
+  },
+  "autoUpdater": {
+    "statusBar": {
+      "updating": "更新中…",
+      "restart": "重启以更新",
+      "failed": "更新失败",
+      "retry": "重试",
+      "upToDate": "已是最新版本"
+    },
+    "noUpdates": {
+      "title": "无可用更新",
+      "message": "你已在使用最新版本"
+    },
+    "checkFailed": {
+      "title": "检查更新失败",
+      "message": "检查更新失败。请稍后重试",
+      "offline": {
+        "title": "你似乎已离线",
+        "message": "无法连接更新服务器。我们将在几分钟后自动重试。"
+      }
+    },
+    "available": {
+      "title": "有可用更新",
+      "message": "新版本（{version}）已发布！",
+      "detail": "发行说明：\n{releaseNotes}",
+      "detailDefault": "是否立即下载？",
+      "download": "下载",
+      "later": "稍后"
+    },
+    "downloading": {
+      "title": "有可用更新",
+      "message": "正在下载新版本"
+    },
+    "ready": {
+      "title": "更新就绪",
+      "message": "版本 {version} 已下载完成",
+      "toast": "重启以安装最新版本",
+      "detail": "退出应用时将安装该更新",
+      "restartNow": "立即重启",
+      "action": "重启并安装"
+    },
+    "whatsNew": {
+      "title": "新功能",
+      "close": "知道了",
+      "toast": "已更新到 {version}",
+      "view": "查看新功能"
+    },
+    "downloadFailed": {
+      "title": "更新下载失败",
+      "message": "Vibe 找到了更新但无法下载。请改为下载最新安装包。"
+    },
+    "error": {
+      "title": "更新失败"
+    },
+    "deferredDuringRecording": {
+      "title": "录制期间已暂停更新",
+      "message": "我们会在你的会议结束后检查更新。"
+    }
+  },
+  "minimumVersion": {
+    "title": "此版本的 Vibe 已不再受支持",
+    "updateTitle": "更新 Vibe",
+    "failedTitle": "无法下载更新",
+    "outdated": "请更新以获取最新修复。在更新之前，部分功能可能无法使用。",
+    "ready": "更新已就绪。",
+    "checking": "检查中…",
+    "downloading": "下载中… {percent}%",
+    "recording": "录制结束后将开始下载更新。",
+    "failed": "请检查网络连接后重试。",
+    "failedDownloadManually": "Vibe 无法下载更新。请改为下载安装包。",
+    "noUpdate": "暂无可用更新。请稍后再试。",
+    "notNow": "暂不",
+    "updateNow": "立即更新",
+    "restart": "重启以更新",
+    "retry": "重试",
+    "downloadManually": "手动下载"
+  },
+  "couponCampaign": {
+    "title": "免费试用 1 个月",
+    "description": "感谢你试用桌面版 Vibe。领取 1 个月免费 Pro，即可在“代码”中获得更高用量限制，并享受 Pro 包含的一切权益。",
+    "notNow": "暂不",
+    "redeem": "领取你的免费月份",
+    "close": "关闭"
+  },
+  "updateOrSignIn": {
+    "title": "更新 Vibe 或重新登录",
+    "message": "Vibe 无法完成你的身份验证。请更新 Vibe 或重新登录。",
+    "checkForUpdates": "检查更新",
+    "signInAgain": "重新登录",
+    "later": "稍后",
+    "restart": "重启以更新",
+    "checking": "正在检查更新…",
+    "downloading": "正在下载更新… {percent}%",
+    "ready": "版本 {version} 已就绪。重启以安装。",
+    "upToDate": "你已在使用最新版本。",
+    "recording": "录制结束后将开始下载更新。",
+    "failed": "无法检查更新。请稍后重试。",
+    "offline": "你似乎已离线。请检查网络连接后重试。",
+    "downloadOpened": "此版本无法自行更新。最新安装包正在浏览器中下载。",
+    "downloadFailed": "此版本无法自行更新，且浏览器未能打开。请从 Mistral 官网下载最新版本的 Vibe。"
+  },
+  "shortcuts": {
+    "title": "键盘快捷键",
+    "global": "全局（系统级）",
+    "pressKeys": "请按键...",
+    "unsupportedKeys": "不支持的按键",
+    "save": "保存",
+    "cancel": "取消",
+    "reset": "重置",
+    "resetAll": "重置所有快捷键",
+    "resetAllTitle": "重置所有快捷键？",
+    "resetAllDescription": "所有命令将恢复默认快捷键。你自定义和移除的快捷键将丢失。",
+    "primary": "主快捷键",
+    "noShortcut": "无快捷键",
+    "addShortcut": "添加快捷键",
+    "editShortcut": "编辑快捷键 {keys}",
+    "changeShortcut": "更改…",
+    "makePrimary": "设为主快捷键",
+    "removeShortcut": "移除",
+    "removeAll": "全部移除",
+    "search": "搜索快捷键",
+    "noResults": "没有快捷键匹配“{query}”",
+    "preference": {
+      "custom": "自定义",
+      "unbound": "已关闭"
+    },
+    "suppressedDefault": "{shortcut} 已停用：{commands}（{count, plural, one {# 个命令} other {# 个命令}}）正在使用它",
+    "zoneShadow": "在 {zone} 中，{shortcut} 会改为运行 {command}",
+    "systemShortcut": "{platform, select, macos {macOS} windows {Windows} other {您的系统}}使用 {shortcut} 来{feature}。Vibe 已将其接管，因此无法再用它来{feature}。",
+    "systemShortcuts": {
+      "switchApps": "切换应用",
+      "lockScreen": "锁定屏幕",
+      "forceQuit": "强制退出",
+      "securityOptions": "打开安全选项",
+      "taskManager": "打开任务管理器",
+      "spotlight": "打开 Spotlight",
+      "inputSource": "切换输入法",
+      "screenshot": "截屏",
+      "missionControl": "打开 Mission Control",
+      "appWindows": "打开 App Exposé",
+      "switchSpaces": "切换空间",
+      "clipboardHistory": "打开剪贴板历史",
+      "emojiPicker": "打开表情符号面板"
+    },
+    "listenerFailed": "全局快捷键已关闭",
+    "listenerFailedDescription": "键盘监听器无法启动。请重启 Vibe；若问题反复出现，请重新安装。",
+    "reassign": "在此处使用它",
+    "whisperHintHold": "按住不放进行听写",
+    "whisperHintToggle": "按一次开始听写，再按一次停止",
+    "errors": {
+      "inUse": "该快捷键已被占用",
+      "taken": "{shortcut} 已被 {command} 使用",
+      "reserved": "{shortcut} 已保留用于{action}",
+      "reservedBySystem": "{shortcut} 已被 {platform, select, macos {macOS} windows {Windows} other {您的系统}}保留，用于{feature}",
+      "modifierRequired": "此快捷键需要修饰键（如 Cmd 或 Ctrl）与该键组合使用",
+      "shiftIgnored": "Shift 对该键不起作用。请录制不含 Shift 的快捷键。",
+      "notSaved": "快捷键保存失败。请重试。",
+      "unsupportedKey": "这些键不能用作快捷键。请使用单个按键加修饰键，或单个修饰键（如右侧 Cmd）。",
+      "unknownError": "设置快捷键时发生未知错误",
+      "accessibilityPermissionRequired": "编辑快捷键需要辅助功能权限。请在系统设置中授予。",
+      "listenerNotRunning": "键盘监听器未运行，无法录制快捷键。请重启应用后重试。"
+    },
+    "reservedActions": {
+      "selectAll": "全选",
+      "copy": "复制",
+      "cut": "剪切",
+      "paste": "粘贴",
+      "undo": "撤销",
+      "redo": "重做",
+      "pasteAs": "粘贴为纯文本",
+      "pasteAndMatchStyle": "粘贴并匹配样式",
+      "newLine": "换行",
+      "focusPrevious": "向后移动焦点",
+      "quit": "退出",
+      "hide": "隐藏",
+      "hideOthers": "隐藏其他",
+      "minimize": "最小化",
+      "fullScreen": "全屏",
+      "closeWindow": "关闭窗口"
+    },
+    "permissionRequired": "需要辅助功能权限",
+    "permissionRequiredDescription": "Vibe 需要辅助功能权限才能注册和编辑全局键盘快捷键。请在系统设置中授予。",
+    "grantAccess": "授权"
+  },
+  "alert": {
+    "dismiss": "关闭"
+  },
+  "about": {
+    "copyright": "版权所有 © {year} {companyName}",
+    "version": "版本 {version}"
+  },
+  "dictation": {
+    "pasteFailed": {
+      "title": "无法粘贴你的听写内容",
+      "body": "你的文本已复制到剪贴板。请按 Ctrl+V 粘贴。",
+      "acknowledge": "知道了"
+    },
+    "menu": {
+      "title": "听写",
+      "start": "开始听写",
+      "recent": "最近的听写",
+      "microphone": "麦克风",
+      "automatic_microphone": "自动",
+      "unnamed_microphone": "未命名麦克风",
+      "show_button": "显示听写按钮",
+      "empty": "没有最近的听写",
+      "failed_entry": "未转写（{duration}），点击重试",
+      "clear": "清除最近的听写"
+    },
+    "overlay": {
+      "menu": "听写菜单",
+      "hold_key": "按住 {key}",
+      "listening": "正在聆听",
+      "stop": "停止听写",
+      "transcribing": "正在转写",
+      "no_speech": "未检测到语音",
+      "microphone_permission": "请允许麦克风访问以进行听写",
+      "microphone_unavailable": "麦克风不可用",
+      "copied": "已复制。按 {keys} 粘贴",
+      "inserted": "已粘贴",
+      "failed": "无法转写",
+      "retry": "重试",
+      "dismiss": "关闭",
+      "copy": "复制",
+      "not_transcribed": "未转写（{duration}）",
+      "discard": "丢弃录制",
+      "hide_button": "隐藏此按钮"
+    },
+    "accessibilityPrompt": {
+      "waiting": {
+        "title": "正在等待辅助功能权限",
+        "description": "请在系统设置 > 隐私与安全性 > 辅助功能中开启 Vibe，以便听写内容能输入到其他应用。"
+      },
+      "granted": {
+        "title": "已授予辅助功能权限",
+        "description": "你现在可以在任何应用中听写。"
+      },
+      "openSettings": "打开设置",
+      "start": "开始听写"
+    }
+  },
+  "recorder": {
+    "states": {
+      "prompt": "检测到会议",
+      "starting": "正在启动...",
+      "recording": "正在聆听...",
+      "paused": "已暂停",
+      "auto_end_confirmation": "会议已结束",
+      "reconnecting": "正在重新连接...",
+      "live_transcript_unavailable": "实时转写不可用",
+      "stopping": "正在停止...",
+      "finalizing": "正在完成...",
+      "saving": "正在保存...",
+      "success": "完成",
+      "audio_missing": "完成 · 缺少音频",
+      "error": "失败",
+      "rate_limited": "已达用量限制",
+      "max_duration_reached": "已达最大时长"
+    },
+    "prompt": {
+      "detected_app": "检测到会议 · {app}",
+      "event_with_provider": "{title} · {provider}",
+      "calendar_starting": "会议即将开始"
+    },
+    "actions": {
+      "record": "录制",
+      "join": "加入",
+      "dismiss": "关闭",
+      "moreOptions": "更多选项",
+      "dontAskForApp": "不再询问 {app}",
+      "manageMeetingChoices": "管理",
+      "manageMeetingChoicesHint": "选择 Vibe 显示哪些会议提示",
+      "close": "关闭",
+      "resume": "继续",
+      "done": "完成",
+      "stopRecording": "停止录制",
+      "openTranscript": "打开实时转写"
+    },
+    "quitWhileRecording": {
+      "message": "正在录制会议",
+      "stopAndSave": "停止并保存",
+      "cancel": "取消"
+    },
+    "inactivityWarning": {
+      "title": "你的会议还在进行吗？",
+      "body": "已有 {minutes, plural, one {# 分钟} other {# 分钟}}没有任何转写内容。如果一直无人发言，录制将在 {stopMinutes, plural, one {# 分钟} other {# 分钟}}后停止并保存。",
+      "stopRecording": "停止录制",
+      "keepRecording": "继续录制"
+    },
+    "inactivityStopped": {
+      "title": "录制已停止",
+      "body": "由于 {minutes, plural, one {# 分钟} other {# 分钟}}内没有任何转写内容，录制已停止并保存。",
+      "acknowledge": "知道了"
+    },
+    "maxDurationWarning": {
+      "title": "录制即将停止",
+      "body": "本次会议录制即将达到最大时长，将在 {minutes, plural, one {# 分钟} other {# 分钟}}后停止。",
+      "acknowledge": "知道了"
+    }
+  },
+  "code": {
+    "quitWithRunningTasks": {
+      "message": "仍有 {count, plural, one {# 个任务} other {# 个任务}}在运行，确定退出吗？",
+      "detail": "正在运行：{names}{more, plural, =0 {} one {，还有 1 个} other {，还有 # 个}}。下次打开 Vibe 时它们可以从上次中断的地方继续，也可以现在停止。",
+      "untitled": "未命名任务",
+      "resume": "下次启动时继续运行",
+      "stop": "停止它们",
+      "cancel": "取消",
+      "remember": "记住我的选择"
+    }
+  },
+  "sessionRecovery": {
+    "title": "登录以继续",
+    "description": "你的会话已过期。请重新登录以刷新此窗口。",
+    "signIn": "登录"
+  },
+  "moveToApplications": {
+    "title": "将 {appName} 移到“应用程序”文件夹？",
+    "message": "{appName} 在当前位置可能无法自行更新。请将其移到“应用程序”文件夹以保持最新版本。",
+    "move": "移到“应用程序”",
+    "notNow": "暂不"
+  },
+  "windowRecovery": {
+    "title": "{appName} 已停止工作",
+    "message": "窗口无法重新加载。请重启 {appName} 以继续。",
+    "retry": "重试",
+    "restart": "重启",
+    "quit": "退出"
+  },
+  "windowHang": {
+    "title": "{appName} 无响应",
+    "message": "窗口正忙。请等待，或重新加载。重新加载可能丢失尚未保存的更改。",
+    "wait": "等待",
+    "reload": "重新加载"
+  },
+  "desktopAuth": {
+    "signInTitle": "登录",
+    "createTitle": "创建账户",
+    "subtitle": "使用你的 Mistral 账户。",
+    "methodChangedDescription": "Vibe 的登录方式已变更。请重新登录以继续。",
+    "startBuilding": "开始构建吧",
+    "loginOrSignupBelow": "在下方登录或注册",
+    "singleSignOnProviderRequired": "请使用你组织的单点登录提供商。",
+    "email": "电子邮箱",
+    "forgotPassword": "忘记密码？",
+    "password": "密码",
+    "firstName": "名",
+    "lastName": "姓",
+    "continue": "继续",
+    "continueWithPassword": "继续",
+    "continueWithProvider": "使用 {provider} 继续",
+    "orContinueWith": "或使用以下方式继续",
+    "createAccount": "创建账户",
+    "createInstead": "创建账户",
+    "signInInstead": "改为登录",
+    "useDifferentAccount": "使用其他账户",
+    "or": "或",
+    "browserOpened": "请在浏览器窗口中继续完成登录。",
+    "oidcSignInTitle": "登录 Vibe",
+    "oidcSignInDescription": "使用你的 Mistral 账户继续。",
+    "oidcSignInButton": "使用 Mistral 登录",
+    "oidcNoAccountPrompt": "还没有账户？<link>创建一个</link>",
+    "oidcTimedOutTitle": "登录超时",
+    "oidcTimedOutDescription": "浏览器登录未在规定时间内完成。请重新登录以继续。",
+    "oidcSessionExpiredTitle": "会话已过期",
+    "oidcSessionExpiredDescription": "你的会话已过期。请重新登录以继续。",
+    "oidcCancel": "取消",
+    "oidcBrowserTitle": "在你的浏览器中继续",
+    "oidcBrowserOpened": "请在浏览器窗口中完成登录。完成后 Vibe 会自动继续。",
+    "oidcCheckingTitle": "正在为你登录",
+    "oidcCheckingDescription": "Vibe 正在验证你的账户。",
+    "oidcChecking": "正在验证你的账户",
+    "oidcFailedTitle": "登录失败",
+    "oidcFailedDescription": "Vibe 无法完成登录。请重试或退出登录。",
+    "oidcWaiting": "正在等待浏览器登录",
+    "oidcCallbackReceivedTitle": "你可以关闭此窗口",
+    "oidcCallbackReceivedDescription": "Vibe 正在后台运行。你现在可以返回使用了。",
+    "oidcCallbackFailedTitle": "无法完成登录",
+    "oidcCallbackFailedDescription": "请返回 Vibe 重试。",
+    "oidcCallbackRejectedTitle": "此登录链接已失效",
+    "oidcCallbackRejectedDescription": "此登录链接已过期或已被使用。请返回 Vibe 重新开始。",
+    "verificationRequired": "请输入发送到你邮箱的验证码。",
+    "verificationCode": "验证码",
+    "resendVerification": "重新发送验证码",
+    "twoFactorTitle": "验证你的身份",
+    "authenticationCode": "身份验证代码",
+    "backupCode": "备份恢复代码",
+    "continueWithCode": "继续",
+    "useBackupCode": "使用备份代码",
+    "useAuthenticatorCode": "使用身份验证器代码",
+    "termsOfService": "服务条款",
+    "privacyPolicy": "隐私政策",
+    "genericError": "出了点问题。",
+    "invalidCredentials": "邮箱或密码不正确。",
+    "flowExpired": "此次登录尝试已过期。",
+    "serverUnavailable": "出了点问题。",
+    "callbackRejected": "无法完成登录。",
+    "retry": "重试",
+    "signOut": "退出登录",
+    "reopenBrowser": "重新打开浏览器",
+    "startAgain": "重新开始",
+    "organizationUnreachableTitle": "无法登录你的组织",
+    "organizationUnreachableDescription": "你当前的组织位于 {host}，该服务器未接受你的登录。请在下方打开其他组织，或重试。",
+    "organizationListLabel": "你的组织",
+    "organizationListTitle": "打开其他组织",
+    "organizationCurrent": "当前",
+    "organizationPickerLoading": "正在加载你的组织…",
+    "organizationPickerFailed": "无法加载你的组织。",
+    "organizationListRetry": "重新加载",
+    "organizationPickerEmpty": "你不属于任何组织。",
+    "organizationSwitchFailed": "无法打开此组织。请重新选择。",
+    "organizationDomainRefused": "Vibe 无法打开 {name}：其地址不受支持。请选择其他组织。"
+  },
+  "settings": {
+    "title": "应用设置",
+    "general_title": "常规设置",
+    "close": "关闭",
+    "sections": {
+      "general": "常规",
+      "appearance": "外观",
+      "local_coding": "本地编程",
+      "voice_dictation": "语音听写",
+      "meeting_notes": "会议笔记",
+      "shortcuts": "快捷键",
+      "permissions": "权限",
+      "debug": "调试"
+    },
+    "dictationTip": {
+      "title": "用听写代替打字",
+      "description": "在任何应用中说话，Vibe 为你输入。设置一个快捷键即可开始。",
+      "action": "设置听写",
+      "dismiss": "关闭"
+    },
+    "general": {
+      "openAtLogin": "登录时打开",
+      "openAtLoginDescription": "登录时自动启动 Vibe",
+      "showTrayIcon": "在系统托盘中显示图标",
+      "showTrayIconDescription": "让 Vibe 常驻系统托盘以便快速访问。关闭此选项后，关闭窗口时 Vibe 将最小化到任务栏。",
+      "showTrayIconMac": "在菜单栏中显示图标",
+      "showTrayIconDescriptionMac": "让 Vibe 常驻菜单栏以便快速访问。关闭此选项后，Vibe 在后台运行时仍会保留 Dock 图标。",
+      "notifications": "通知",
+      "notificationsDescription": "选择 Vibe 在后台时通知你的内容",
+      "notificationsModeOption": {
+        "always": "所有回复",
+        "blocking": "需要输入时",
+        "none": "无"
+      },
+      "newChatSurface": "新建聊天打开于",
+      "newChatSurfaceDescription": "选择 Vibe 启动且尚未打开任何模式时，新建聊天默认打开的模式。否则将打开你当前所在的模式",
+      "newChatSurfaceOption": {
+        "chat": "聊天",
+        "work": "工作",
+        "code": "代码"
+      },
+      "whisperEnabled": "语音听写",
+      "whisperEnabledDescription": "通过键盘快捷键启用语音转文字听写",
+      "whisperAlwaysOn": "始终显示听写按钮",
+      "whisperAlwaysOnDescription": "在屏幕上始终显示听写按钮",
+      "autoDetectMeetings": "自动检测会议",
+      "autoDetectMeetingsDescription": "自动检测你加入会议的时刻并提示录制",
+      "meetingDiagnosticsEnabled": "详细会议诊断",
+      "meetingDiagnosticsEnabledDescription": "存储额外的高频会议诊断数据。精简的生命周期日志始终存储在本地。",
+      "appVersion": "应用版本",
+      "checkForUpdates": "检查更新",
+      "showReleaseNotes": "显示发行说明",
+      "clearData": "清除数据",
+      "signOutFailedTitle": "无法移除已保存的登录信息",
+      "signOutFailedMessage": "你目前已退出登录，但 Vibe 未能删除已保存的凭据。请检查磁盘空间和文件权限，然后重试退出登录或清除数据。在清理成功之前，请勿认为本次退出登录已彻底完成。",
+      "clearDataDescription": "退出登录并从此设备移除本地缓存数据",
+      "clearDataConfirmTitle": "清除数据？",
+      "clearDataConfirmMessage": "你将退出登录，本地缓存数据将被移除。应用将重启。",
+      "clearDataCancel": "取消"
+    },
+    "appearance": {
+      "fontSizeTitle": "字号",
+      "fontSizeDescription": "调整 Vibe 全局的文本大小。影响聊天消息和界面文字；图片和附件不会缩放。",
+      "reset": "重置",
+      "decrease": "减小字号",
+      "increase": "增大字号",
+      "fontSizeInput": "字号（像素）",
+      "showDockBadge": "在应用图标上显示未读角标",
+      "showDockBadgeDescription": "在 Dock 或任务栏的 Vibe 图标上以角标显示未读会话数量。",
+      "showDockBadgeDescriptionMac": "在 Dock 的 Vibe 图标上以角标显示未读会话数量。请在系统设置 → 通知中允许 Vibe 的通知和角标。"
+    },
+    "terminal": {
+      "description": "自定义终端的外观和行为。",
+      "fontFamily": "字体",
+      "fontFamilyDescription": "用于渲染终端文字的 CSS 字体。",
+      "fontSize": "字号",
+      "fontSizeDescription": "终端文字大小（像素），范围 6 到 32。",
+      "cursorStyle": "光标样式",
+      "cursorStyleDescription": "选择终端光标的形状。",
+      "cursorStyles": {
+        "block": "方块",
+        "underline": "下划线",
+        "bar": "竖线"
+      },
+      "cursorBlinking": "光标闪烁",
+      "cursorBlinkingDescription": "控制终端光标是否闪烁。",
+      "followAppTheme": "跟随应用主题",
+      "followAppThemeDescription": "为终端使用 Vibe 的浅色或深色配色。",
+      "background": "背景色",
+      "foreground": "文字颜色",
+      "cursorColor": "光标颜色",
+      "themeColorDescription": "关闭“跟随应用主题”时使用的 CSS 颜色。重新打开终端后主题更改才会生效。",
+      "palette": "ANSI 配色",
+      "paletteDescription": "最多 16 个以逗号分隔的 ANSI 颜色，可为十六进制或十进制值。",
+      "scrollback": "回滚行数",
+      "scrollbackDescription": "保留的历史终端行数。仅对新终端生效。",
+      "copyOnSelect": "选中即复制",
+      "copyOnSelectDescription": "终端文字被选中后立即复制到剪贴板。",
+      "shell": "Shell",
+      "shellDescription": "新终端使用的可执行文件路径。留空则使用系统默认值。",
+      "shell_search_placeholder": "搜索或输入 Shell 路径…",
+      "system_default_shell": "{shell}（系统默认）",
+      "use_shell": "使用此路径",
+      "shell_validation": {
+        "validating": "正在检查 Shell 路径…",
+        "not_absolute": "请使用绝对路径，或 PATH 中可用的可执行文件。",
+        "not_executable": "此路径不是可执行文件。",
+        "not_found": "未找到 Shell 可执行文件。",
+        "unavailable": "无法验证 Shell 路径。请重试。"
+      },
+      "systemDefault": "系统默认",
+      "keybindings": "按键绑定",
+      "keybindingsDescription": "在操作系统终端默认值之前应用的 JSON 覆盖配置。使用类型为 pass 的 action 可禁用默认映射。"
+    },
+    "local_coding": {
+      "categories": {
+        "terminal": "终端",
+        "vibe_security": "Vibe 安全插件",
+        "power": "电源",
+        "quitting": "退出",
+        "storage": "存储空间",
+        "privacy": "隐私"
+      },
+      "vibe_security_plugin": {
+        "enabled": "启用 Vibe 安全插件",
+        "enabled_description": "扫描你的代码、PR 和基础设施即代码中的安全漏洞——只读、完全本地化，并按严重程度分级给出报告和修复建议。此插件可能消耗较多 token，在大型仓库上尤其如此。",
+        "unavailable": "重启 Vibe 以在本地“代码”中加载 Vibe 安全插件。",
+        "plugin_load_failed": "Vibe 安全插件无法加载。若问题反复出现，请重新安装 Vibe。",
+        "replaced": "{path} 中你自己的名为 vibe-security 的插件替换了 Vibe 安全插件。请重命名或移除它以使用本插件。",
+        "turned_off": "已关闭 {plugins}{count, plural, one {，该插件与} other {，这些插件与}} Vibe 安全插件使用相同的工具。",
+        "locked": "是否启用此插件由你的 Vibe 配置决定。",
+        "load_failed": "本地“代码”无法启动，因此此设置不可用。",
+        "save_failed": "Vibe 安全插件设置保存失败。请重试。"
+      },
+      "keep_awake": {
+        "enabled": "本地代理运行时保持电脑唤醒",
+        "enabled_description": "在使用你电脑的本地“代码”和“工作”回合（包括等待你批准时）防止自动睡眠。屏幕仍可能关闭。桌面应用必须保持运行。这可能会增加耗电量。",
+        "load_failed": "无法加载“保持唤醒”设置。请重新打开设置再试。",
+        "save_failed": "“保持唤醒”设置保存失败。请重试。"
+      },
+      "storage": {
+        "used": "由 Vibe 使用",
+        "free_of": "可用 {free}，总容量 {total}",
+        "updated": "更新于 {since}",
+        "updated_just_now": "刚刚更新",
+        "skipped": "{count, plural, one {跳过 # 项} other {跳过 # 项}}",
+        "not_measured_total": "+ {count, plural, one {# 个工作树} other {# 个工作树}}未测量",
+        "refresh": "刷新",
+        "refreshing": "正在刷新",
+        "loading": "正在测量 Vibe 存储空间…",
+        "failed_title": "无法刷新",
+        "failed_description": "上次测量失败。下方的数据可能已过期。",
+        "unavailable_title": "无法读取 Vibe 存储空间",
+        "unavailable_description": "本地应用服务器未响应。请稍后重试。",
+        "retry": "重试",
+        "categories": {
+          "active_sessions": "活跃会话",
+          "archived_sessions": "已归档会话",
+          "leftover_worktrees": "遗留工作树",
+          "other_vibe_data": "其他 Vibe 数据"
+        },
+        "inactive_title": "归档 {count, plural, one {# 个未归档会话} other {# 个未归档会话}}（{days} 天以上未活动）",
+        "delete_inactive_title": "删除 {count, plural, one {# 个已归档会话} other {# 个已归档会话}}（{days} 天以上未活动）",
+        "delete_inactive_description": "归档时已移除其工作树；删除将永久移除其历史记录。",
+        "old_archived_open_hint": "{count, plural, one {# 个已归档会话} other {# 个已归档会话}}（{days} 天以上未活动）{count, plural, one {目前} other {目前}}处于打开状态，因此{count, plural, one {该会话} other {这些会话}}现在无法删除。",
+        "archive_frees": "可释放约 {bytes}。",
+        "archive_frees_at_least": "至少可释放 {bytes}。",
+        "review": "查看",
+        "low_disk_title": "磁盘即将占满：剩余 {free}",
+        "low_disk_in_panel": "归档会话或检查下方遗留的工作树以释放空间。",
+        "sessions_count": "会话 · {count}",
+        "sort_by_size": "从大到小",
+        "sort_by_activity": "最近的在前",
+        "show_all": "显示全部 {count} 个会话",
+        "show_less": "收起",
+        "untitled": "未命名会话",
+        "no_project": "不在桌面项目中",
+        "badges": {
+          "working": "运行中",
+          "open_here": "已打开",
+          "open_elsewhere": "已在其他应用中打开",
+          "archived": "已归档",
+          "shared": "由 {count} 人共享",
+          "copy_on_write": "写时复制",
+          "not_measured": "尚未测量"
+        },
+        "copy_on_write_note": "写时复制工作树与模板共享未更改的文件，因此其大小只统计它更改过的部分。",
+        "detail_history": "历史记录",
+        "detail_worktree": "工作树",
+        "no_worktree": "无工作树",
+        "row_actions": "会话操作",
+        "show_history": "在 Finder 中显示历史记录",
+        "show_worktree": "在 Finder 中显示工作树",
+        "archive": "归档",
+        "unarchive": "取消归档",
+        "delete": "删除",
+        "delete_title": "删除此会话？",
+        "delete_description": "会话历史记录将被删除。其工作树中未提交的工作会保存到一个 git ref。",
+        "delete_confirm": "删除会话",
+        "cancel": "取消",
+        "outside_sessions": "不在任何会话中",
+        "leftover_title": "遗留工作树",
+        "other_title": "其他 Vibe 数据",
+        "show_in_finder": "在 Finder 中显示",
+        "other_kinds": {
+          "worktree_template": "写时复制模板",
+          "worktree_trash": "正在删除的工作树",
+          "worktrees_unknown": "工作树中的其他文件夹",
+          "shared_scratchpad": "共享草稿区",
+          "orphan_history": "无对应会话的子代理历史记录",
+          "logs_and_caches": "日志、缓存和插件"
+        },
+        "archive_dialog_title": "归档未活动会话",
+        "archive_dialog_description": "这些会话已 {days} 天以上没有活动。归档后，不再被其他会话使用的工作树将被移除。历史记录会保留，你仍可打开它们。",
+        "archive_selected_title": "归档 {count, plural, one {# 个会话} other {# 个会话}}",
+        "archive_selected_description": "归档后，不再被其他会话使用的工作树将被移除。历史记录会保留，你仍可打开它。",
+        "select_all": "全选（{selected}/{total}）",
+        "archive_dialog_estimate": "将释放约 {bytes}",
+        "archive_dialog_estimate_at_least": "将至少释放 {bytes}",
+        "cleanup_title": "清理工作树中的 {count, plural, one {# 项遗留内容} other {# 项遗留内容}}",
+        "cleanup_description": "{worktrees, plural, one {# 个无会话使用的工作树} other {# 个无会话使用的工作树}}，{folders, plural, one {# 个其他文件夹} other {# 个其他文件夹}}。",
+        "cleanup_dialog_title": "清理遗留内容",
+        "cleanup_dialog_description": "将永久移除这些文件夹。无会话使用的工作树会先将其未提交的工作保存到 git ref，然后被移除。其他文件夹（可能属于你自己）将按原样删除。",
+        "cleanup_worktrees_title": "遗留工作树",
+        "cleanup_folders_title": "工作树中的其他文件夹",
+        "cleanup_dialog_confirm": "移除 {count, plural, one {# 项} other {# 项}}",
+        "cleaned_toast": "已移除 {count, plural, one {# 项} other {# 项}}",
+        "cleanup_kept_toast": "保留了 {count, plural, one {# 项} other {# 项}}：正在使用、被会话占用，或移除不安全",
+        "cleanup_too_large_toast": "保留了 {count, plural, one {# 个文件夹} other {# 个文件夹}}：体积过大，无法确认没有程序在使用{count, plural, one {它} other {它们}}。如果你确定，请在 Finder 中手动移除{count, plural, one {它} other {它们}}。",
+        "delete_dialog_title": "删除已归档会话",
+        "delete_dialog_description": "这些已归档会话已 {days} 天以上没有活动。删除将永久移除每个会话的历史记录。不再被其他会话使用的工作树将被移除；未提交的工作会保存到 git ref。",
+        "delete_dialog_confirm": "删除 {count, plural, one {# 个会话} other {# 个会话}}",
+        "deleted_toast": "已删除 {count, plural, one {# 个会话} other {# 个会话}}",
+        "delete_refused_toast": "保留了 {count, plural, one {# 个会话} other {# 个会话}}：处于打开状态，或删除失败",
+        "freed_description": "已释放 {bytes}。",
+        "freed_at_least_description": "已至少释放 {bytes}。",
+        "archive_dialog_frees_nothing": "不会释放空间：历史记录保留，且不移除任何工作树。删除会话可释放其历史记录占用的空间。",
+        "archive_dialog_uncommitted": "未提交的工作会保存到 git ref。",
+        "archive_dialog_confirm": "归档 {count, plural, one {# 个会话} other {# 个会话}}",
+        "archived_toast": "已归档 {count, plural, one {# 个会话} other {# 个会话}}",
+        "refused_toast": "保留了 {count, plural, one {# 个会话} other {# 个会话}}：处于打开状态、正在运行或已不存在",
+        "action_failed": "操作失败：{message}",
+        "low_disk_toast_title": "磁盘即将占满",
+        "low_disk_toast_description": "可用 {free}，总容量 {total}。查看 Vibe 的使用情况。",
+        "low_disk_open": "打开存储空间",
+        "low_disk_dismiss": "关闭"
+      },
+      "usage_telemetry": {
+        "enabled": "共享本地代理使用数据",
+        "enabled_description": "发送本地代理的使用数据以帮助改进 Vibe。保存于你的 Vibe 配置中，并与 Vibe CLI 共享。",
+        "locked_by_organization": "由你的组织强制设置。",
+        "locked_by_environment": "由 VIBE_ENABLE_TELEMETRY 环境变量设置。",
+        "load_failed": "无法加载使用数据设置。请重新打开设置再试。",
+        "save_failed": "使用数据设置保存失败。请重试。"
+      },
+      "quit_running_tasks": {
+        "title": "退出时仍有任务在运行",
+        "description": "退出或重启 Vibe 时，仍在运行的本地“代码”任务将如何处理。",
+        "option": {
+          "ask": "每次询问",
+          "resume": "下次启动时继续运行",
+          "stop": "停止它们"
+        }
+      }
+    },
+    "module_settings": {
+      "invalid_value": "该值无效。",
+      "save_failed": "设置保存失败。请重试。",
+      "default": "默认",
+      "default_of": "{value}（默认）",
+      "search_or_enter": "搜索或输入值…",
+      "use_value": "使用此值"
+    },
+    "features": {
+      "voiceDictation": {
+        "description": "随时随地用语音听写文字",
+        "alwaysOn": "始终显示听写按钮",
+        "alwaysOnDescription": "在屏幕上始终显示听写按钮",
+        "setupTitle": "完成语音听写设置",
+        "noShortcutDescription": "添加快捷键以便在任何应用中听写，或始终显示听写按钮",
+        "tryIt": "试一试听写",
+        "tryItPlaceholder": "点击此处，然后开始听写并说点什么",
+        "microphone": "麦克风",
+        "microphoneDescription": "“自动”优先使用内置麦克风，因此蓝牙耳机可保持其音质"
+      },
+      "meetingNotes": {
+        "description": "从桌面应用录制并转写会议",
+        "setupTitle": "完成“会议笔记”设置",
+        "autoDetect": "自动检测会议",
+        "autoDetectDescription": "自动检测你加入会议的时刻并提示录制",
+        "mutedApps": "已静音的应用",
+        "unmute": "取消静音",
+        "preMeetingPrompt": "日历会议开始前提示",
+        "preMeetingPromptDescription": "在带链接的日历会议开始前不久，提示加入并录制",
+        "noAudioWarning": "无人发言时停止录制",
+        "noAudioWarningDescription": "在 7 分钟（若始终无人发言则为 10 分钟）无转写语音后警告，再过 3 分钟后停止并保存录制"
+      }
+    },
+    "restart_required": {
+      "title": "重启 Vibe 以应用此更改",
+      "description": "仅对重启后启动的会话生效。",
+      "restart": "立即重启"
+    },
+    "debug": {
+      "description": "仅桌面版可用的调试工具，用于测试本地应用行为。",
+      "appServerLaunchCommand": "App-server 启动命令",
+      "appServerLaunchCommandDescription": "替代内置 vibe-app-server 的 Shell 命令。它从内置 app-server 目录运行，且必须在 stdout 上使用 app-server JSON-RPC 协议。可在命令中添加 --multiplex，使多个会话共享一个进程。留空则使用内置 app-server。",
+      "appServerLaunchCommandPlaceholder": "uv run --frozen --with-editable ../agents/harness/harness/runtimes/python vibe-app-server --multiplex",
+      "save": "保存",
+      "reset": "使用内置 app-server",
+      "saved": "启动命令已保存。重启 Vibe 以生效。",
+      "saveFailed": "启动命令保存失败",
+      "updateChannel": "更新通道",
+      "updateChannelDescription": "选择从哪个发布通道接收更新",
+      "previewWarning": "预览版会自动从 main 分支更新，指向 blue.chat.mistral.ai，并在 localhost 上开放 Chrome DevTools Protocol。请仅在可信的设备上使用。",
+      "meetingDiagnostics": "详细会议诊断",
+      "meetingDiagnosticsDescription": "存储额外的高频会议诊断数据。精简的生命周期日志始终存储在本地。",
+      "sessionRecovery": "会话恢复",
+      "sessionRecoveryDescription": "触发一个模拟的 settings.get 401，并显示登录恢复遮罩层。",
+      "trigger": "触发",
+      "sessionRecoveryTriggerFailed": "触发会话恢复失败"
+    },
+    "permissions": {
+      "description": "Vibe 需要这些权限才能实现完整功能",
+      "microphone": {
+        "name": "麦克风",
+        "description": "语音转文字所需",
+        "descriptionWithMeetingNotes": "语音转文字和会议转写所需"
+      },
+      "accessibility": {
+        "name": "辅助功能",
+        "description": "全局快捷键和语音粘贴所需"
+      },
+      "screen-recording": {
+        "name": "屏幕与系统音频录制",
+        "description": "屏幕截图所需",
+        "descriptionWithMeetingNotes": "屏幕截图和捕获会议音频所需"
+      },
+      "automation": {
+        "name": "自动化",
+        "description": "语音粘贴向其他应用输入内容所需"
+      },
+      "notifications": {
+        "name": "通知",
+        "description": "桌面通知和应用图标上的未读角标所需（macOS）"
+      },
+      "status": {
+        "granted": "已授予",
+        "denied": "已拒绝",
+        "not-determined": "未设置"
+      },
+      "grant": "授权",
+      "openSettings": "打开设置"
+    },
+    "notificationPermission": {
+      "warningTitle": "Vibe 的通知已关闭",
+      "warning": "在你于系统设置 → 通知中允许之前，macOS 会隐藏 Vibe 的通知和 Dock 角标。",
+      "openSystemSettings": "打开系统设置"
+    },
+    "searchKeywords": {
+      "open_at_login": "startup, launch, boot, autostart, 启动, 开机, 自启, 登录启动",
+      "tray_icon": "tray, menu bar, status bar, background, 托盘, 菜单栏, 状态栏, 后台",
+      "notifications": "alerts, notify, banner, sounds, 提醒, 通知, 横幅, 声音",
+      "app_version": "version, update, upgrade, changelog, what’s new, 版本, 更新, 升级, 更新日志, 新功能",
+      "clear_data": "reset, sign out, log out, cache, logout, 重置, 退出登录, 注销, 缓存, 清除",
+      "dock_badge": "badge, unread, dock, taskbar, counter, 角标, 未读, Dock, 任务栏, 计数",
+      "font_size": "text size, zoom, scale, bigger, smaller, 文本大小, 缩放, 放大, 字号, 调整",
+      "vibe_security_plugin": "security, vulnerabilities, scan, audit, 安全, 漏洞, 扫描, 审计",
+      "keep_awake": "sleep, caffeinate, battery, power, 睡眠, 防休眠, 电池, 电源",
+      "usage_telemetry": "analytics, telemetry, tracking, privacy, 分析, 遥测, 跟踪, 隐私",
+      "storage": "disk, space, cleanup, worktrees, archive, 磁盘, 空间, 清理, 工作树, 归档",
+      "voice_dictation": "speech, voice, dictate, whisper, speech-to-text, 语音, 声音, 听写, 转写, 语音转文字",
+      "shortcut": "shortcut, hotkey, keybinding, keyboard, 快捷键, 热键, 按键绑定, 键盘",
+      "meeting_notes": "meetings, recording, transcription, calls, 会议, 录制, 转写, 通话",
+      "calendar": "calendar, events, reminder, 日历, 事件, 提醒",
+      "read_scope": "files, folders, computer access, disk, 文件, 文件夹, 电脑访问, 磁盘",
+      "permission": "permission, access, privacy, macOS, 权限, 访问, 隐私, macOS"
+    }
+  },
+  "permissionErrors": {
+    "recording": {
+      "title": "录制功能不可用",
+      "description": "Vibe 需要以下权限才能录制会议："
+    },
+    "shortcuts": {
+      "title": "快捷键不可用",
+      "description": "Vibe 需要辅助功能权限才能启用全局快捷键："
+    },
+    "whisper": {
+      "title": "语音粘贴不可用",
+      "description": "Vibe 需要以下权限才能使用语音粘贴："
+    },
+    "permissions": {
+      "microphone": "麦克风访问权限",
+      "accessibility": "辅助功能控制",
+      "screen-recording": "屏幕录制权限",
+      "automation": "自动化控制（系统事件）"
+    },
+    "openSettings": "打开设置"
+  },
+  "offlineBanner": {
+    "message": "你已离线。网络可用时将重新连接..."
+  },
+  "ExternalProtocol": {
+    "open_app": "打开 {application}？",
+    "unknown_source": "未知页面",
+    "confirm_launch": "{source} 想打开 {application}（通过 {scheme} 链接）。仅在你信任此网站和应用时才继续。",
+    "open_file": "使用默认应用打开 {name}？",
+    "confirm_open_file": "打开此文件可能会在你的电脑上将其作为程序运行。仅在你信任它时才继续。",
+    "cancel": "取消",
+    "open": "打开"
+  },
+  "ComputerAccess": {
+    "settings_description": "选择 Vibe 可以在这台电脑上读取的内容。你的组织可能会限制可用的选项。",
+    "read_scope": "Vibe 可读取的文件",
+    "read_scope_description": "更改将在你的下一个“工作”请求中生效。排除的文件仍然不可访问。你对文件更改的批准选择保持不变。",
+    "scopes": {
+      "authorized_folders": "仅我选择的文件夹",
+      "home_and_authorized_folders": "主文件夹和所选文件夹",
+      "whole_computer": "整台电脑"
+    },
+    "save_failed": "此选择保存失败。请重试；你的组织可能已更改可用选项。"
+  },
+  "surfacePicker": {
+    "title": "开始吧",
+    "continue": "继续",
+    "code": {
+      "description": "编码代理。用自然语言描述任务，Vibe 会规划、编写并审查代码。它能读取你的仓库、创建拉取请求、运行测试并修复测试发现的问题。把 bug 或功能需求交给它，完成后审查差异即可。",
+      "features": {
+        "0": {
+          "label": "本地文件访问",
+          "description": "直接在你的电脑上读写文件"
+        },
+        "1": {
+          "label": "Git 审查",
+          "description": "审查更改并在拉取请求上协作"
+        },
+        "2": {
+          "label": "本地和云端会话",
+          "description": "在一个应用中同时使用网页版和本地版"
+        },
+        "3": {
+          "label": "+ 更多功能",
+          "description": ""
+        }
+      }
+    },
+    "work": {
+      "description": "日常助手。提问、起草文档、分析文件、研究课题、运行多步任务。“工作”可以搜索网页、打开链接、制作电子表格和演示文稿，并操作 Gmail、Notion、Slack 等已连接的工具。",
+      "features": {
+        "0": {
+          "label": "本地文件访问",
+          "description": "直接在你的电脑上读写文件"
+        },
+        "1": {
+          "label": "幻灯片制作",
+          "description": "根据提示词构建并完善演示文稿"
+        },
+        "2": {
+          "label": "构建应用",
+          "description": "根据提示词创建交互式应用"
+        },
+        "3": {
+          "label": "+ 更多功能",
+          "description": ""
+        }
+      }
+    }
+  }
+}
