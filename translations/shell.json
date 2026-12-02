@@ -176,6 +176,18 @@
       "restartNow": "立即重启",
       "action": "重启并安装"
     },
+    "elevatedInstall": {
+      "title": "重启以安装更新？",
+      "message": "系统将要求你输入密码以安装更新，然后 Vibe 会重启。",
+      "continue": "继续",
+      "cancel": "取消"
+    },
+    "installFailed": {
+      "title": "更新失败",
+      "message": "更新无法安装。你可以下载最新的安装包并手动安装。",
+      "download": "下载更新",
+      "close": "关闭"
+    },
     "whatsNew": {
       "title": "新功能",
       "close": "知道了",
@@ -669,7 +681,8 @@
         "power": "电源",
         "quitting": "退出",
         "storage": "存储空间",
-        "privacy": "隐私"
+        "privacy": "隐私",
+        "links": "链接"
       },
       "vibe_security_plugin": {
         "enabled": "启用 Vibe 安全插件",
@@ -713,8 +726,8 @@
         "delete_inactive_title": "删除 {count, plural, one {# 个已归档会话} other {# 个已归档会话}}（{days} 天以上未活动）",
         "delete_inactive_description": "归档时已移除其工作树；删除将永久移除其历史记录。",
         "old_archived_open_hint": "{count, plural, one {# 个已归档会话} other {# 个已归档会话}}（{days} 天以上未活动）{count, plural, one {目前} other {目前}}处于打开状态，因此{count, plural, one {该会话} other {这些会话}}现在无法删除。",
-        "archive_frees": "可释放约 {bytes}。",
-        "archive_frees_at_least": "至少可释放 {bytes}。",
+        "frees": "可释放约 {bytes}。",
+        "frees_at_least": "至少可释放 {bytes}。",
         "review": "查看",
         "low_disk_title": "磁盘即将占满：剩余 {free}",
         "low_disk_in_panel": "归档会话或检查下方遗留的工作树以释放空间。",
@@ -732,7 +745,8 @@
           "archived": "已归档",
           "shared": "由 {count} 人共享",
           "copy_on_write": "写时复制",
-          "not_measured": "尚未测量"
+          "not_measured": "尚未测量",
+          "too_large_to_check": "体积过大，无法检查"
         },
         "copy_on_write_note": "写时复制工作树与模板共享未更改的文件，因此其大小只统计它更改过的部分。",
         "detail_history": "历史记录",
@@ -765,10 +779,11 @@
         "archive_selected_title": "归档 {count, plural, one {# 个会话} other {# 个会话}}",
         "archive_selected_description": "归档后，不再被其他会话使用的工作树将被移除。历史记录会保留，你仍可打开它。",
         "select_all": "全选（{selected}/{total}）",
-        "archive_dialog_estimate": "将释放约 {bytes}",
-        "archive_dialog_estimate_at_least": "将至少释放 {bytes}",
+        "estimate": "将释放约 {bytes}",
+        "estimate_at_least": "将至少释放 {bytes}",
         "cleanup_title": "清理工作树中的 {count, plural, one {# 项遗留内容} other {# 项遗留内容}}",
         "cleanup_description": "{worktrees, plural, one {# 个无会话使用的工作树} other {# 个无会话使用的工作树}}，{folders, plural, one {# 个其他文件夹} other {# 个其他文件夹}}。",
+        "cleanup_unverified_only": "{count, plural, one {# 个文件夹} other {# 个文件夹}}体积过大，无法检查",
         "cleanup_dialog_title": "清理遗留内容",
         "cleanup_dialog_description": "将永久移除这些文件夹。无会话使用的工作树会先将其未提交的工作保存到 git ref，然后被移除。其他文件夹（可能属于你自己）将按原样删除。",
         "cleanup_worktrees_title": "遗留工作树",
@@ -776,9 +791,10 @@
         "cleanup_dialog_confirm": "移除 {count, plural, one {# 项} other {# 项}}",
         "cleaned_toast": "已移除 {count, plural, one {# 项} other {# 项}}",
         "cleanup_kept_toast": "保留了 {count, plural, one {# 项} other {# 项}}：正在使用、被会话占用，或移除不安全",
-        "cleanup_too_large_toast": "保留了 {count, plural, one {# 个文件夹} other {# 个文件夹}}：体积过大，无法确认没有程序在使用{count, plural, one {它} other {它们}}。如果你确定，请在 Finder 中手动移除{count, plural, one {它} other {它们}}。",
+        "cleanup_too_large_toast": "保留了 {name}{more, plural, =0 {} one {和另外 # 个文件夹} other {和另外 # 个文件夹}}：体积过大，无法确认没有程序在使用{more, plural, =0 {它} other {它们}}。如果你确定，请把{more, plural, =0 {它} other {它们}}从{platform, select, darwin {Finder} win32 {文件资源管理器} other {你的文件管理器}}中移除。",
+        "show_folder": "{platform, select, darwin {在 Finder 中显示} win32 {在文件资源管理器中显示} other {显示文件夹}}",
         "delete_dialog_title": "删除已归档会话",
-        "delete_dialog_description": "这些已归档会话已 {days} 天以上没有活动。删除将永久移除每个会话的历史记录。不再被其他会话使用的工作树将被移除；未提交的工作会保存到 git ref。",
+        "delete_dialog_description": "这些已归档会话已 {days} 天以上没有活动。删除将永久移除每个会话的历史记录。不再被活跃会话使用的工作树将被移除；未提交的工作会保存到 git ref。",
         "delete_dialog_confirm": "删除 {count, plural, one {# 个会话} other {# 个会话}}",
         "deleted_toast": "已删除 {count, plural, one {# 个会话} other {# 个会话}}",
         "delete_refused_toast": "保留了 {count, plural, one {# 个会话} other {# 个会话}}：处于打开状态，或删除失败",
@@ -811,6 +827,24 @@
           "resume": "下次启动时继续运行",
           "stop": "停止它们"
         }
+      },
+      "open_file_links": {
+        "title": "在何处打开文件链接",
+        "description": "选择“代码”会话中的文件链接在何处打开。按住 ⌘ 或 Ctrl 点击时，将打开 Files 面板而非编辑器。",
+        "not_installed": "未安装",
+        "option": {
+          "files-panel": "Files 面板",
+          "system-default": "默认应用"
+        }
+      },
+      "allowed_apps": {
+        "title": "不经询问直接打开的应用",
+        "description": "你选择了\"始终允许\"，因此指向这些应用的链接会跳过确认。移除某个应用后将重新询问。",
+        "empty": "尚无应用可以不经询问直接打开。当某个链接请求打开应用时，勾选\"始终允许\"。",
+        "scheme": "{scheme} 链接",
+        "remove": "移除",
+        "remove_app": "移除 {application}（{scheme}）",
+        "remove_all": "全部移除"
       }
     },
     "module_settings": {
@@ -860,6 +894,9 @@
       "reset": "使用内置 app-server",
       "saved": "启动命令已保存。重启 Vibe 以生效。",
       "saveFailed": "启动命令保存失败",
+      "sessionsPerProcess": "每个应用服务器进程的会话数",
+      "sessionsPerProcessDescription": "一个应用服务器进程运行多少个会话后，Vibe 才会再启动一个进程。设为无限制时，所有会话都在一个进程中运行。仅适用于从现在起打开的会话；已打开的会话仍在原处运行。不含 --multiplex 的自定义启动命令会忽略此设置。",
+      "sessionsPerProcessUnlimited": "无限制",
       "updateChannel": "更新通道",
       "updateChannelDescription": "选择从哪个发布通道接收更新",
       "previewWarning": "预览版会自动从 main 分支更新，指向 blue.chat.mistral.ai，并在 localhost 上开放 Chrome DevTools Protocol。请仅在可信的设备上使用。",
@@ -868,7 +905,23 @@
       "sessionRecovery": "会话恢复",
       "sessionRecoveryDescription": "触发一个模拟的 settings.get 401，并显示登录恢复遮罩层。",
       "trigger": "触发",
-      "sessionRecoveryTriggerFailed": "触发会话恢复失败"
+      "sessionRecoveryTriggerFailed": "触发会话恢复失败",
+      "queryCacheTitle": "同步查询缓存",
+      "queryCacheDescription": "主进程为每个窗口保留的 tRPC 查询，及其监听器、进行中的请求和磁盘上的副本。每秒刷新一次。",
+      "queryCache": {
+        "summary": "{count, plural, one {# 个键} other {# 个键}}，{size}",
+        "empty": "主进程没有同步查询",
+        "failed": "主进程未响应：{message}",
+        "key": "键",
+        "value": "值",
+        "updated": "更新时间",
+        "watchers": "监听器",
+        "requests": "请求",
+        "stored": "在磁盘上",
+        "noValue": "暂无",
+        "cleared": "已清除",
+        "yes": "是"
+      }
     },
     "permissions": {
       "description": "Vibe 需要这些权限才能实现完整功能",
@@ -923,8 +976,10 @@
       "shortcut": "shortcut, hotkey, keybinding, keyboard, 快捷键, 热键, 按键绑定, 键盘",
       "meeting_notes": "meetings, recording, transcription, calls, 会议, 录制, 转写, 通话",
       "calendar": "calendar, events, reminder, 日历, 事件, 提醒",
-      "read_scope": "files, folders, computer access, disk, 文件, 文件夹, 电脑访问, 磁盘",
-      "permission": "permission, access, privacy, macOS, 权限, 访问, 隐私, macOS"
+      "read_scope": "files, folders, desktop folder access, computer access, disk, 文件, 文件夹, 桌面文件夹访问, 电脑访问, 磁盘",
+      "permission": "permission, access, privacy, macOS, 权限, 访问, 隐私, macOS",
+      "open_file_links_in": "file links, editor, VS Code, Cursor, Windsurf, Zed, Files panel, default app, 文件链接, 编辑器, Files 面板, 默认应用",
+      "allowed_apps": "always allow, external apps, links, confirmation, ask again, forget, 始终允许, 外部应用, 链接, 确认, 再次询问, 忘记"
     }
   },
   "permissionErrors": {
@@ -954,14 +1009,25 @@
   "ExternalProtocol": {
     "open_app": "打开 {application}？",
     "unknown_source": "未知页面",
-    "confirm_launch": "{source} 想打开 {application}（通过 {scheme} 链接）。仅在你信任此网站和应用时才继续。",
+    "chat_source": "聊天链接",
+    "terminal_source": "终端链接",
+    "meeting_source": "会议链接",
+    "confirm_launch": "{source} 想打开 {application}（通过 {scheme} 链接）。仅在你信任此链接和应用时才继续。",
     "open_file": "使用默认应用打开 {name}？",
     "confirm_open_file": "打开此文件可能会在你的电脑上将其作为程序运行。仅在你信任它时才继续。",
+    "always_allow": "始终允许链接打开 {application}",
     "cancel": "取消",
-    "open": "打开"
+    "open": "打开",
+    "open_outside_file": "要在该会话的文件夹之外打开 {path} 吗？",
+    "confirm_open_outside_file": "此文件不在该会话工作的文件夹内。仅在你信任它时才继续。",
+    "open_in": "在 {application} 中打开",
+    "open_with_default_app": "使用默认应用打开",
+    "reveal_in_finder": "在 Finder 中显示",
+    "reveal_in_explorer": "在资源管理器中显示",
+    "reveal_in_files": "在 Files 中显示"
   },
   "ComputerAccess": {
-    "settings_description": "选择 Vibe 可以在这台电脑上读取的内容。你的组织可能会限制可用的选项。",
+    "settings_description": "桌面文件夹访问让 Vibe 可以使用这台电脑上的文件。请选择它可以读取的内容；你的组织可能会限制可用的选项。",
     "read_scope": "Vibe 可读取的文件",
     "read_scope_description": "更改将在你的下一个“工作”请求中生效。排除的文件仍然不可访问。你对文件更改的批准选择保持不变。",
     "scopes": {
@@ -999,7 +1065,7 @@
       "description": "日常助手。提问、起草文档、分析文件、研究课题、运行多步任务。“工作”可以搜索网页、打开链接、制作电子表格和演示文稿，并操作 Gmail、Notion、Slack 等已连接的工具。",
       "features": {
         "0": {
-          "label": "本地文件访问",
+          "label": "桌面文件夹访问",
           "description": "直接在你的电脑上读写文件"
         },
         "1": {

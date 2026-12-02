@@ -14,7 +14,17 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 EX = ROOT / "app-extracted"
 MAIN = EX / "out" / "main" / "desktop-main.js"
-RENDERER = EX / "out" / "renderer" / "assets" / "provider-2XM3BqTp.js"
+
+
+def _find_one(pattern: str) -> Path:
+    assets = EX / "out" / "renderer" / "assets"
+    matches = sorted(assets.glob(pattern))
+    if len(matches) != 1:
+        raise SystemExit(f"expected exactly one {pattern} in renderer assets, found {len(matches)}")
+    return matches[0]
+
+
+RENDERER = _find_one("provider-*.js")
 MAIN_ZH = EX / "out" / "main" / "chunks" / "zh-i18n.js"
 RENDERER_ZH = EX / "out" / "renderer" / "assets" / "zh-i18n.js"
 RENDERER_ZH_SPA_MAIN = EX / "out" / "renderer" / "assets" / "zh-spa-main.js"
@@ -33,7 +43,7 @@ def shape(obj):
 
 
 def main():
-    SPA = EX / "out" / "renderer" / "assets" / "spa-CZmKnV2m.js"
+    SPA = _find_one("spa-*.js")
     for p in (MAIN, RENDERER, MAIN_ZH, RENDERER_ZH, SPA):
         check(p)
 
@@ -132,10 +142,10 @@ def main():
         print(r2.stdout.strip())
 
     # SPA wiring
-    spa_src = (EX / "out" / "renderer" / "assets" / "spa-CZmKnV2m.js").read_text(encoding="utf-8")
+    spa_src = _find_one("spa-*.js").read_text(encoding="utf-8")
     assert 'zh-spa-main.js' in spa_src, "SPA main loader map missing zh"
     assert 'zh-spa-shared.js' in spa_src, "SPA shared loader map missing zh"
-    print("ok   wiring: spa-CZmKnV2m.js")
+    print(f"ok   wiring: {_find_one('spa-*.js').name}")
 
     # key-structure parity between en.json and zh-CN.json
     # (placeholder/ICU parity is checked by check_translation.py in build.py)

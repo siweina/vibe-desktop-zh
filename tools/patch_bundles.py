@@ -14,7 +14,18 @@ ROOT = Path(__file__).resolve().parent.parent
 EXTRACTED = ROOT / "app-extracted"
 
 MAIN = EXTRACTED / "out" / "main" / "desktop-main.js"
-RENDERER = EXTRACTED / "out" / "renderer" / "assets" / "provider-2XM3BqTp.js"
+
+
+def _find_one(pattern: str) -> Path:
+    assets = EXTRACTED / "out" / "renderer" / "assets"
+    matches = sorted(assets.glob(pattern))
+    if len(matches) != 1:
+        raise SystemExit(f"expected exactly one {pattern} in renderer assets, found {len(matches)}: {[m.name for m in matches]}")
+    return matches[0]
+
+
+# Hashed bundle names change per release; discover them instead of hardcoding.
+RENDERER = _find_one("provider-*.js")
 
 # getNormalizedLocale: accept web-app enum form ("zhCN") and any zh-* as "zh".
 # NOTE: the function's parameter is named locale2 in the main bundle but
@@ -28,7 +39,7 @@ def normalize_zh_patch(param: str):
         '  return DEFAULT_LOCALE;',
     )
 
-SPA = EXTRACTED / "out" / "renderer" / "assets" / "spa-CZmKnV2m.js"
+SPA = _find_one("spa-*.js")
 
 SPA_PATCHES = [
     # SPA main catalog loader map

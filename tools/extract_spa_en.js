@@ -1,8 +1,11 @@
-// Extract the SPA's inline English catalogs from spa-CZmKnV2m.js.
+// Extract the SPA's inline English catalogs from the hashed spa-*.js bundle.
 // Output: en-spa-main.json (32 namespaces) and en-spa-shared.json ({Shared}).
 const fs = require("node:fs");
 
-const SRC = "app-extracted/out/renderer/assets/spa-CZmKnV2m.js";
+const SPA_CANDIDATES = fs.readdirSync("app-extracted/out/renderer/assets")
+  .filter((n) => n.startsWith("spa-") && n.endsWith(".js"));
+if (SPA_CANDIDATES.length !== 1) throw new Error(`expected one spa-*.js, got ${SPA_CANDIDATES}`);
+const SRC = "app-extracted/out/renderer/assets/" + SPA_CANDIDATES[0];
 const src = fs.readFileSync(SRC, "utf8");
 
 const mainPos = src.indexOf("const loadTranslations = createLoadTranslations(en, {");

@@ -26,12 +26,9 @@ function assertSameShape(a, b, path = "") {
   }
 }
 
-// --- main catalog: merge 5 batches into 32 namespaces
+// --- main catalog: merged dictionary is the single source of truth
 const enMain = loadJSON("en-spa-main.json");
-const zhMain = {};
-for (let i = 1; i <= 5; i++) {
-  deepMerge(zhMain, loadJSON(`spa-batches/zh-main-${i}.json`));
-}
+const zhMain = loadJSON("translations/spa-main.json");
 assertSameShape(enMain, zhMain);
 
 const nsMain = Object.keys(enMain);
@@ -43,12 +40,9 @@ const mainChunk = [
 ].join("\n");
 fs.writeFileSync("app-extracted/out/renderer/assets/zh-spa-main.js", mainChunk);
 
-// --- shared catalog: merge 2 partial Shared trees
+// --- shared catalog: merged dictionary is the single source of truth
 const enShared = loadJSON("en-spa-shared.json");
-const zhShared = { Shared: {} };
-for (let i = 1; i <= 2; i++) {
-  deepMerge(zhShared, loadJSON(`spa-batches/zh-shared-${i}.json`));
-}
+const zhShared = loadJSON("translations/spa-shared.json");
 assertSameShape(enShared, zhShared);
 
 const sharedChunk = [

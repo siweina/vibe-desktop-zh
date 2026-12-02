@@ -18,7 +18,7 @@ import json, re, sys, io
 
 EN = sys.argv[1] if len(sys.argv) > 1 else "en.json"
 ZH = sys.argv[2] if len(sys.argv) > 2 else "translations/shell.json"
-EXPECTED_COUNT = 780
+EXPECTED_COUNT = int(sys.argv[3]) if len(sys.argv) > 3 else 834
 
 def load(path):
     with open(path, "rb") as f:
