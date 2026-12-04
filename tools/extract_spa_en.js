@@ -16,7 +16,8 @@ const enPos = src.lastIndexOf("const en = {", mainPos);
 const asm = src.slice(enPos, src.indexOf("};", enPos) + 2);
 const namespaces = [...asm.matchAll(/([A-Za-z_$][\w$]*),?/g)].map((m) => m[1]);
 const nsList = [...new Set(namespaces)].filter((n) => n !== "const" && n !== "en");
-if (nsList.length !== 32) throw new Error(`expected 32 namespaces, got ${nsList.length}: ${nsList}`);
+if (nsList.length < 30) throw new Error(`suspiciously few namespaces (${nsList.length}): ${nsList}`);
+console.log("namespaces:", nsList.length, nsList.join(","));
 
 function extractConst(name, before) {
   const idx = src.lastIndexOf(`const ${name} =`, before);

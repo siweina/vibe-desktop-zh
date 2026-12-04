@@ -4,7 +4,7 @@ r"""Self-check for zh-CN.json against en.json.
 Checks:
  1. zh-CN.json is valid UTF-8 (no BOM) and valid JSON.
  2. Recursive key-structure equality with en.json.
- 3. Leaf string count (expected 780).
+ 3. Leaf string count (expected count from argv[3], or derived from EN).
  4. Placeholder structural comparison (ICU-aware): every simple {name}
     placeholder and every ICU {var, plural/select, ...} expression must appear
     in the same order, with the same variable names and branch keywords.
@@ -18,7 +18,7 @@ import json, re, sys, io
 
 EN = sys.argv[1] if len(sys.argv) > 1 else "en.json"
 ZH = sys.argv[2] if len(sys.argv) > 2 else "translations/shell.json"
-EXPECTED_COUNT = int(sys.argv[3]) if len(sys.argv) > 3 else 834
+EXPECTED_COUNT = int(sys.argv[3]) if len(sys.argv) > 3 else None  # None -> derive from EN
 
 def load(path):
     with open(path, "rb") as f:
@@ -114,8 +114,9 @@ def main():
     print("\n== leaf string count ==")
     print("en.json: %d strings" % len(lv_en))
     print("zh-CN.json: %d strings" % len(lv_zh))
-    count_ok = len(lv_en) == len(lv_zh) == EXPECTED_COUNT
-    print("count matches %d: %s" % (EXPECTED_COUNT, count_ok))
+    expected = EXPECTED_COUNT if EXPECTED_COUNT is not None else len(lv_en)
+    count_ok = len(lv_en) == len(lv_zh) == expected
+    print("count matches %d: %s" % (expected, count_ok))
 
     print("\n== placeholder structure (ICU-aware) ==")
     bad = []

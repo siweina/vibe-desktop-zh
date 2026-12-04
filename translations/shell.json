@@ -9,7 +9,8 @@
       "hide": "隐藏 {appName}",
       "hideOthers": "隐藏其他",
       "unhide": "显示全部",
-      "quit": "退出 {appName}"
+      "quit": "退出 {appName}",
+      "restartAndInstall": "重启并安装"
     },
     "file": {
       "label": "文件",
@@ -134,7 +135,14 @@
     "runFailed": "运行失败",
     "waitingForYourResponse": "等待你的回复",
     "waitingForYourApproval": "等待你的批准",
-    "waitingForAction": "等待你的输入：{action}"
+    "waitingForAction": "等待你的输入：{action}",
+    "autoFixPaused": {
+      "budgetExhausted": "已连续修复 3 次，自动修复已暂停",
+      "checkoutMismatch": "自动修复已暂停：会话已离开拉取请求的分支，或存在未提交的更改",
+      "superseded": "此处自动修复已关闭：它属于另一个会话",
+      "storeCorrupt": "自动修复已关闭：其保存的设置无法恢复",
+      "other": "自动修复已暂停"
+    }
   },
   "autoUpdater": {
     "statusBar": {
@@ -292,7 +300,7 @@
       "emojiPicker": "打开表情符号面板"
     },
     "listenerFailed": "全局快捷键已关闭",
-    "listenerFailedDescription": "键盘监听器无法启动。请重启 Vibe；若问题反复出现，请重新安装。",
+    "listenerFailedDescription": "{platform, select, linux {你使用的桌面环境未注册 Vibe 的全局快捷键，或其快捷键服务已停止响应。请在桌面环境的快捷键设置或权限提示中允许它们，然后重启 Vibe，或选择没有其他应用使用的按键。} other {键盘监听器无法启动。请重启 Vibe；若问题反复出现，请重新安装。}}",
     "reassign": "在此处使用它",
     "whisperHintHold": "按住不放进行听写",
     "whisperHintToggle": "按一次开始听写，再按一次停止",
@@ -301,13 +309,14 @@
       "taken": "{shortcut} 已被 {command} 使用",
       "reserved": "{shortcut} 已保留用于{action}",
       "reservedBySystem": "{shortcut} 已被 {platform, select, macos {macOS} windows {Windows} other {您的系统}}保留，用于{feature}",
-      "modifierRequired": "此快捷键需要修饰键（如 Cmd 或 Ctrl）与该键组合使用",
+      "modifierRequired": "{platform, select, linux {请使用带修饰键（如 Ctrl、Alt 或 Super）的按键组合。Linux 不支持仅使用单个修饰键。} other {此快捷键需要修饰键（如 Cmd 或 Ctrl）与该键组合使用}}",
       "shiftIgnored": "Shift 对该键不起作用。请录制不含 Shift 的快捷键。",
       "notSaved": "快捷键保存失败。请重试。",
-      "unsupportedKey": "这些键不能用作快捷键。请使用单个按键加修饰键，或单个修饰键（如右侧 Cmd）。",
+      "unsupportedKey": "{platform, select, linux {这些键不能用作快捷键。请使用单个按键加至少一个修饰键，例如 Ctrl+Shift+Space。} other {这些键不能用作快捷键。请使用单个按键加修饰键，或单个修饰键（如右侧 Cmd）。}}",
       "unknownError": "设置快捷键时发生未知错误",
       "accessibilityPermissionRequired": "编辑快捷键需要辅助功能权限。请在系统设置中授予。",
-      "listenerNotRunning": "键盘监听器未运行，无法录制快捷键。请重启应用后重试。"
+      "listenerNotRunning": "键盘监听器未运行，无法录制快捷键。请重启应用后重试。",
+      "altGraph": "在许多键盘上，Ctrl+Alt 相当于 AltGr，可用于输入 @ 或 € 等字符。请改用其他修饰键，例如 Ctrl+Shift。"
     },
     "reservedActions": {
       "selectAll": "全选",
@@ -329,7 +338,18 @@
     },
     "permissionRequired": "需要辅助功能权限",
     "permissionRequiredDescription": "Vibe 需要辅助功能权限才能注册和编辑全局键盘快捷键。请在系统设置中授予。",
-    "grantAccess": "授权"
+    "grantAccess": "授权",
+    "globalUnsupported": "此桌面环境不支持全局快捷键",
+    "globalUnsupportedDescription": "你使用的桌面环境不允许应用监听其窗口之外的按键，因此这些快捷键不起作用。支持的桌面环境包括 KDE Plasma 和 GNOME 48 及更高版本。",
+    "globalUnavailable": "全局（系统级），此桌面环境不可用",
+    "globalOff": "全局（系统级），已关闭",
+    "globalUnbound": "全局（系统级），但你使用的桌面环境不会触发这些按键。请在其快捷键设置中允许，或另选按键。",
+    "desktopDescriptions": {
+      "showApp": "显示 Vibe",
+      "recording": "开始或停止会议录制",
+      "whisper": "语音听写"
+    },
+    "whisperHintTapOrHold": "按住不放进行听写，或按一次开始听写，再按一次停止"
   },
   "alert": {
     "dismiss": "关闭"
@@ -363,13 +383,12 @@
       "stop": "停止听写",
       "transcribing": "正在转写",
       "no_speech": "未检测到语音",
-      "microphone_permission": "请允许麦克风访问以进行听写",
+      "microphone_permission": "请允许麦克风访问",
       "microphone_unavailable": "麦克风不可用",
-      "copied": "已复制。按 {keys} 粘贴",
+      "copied": "按 {keys} 粘贴",
       "inserted": "已粘贴",
       "failed": "无法转写",
       "retry": "重试",
-      "dismiss": "关闭",
       "copy": "复制",
       "not_transcribed": "未转写（{duration}）",
       "discard": "丢弃录制",
@@ -558,7 +577,11 @@
     "organizationListRetry": "重新加载",
     "organizationPickerEmpty": "你不属于任何组织。",
     "organizationSwitchFailed": "无法打开此组织。请重新选择。",
-    "organizationDomainRefused": "Vibe 无法打开 {name}：其地址不受支持。请选择其他组织。"
+    "organizationDomainRefused": "Vibe 无法打开 {name}：其地址不受支持。请选择其他组织。",
+    "oidcDesktopDisabledTitle": "Vibe 桌面版已停用",
+    "oidcDesktopDisabledDescription": "你的组织已停用 Vibe 桌面版。请让管理员重新启用，或在网页版中切换组织后重新登录。",
+    "previewNetworkRequiredTitle": "连接到 Mistral 的网络",
+    "previewNetworkRequired": "此预览版需要连接 Mistral 的网络或 VPN。请连接 Mistral 的网络，或安装稳定版。"
   },
   "settings": {
     "title": "应用设置",
@@ -629,7 +652,15 @@
       "fontSizeInput": "字号（像素）",
       "showDockBadge": "在应用图标上显示未读角标",
       "showDockBadgeDescription": "在 Dock 或任务栏的 Vibe 图标上以角标显示未读会话数量。",
-      "showDockBadgeDescriptionMac": "在 Dock 的 Vibe 图标上以角标显示未读会话数量。请在系统设置 → 通知中允许 Vibe 的通知和角标。"
+      "showDockBadgeDescriptionMac": "在 Dock 的 Vibe 图标上以角标显示未读会话数量。请在系统设置 → 通知中允许 Vibe 的通知和角标。",
+      "dockBadgeMode": "应用图标角标",
+      "dockBadgeModeDescription": "选择 Dock 或任务栏中 Vibe 图标上的角标统计的内容。",
+      "dockBadgeModeDescriptionMac": "选择 Dock 中 Vibe 图标上的角标统计的内容。请在系统设置 → 通知中允许 Vibe 的通知和角标。",
+      "dockBadgeModeOption": {
+        "all": "所有未读",
+        "asks": "需要输入时",
+        "none": "已关闭"
+      }
     },
     "terminal": {
       "description": "自定义终端的外观和行为。",
@@ -746,7 +777,9 @@
           "shared": "由 {count} 人共享",
           "copy_on_write": "写时复制",
           "not_measured": "尚未测量",
-          "too_large_to_check": "体积过大，无法检查"
+          "too_large_to_check": "体积过大，无法检查",
+          "unmanaged": "非 Vibe 创建",
+          "broken_checkout": "检出已损坏 · 未保存到 git"
         },
         "copy_on_write_note": "写时复制工作树与模板共享未更改的文件，因此其大小只统计它更改过的部分。",
         "detail_history": "历史记录",
@@ -783,15 +816,15 @@
         "estimate_at_least": "将至少释放 {bytes}",
         "cleanup_title": "清理工作树中的 {count, plural, one {# 项遗留内容} other {# 项遗留内容}}",
         "cleanup_description": "{worktrees, plural, one {# 个无会话使用的工作树} other {# 个无会话使用的工作树}}，{folders, plural, one {# 个其他文件夹} other {# 个其他文件夹}}。",
-        "cleanup_unverified_only": "{count, plural, one {# 个文件夹} other {# 个文件夹}}体积过大，无法检查",
+        "cleanup_unverified_only": "{count, plural, one {# 项} other {# 项}}体积过大，无法检查",
         "cleanup_dialog_title": "清理遗留内容",
-        "cleanup_dialog_description": "将永久移除这些文件夹。无会话使用的工作树会先将其未提交的工作保存到 git ref，然后被移除。其他文件夹（可能属于你自己）将按原样删除。",
+        "cleanup_dialog_description": "将永久移除这些文件夹。无会话使用的工作树会先将其未提交的工作保存到 git ref，然后被移除。损坏的工作树和其他文件夹将按原样删除，不会保存到 git。",
         "cleanup_worktrees_title": "遗留工作树",
         "cleanup_folders_title": "工作树中的其他文件夹",
         "cleanup_dialog_confirm": "移除 {count, plural, one {# 项} other {# 项}}",
         "cleaned_toast": "已移除 {count, plural, one {# 项} other {# 项}}",
         "cleanup_kept_toast": "保留了 {count, plural, one {# 项} other {# 项}}：正在使用、被会话占用，或移除不安全",
-        "cleanup_too_large_toast": "保留了 {name}{more, plural, =0 {} one {和另外 # 个文件夹} other {和另外 # 个文件夹}}：体积过大，无法确认没有程序在使用{more, plural, =0 {它} other {它们}}。如果你确定，请把{more, plural, =0 {它} other {它们}}从{platform, select, darwin {Finder} win32 {文件资源管理器} other {你的文件管理器}}中移除。",
+        "cleanup_too_large_toast": "保留了 {name}{more, plural, =0 {} one {和另外 # 项} other {和另外 # 项}}：体积过大，无法确认没有程序在使用{more, plural, =0 {它} other {它们}}。如果你确定，请把{more, plural, =0 {它} other {它们}}从{platform, select, darwin {Finder} win32 {文件资源管理器} other {你的文件管理器}}中移除。",
         "show_folder": "{platform, select, darwin {在 Finder 中显示} win32 {在文件资源管理器中显示} other {显示文件夹}}",
         "delete_dialog_title": "删除已归档会话",
         "delete_dialog_description": "这些已归档会话已 {days} 天以上没有活动。删除将永久移除每个会话的历史记录。不再被活跃会话使用的工作树将被移除；未提交的工作会保存到 git ref。",
@@ -809,7 +842,11 @@
         "low_disk_toast_title": "磁盘即将占满",
         "low_disk_toast_description": "可用 {free}，总容量 {total}。查看 Vibe 的使用情况。",
         "low_disk_open": "打开存储空间",
-        "low_disk_dismiss": "关闭"
+        "low_disk_dismiss": "关闭",
+        "cleanup_broken_only": "{count, plural, one {# 个损坏的工作树} other {# 个损坏的工作树}}待查看",
+        "cleanup_review_only": "工作树中待查看的 {count, plural, one {# 项} other {# 项}}",
+        "cleanup_broken_worktrees_title": "损坏的工作树",
+        "cleanup_too_large_worktree_toast": "保留了 {name}{more, plural, =0 {} one {和另外 # 项} other {和另外 # 项}}：体积过大，无法确认没有程序在使用{more, plural, =0 {它} other {它们}}。如果你确定，请用 git worktree remove {more, plural, =0 {移除它} other {移除这些工作树}}。"
       },
       "usage_telemetry": {
         "enabled": "共享本地代理使用数据",
@@ -907,7 +944,7 @@
       "trigger": "触发",
       "sessionRecoveryTriggerFailed": "触发会话恢复失败",
       "queryCacheTitle": "同步查询缓存",
-      "queryCacheDescription": "主进程为每个窗口保留的 tRPC 查询，及其监听器、进行中的请求和磁盘上的副本。每秒刷新一次。",
+      "queryCacheDescription": "主进程为每个窗口保留的 tRPC 查询，及其监听器、进行中的请求、磁盘上的副本，以及主进程收到它们后不久发出的 API 调用。每秒刷新一次。",
       "queryCache": {
         "summary": "{count, plural, one {# 个键} other {# 个键}}，{size}",
         "empty": "主进程没有同步查询",
@@ -920,7 +957,8 @@
         "stored": "在磁盘上",
         "noValue": "暂无",
         "cleared": "已清除",
-        "yes": "是"
+        "yes": "是",
+        "nearDuplicates": "近似重复"
       }
     },
     "permissions": {
@@ -979,7 +1017,8 @@
       "read_scope": "files, folders, desktop folder access, computer access, disk, 文件, 文件夹, 桌面文件夹访问, 电脑访问, 磁盘",
       "permission": "permission, access, privacy, macOS, 权限, 访问, 隐私, macOS",
       "open_file_links_in": "file links, editor, VS Code, Cursor, Windsurf, Zed, Files panel, default app, 文件链接, 编辑器, Files 面板, 默认应用",
-      "allowed_apps": "always allow, external apps, links, confirmation, ask again, forget, 始终允许, 外部应用, 链接, 确认, 再次询问, 忘记"
+      "allowed_apps": "always allow, external apps, links, confirmation, ask again, forget, 始终允许, 外部应用, 链接, 确认, 再次询问, 忘记",
+      "dock_badge_mode": "badge, unread, dock, taskbar, counter, input needed, inbox, approval, question, 角标, 未读, Dock, 任务栏, 计数, 需要输入, 收件箱, 批准, 提问"
     }
   },
   "permissionErrors": {
@@ -1024,7 +1063,14 @@
     "open_with_default_app": "使用默认应用打开",
     "reveal_in_finder": "在 Finder 中显示",
     "reveal_in_explorer": "在资源管理器中显示",
-    "reveal_in_files": "在 Files 中显示"
+    "reveal_in_files": "在 Files 中显示",
+    "not_opened": {
+      "open_error": "无法打开此链接。请重试。",
+      "unsupported": "无法从 Vibe 打开此 {scheme} 链接。",
+      "no_application": "这台电脑上没有应用能打开 {scheme} 链接。",
+      "declined": "未打开链接。",
+      "busy": "请先完成正在进行的请求。"
+    }
   },
   "ComputerAccess": {
     "settings_description": "桌面文件夹访问让 Vibe 可以使用这台电脑上的文件。请选择它可以读取的内容；你的组织可能会限制可用的选项。",

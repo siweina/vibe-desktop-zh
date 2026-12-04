@@ -24,7 +24,17 @@ def _find_one(pattern: str) -> Path:
     return matches[0]
 
 
-RENDERER = _find_one("provider-*.js")
+def _find_by_marker(marker: str) -> Path:
+    assets = EX / "out" / "renderer" / "assets"
+    hits = [p for p in assets.glob("*.js") if marker in p.read_text(encoding="utf-8", errors="ignore")]
+    if len(hits) != 1:
+        raise SystemExit(f"expected exactly one renderer bundle containing {marker[:40]!r}, found {len(hits)}")
+    return hits[0]
+
+
+# The renderer i18n wiring lived in provider-*.js up to 1.7.x and moved to
+# index-*.js in 1.8.0 -- locate it by its unique marker: the messages import map.
+RENDERER = _find_by_marker('"./messages/ar.json"')
 MAIN_ZH = EX / "out" / "main" / "chunks" / "zh-i18n.js"
 RENDERER_ZH = EX / "out" / "renderer" / "assets" / "zh-i18n.js"
 RENDERER_ZH_SPA_MAIN = EX / "out" / "renderer" / "assets" / "zh-spa-main.js"

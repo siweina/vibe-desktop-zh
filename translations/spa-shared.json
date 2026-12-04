@@ -838,6 +838,41 @@
             "missing_oauth2_scopes": "需要连接器缺少的 OAuth 权限范围：<strong>{scopes}</strong>。",
             "unsafe_path": "其路径可能向连接器 URL 之外发送请求，例如使用 <strong>..</strong> 或 <strong>//</strong>。"
           }
+        },
+        "editOAuth": {
+          "title": "编辑 OAuth 配置",
+          "description": "保存后，更改将应用于之后建立的所有连接。现有连接在需要重新连接之前将继续工作。",
+          "cancel": "取消",
+          "save": "保存",
+          "saveSuccess": "OAuth 配置已更新",
+          "saveError": "更新 OAuth 配置失败",
+          "sharedUrlsLockedError": "只有私有连接器才能更改其授权服务器 URL。请先将连接器设为私有，然后再试。",
+          "clientRegistrationFailedError": "授权服务器未注册客户端。请检查注册 URL，或提供客户端 ID 和客户端密钥。",
+          "loadError": "加载 OAuth 配置失败",
+          "storedClientSecretHint": "此客户端 ID 已存储客户端密钥。将此字段留空即可保留它。",
+          "rediscover": {
+            "title": "重新发现 OAuth 配置",
+            "description": "获取服务器当前的端点和权限范围。将添加新的权限范围，并取消勾选服务器不再通告的权限范围。",
+            "action": "重新发现",
+            "success": "已重新发现 OAuth 配置",
+            "error": "重新发现 OAuth 配置失败"
+          },
+          "removeClientSecret": "移除已存储的客户端密钥",
+          "registeredClientId": {
+            "label": "已注册的客户端 ID",
+            "copyAriaLabel": "复制已注册的客户端 ID",
+            "copied": "客户端 ID 已复制到剪贴板"
+          },
+          "registerNewClient": {
+            "label": "注册新客户端",
+            "description": "保存时会注册一个新客户端。现有凭据可能无法继续使用，用户可能需要重新连接。"
+          },
+          "confirmTitle": "现有凭据可能受到影响",
+          "confirmDescription": "这些更改会影响现有凭据所依赖的 OAuth 客户端、授权服务器或权限范围。相关凭据可能无法继续使用或失效，用户可能需要重新连接。",
+          "confirmSave": "仍要保存",
+          "noPermission": "只有可以编辑此连接器的用户才能更改其 OAuth 配置。",
+          "clientSecretRequiredForNewEndpoints": "请再次输入客户端密钥：已存储的密钥不会发送到新的令牌、撤销或内省端点。",
+          "newClientRequiredForNewEndpoints": "请注册新客户端：已注册的客户端不会发送到新的令牌、撤销或内省端点。"
         }
       },
       "notEnabled": "此连接器未启用。请联系工作区管理员。",
@@ -988,7 +1023,7 @@
         "clientCredentialsNotAdvertised": "此服务器未通告对客户端凭据授予方式的支持。创建连接器前请先确认其受支持。",
         "authorizationServer": {
           "title": "OAuth 授权服务器",
-          "description": "从服务器发现的授权服务器设置。如有需要可覆盖它们。",
+          "description": "为用户授权并颁发令牌的服务器。",
           "issuerLabel": "Issuer URL",
           "issuerPlaceholder": "https://auth.example.com",
           "authorizationEndpointLabel": "授权 URL",
@@ -1005,9 +1040,10 @@
           "title": "OAuth 权限范围",
           "description": "OAuth 流程中请求的权限范围。启用你需要的，或添加你自己的。",
           "addPlaceholder": "添加权限范围",
-          "addAriaLabel": "添加权限范围"
+          "addAriaLabel": "添加权限范围",
+          "newBadge": "新增",
+          "removedBadge": "已移除"
         },
-        "resetDefaults": "重置为默认值",
         "importMetadata": {
           "alertTitle": "服务器上未发现 OAuth 配置",
           "alertDescription": "请在下方填写或导入。",
@@ -1078,7 +1114,10 @@
           "global_header_name_invalid": "请求头名称无效。",
           "header_value_required": "必须填写请求头值。",
           "header_duplicate": "此请求头在全局和连接中都已定义。"
-        }
+        },
+        "resetAuthorizationServer": "重置授权服务器",
+        "resetScopes": "重置权限范围",
+        "copyFailed": "复制到剪贴板失败"
       },
       "browseTree": {
         "root": "根目录",
@@ -1552,7 +1591,10 @@
         "1100": "此服务账户已不存在。",
         "1101": "你没有管理此服务账户角色的权限。",
         "1102": "你无法授予包含你本人所没有权限的角色。",
-        "1103": "一个或多个所选角色无法分配给服务账户。"
+        "1103": "一个或多个所选角色无法分配给服务账户。",
+        "1300": "无法验证证明令牌。请检查它是否由所选的受信任颁发者颁发、是否使用此注册的受众、是否未过期，然后重试。",
+        "1301": "此注册已过期或已被使用。请返回创建新注册，然后为其受众生成证明令牌。",
+        "1302": "此工作负载身份已存在凭据，可能位于另一个服务账户上。请移除该凭据，或使用来自其他工作负载的证明令牌。"
       }
     },
     "toolsSettings": {
@@ -1659,6 +1701,10 @@
         "temporary_chat_enabled": {
           "title": "临时聊天",
           "description": "允许用户在工作模式下发起临时聊天。"
+        },
+        "desktop_app_enabled": {
+          "title": "Vibe 桌面版",
+          "description": "允许成员登录 Vibe 桌面版应用。关闭后，桌面版会在几分钟内让他们退出登录。"
         }
       }
     },
@@ -1762,7 +1808,8 @@
           "dev_collaborator": "开发者贡献者",
           "dev_contributor": "开发者贡献者",
           "observability_viewer": "可观测性查看者",
-          "B": "计费"
+          "B": "计费",
+          "observability_traffic_viewer": "可观测性流量查看者"
         },
         "organizationRoles": {
           "orgAdminShort": "组织管理员",
@@ -2156,8 +2203,10 @@
             "connected_accounts": "Google, Microsoft, Apple, SSO, social login, 社交登录",
             "training": "training, data, model improvement, privacy, 训练, 数据, 模型改进, 隐私",
             "location": "location, country, geolocation, 位置, 国家, 地理位置",
-            "history": "history, conversations, clear, 历史, 对话, 清除"
-          }
+            "history": "history, conversations, clear, 历史, 对话, 清除",
+            "dictation_vocabulary": "dictation, vocabulary, custom words, context bias, spelling, transcription, voice, 听写, 词汇, 自定义词语, 上下文偏置, 拼写, 转写, 语音"
+          },
+          "dictation": "语音听写"
         }
       },
       "title": "账户设置",
@@ -2265,6 +2314,28 @@
             "switch_theme_dark": "深色",
             "switch_theme_system": "跟随系统"
           }
+        },
+        "dictationVocabulary": {
+          "title": "听写词汇表",
+          "description": "添加名称、缩写词或专业术语，以改进桌面版、网页版和移动端的语音听写。",
+          "emptyHint": "按 Enter 键逐个添加词语，或每行粘贴一个。",
+          "wordLabel": "词语或短语",
+          "wordPlaceholder": "例如：Kubernetes、PostgreSQL、Acme Corp",
+          "addAction": "添加",
+          "saveAction": "保存",
+          "cancelAction": "取消",
+          "editWord": "编辑 {word}",
+          "removeWord": "移除 {word}",
+          "searchPlaceholder": "筛选词语...",
+          "searchEmpty": "没有词语匹配“{query}”。",
+          "count": "{count} / {max}",
+          "duplicate": "此条目已在你的词汇表中。",
+          "limitReached": "你已达到 {max} 条上限。",
+          "bulkDropped": "已达 {max} 条上限；{dropped} {dropped, plural, one {条} other {条}}未添加。",
+          "loadError": "无法加载听写词汇表。",
+          "retry": "重试",
+          "saving": "正在保存",
+          "saveError": "无法保存听写词汇表"
         }
       },
       "security": {

@@ -1,4 +1,5 @@
 app-extracted/
+app-extracted-old*/
 app-patched.asar
 app.asar.orig
 app.asar.prev
@@ -6,6 +7,9 @@ Vibe.exe.orig
 Vibe.exe.prev
 Vibe.exe.patched
 spa-batches/
+batch-*/
+diff-*.json
+old-en2zh.json
 en*.json
 build-log.txt
 tmp*.mjs
